@@ -1,9 +1,165 @@
 {
-  "generated_at": "2026-11-30T08:46:28.128552+00:00",
+  "generated_at": "2026-12-01T16:21:39.437846+00:00",
   "query_window_days": 30,
-  "count": 674,
-  "warnings": [],
+  "count": 680,
+  "warnings": [
+    "OpenAlex: OpenAlex request failed for \"self-evolving agent\": HTTP 429: Too Many Requests"
+  ],
   "papers": [
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.41757v1",
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "abstract": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot recover continuous action trajectories or separate path errors from timing errors. We present WorldOlympiad 2.0, pairing a self-evolving evaluation harness with Continuous Action Evaluation (CAE) on WorldOlympiad's three-track framework. Unlike policy agents that optimize task execution, our harness runs and safeguards the evaluation itself: it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules. CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity. We evaluate five models on 500 cases each from a pool of 1,100, for 2,500 rollouts in total. LingBot-VA leads the shared dual-arm set, whereas GR00T's simulator-executed rollouts score highly overall yet lowest on CAE--showing that visual ratings can mask severe trajectory errors. Newly collected real-robot demonstrations and rollout videos are included in the supplementary material.",
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang",
+        "Weijie Wang",
+        "Akide Liu",
+        "Jiasheng Tang",
+        "Yinghao Yu",
+        "Bohan Zhuang"
+      ],
+      "published": "2026-11-30T17:59:09Z",
+      "updated": "2026-11-30T17:59:09Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.41757v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41757v1",
+      "venue": "cs.RO",
+      "score": 24,
+      "matched_terms": [
+        "self-evolving agent",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "WorldOlympiad 2.0提出自进化评测框架与连续动作评估（CAE）方法，通过合成物理校验的规范参考并适配不同模型接口，将诊断出的失败转化为工具与技能的回归测试更新，同时从RGB视频直接恢复连续动作轨迹以评估路径与速度保真度，并在1100个案例池中评测五个模型共2500次rollout。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:30.455174+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.41288v1",
+      "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+      "abstract": "Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured self-improvement of its own workflow. Methods: Biomarker-discovery agents coordinate modality-specific preprocessing, candidate screening, sparse modeling and evidence-based interpretation. A knowledge system combines a large-language-model wiki with keyword, vector and graph retrieval. A harness manages tools, execution state and provenance, and a regularized recursive self-improvement procedure revises the harness through bounded edits and measured retention. Patient-analysis agents link matched molecular and clinical records into research reports for physician review. Results: Three public cohorts comprising 821 samples or individual records were analyzed. Semantic-understanding accuracy of the knowledge system was 92.5%, compared with approximately 66.5% for a conventional knowledge base. In an expanded evaluation, self-improvement raised execution scores by approximately 23%, 41% and 47% on development, held-out and out-of-distribution tasks. The patient-analysis agents produced 78 research reports from three matched-patient cohorts. Conclusions: The platform combines biomarker investigation, source-linked interpretation, traceable execution and measured workflow improvement, and establishes methodological feasibility. Clinical validity is not claimed. Significance: The work shows how agent workflows for biomedical discovery can be made inspectable and improvable without changing the analytical tools or the underlying model.",
+      "authors": [
+        "Sophia Y. Liu",
+        "Xiang Li"
+      ],
+      "published": "2026-11-30T14:34:29Z",
+      "updated": "2026-11-30T14:34:29Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.41288v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41288v1",
+      "venue": "cs.AI",
+      "score": 17,
+      "matched_terms": [
+        "self-evolution + agent",
+        "recursive self-improvement"
+      ],
+      "ai_summary_zh": "该研究构建了一个面向乳腺癌液体活检的可追溯多智能体平台，通过协调多模态预处理、候选筛选与证据解释实现生物标志物发现，并借助带正则化的递归自我改进机制对工作流进行有界修订与效果评估，在三个公共队列821份样本上验证了知识系统92.5%的语义理解准确率及自我改进带来的执行分数提升。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:32.090287+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.40798v1",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+      "authors": [
+        "Lian Fu",
+        "Fengbi Lan",
+        "Ruihan Yu",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "published": "2026-11-30T09:46:01Z",
+      "updated": "2026-11-30T09:46:01Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.40798v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40798v1",
+      "venue": "cs.AI",
+      "score": 23,
+      "matched_terms": [
+        "self-improving agents",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "该研究提出AgentAssemble自改进框架，让LLM驱动的智能体通过运行时装配与技能进化两个嵌套循环，从自身经验中改写装配技能，无需人工修改即可提升铰接3D资产的装配质量，并构建了含300个物体的ArtiAssembly基准。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:33.638206+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.40627v1",
+      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery.",
+      "authors": [
+        "Tianjun Gu",
+        "Shao Zeng",
+        "Ruixin Zhang",
+        "Chenghua Gong",
+        "Haoran Li",
+        "Haonan Wang",
+        "Yuan Xie",
+        "Jingyu Gong",
+        "Jingyun Zhang",
+        "Jun Wang",
+        "Rizen Guo",
+        "Lizhuang Ma",
+        "Shouhong Ding",
+        "Xin Tan"
+      ],
+      "published": "2026-11-30T07:55:22Z",
+      "updated": "2026-11-30T07:55:22Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.40627v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40627v1",
+      "venue": "cs.CV",
+      "score": 24,
+      "matched_terms": [
+        "self-evolving agents",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "Palimpsest是一种在接收问题前先构建可执行空间世界的自进化智能体，将实体名称与几何信息关联到支撑它们的视频观测，并在证据薄弱或问题暴露未解决引用时回访相关视角、把修正写回世界。在380个ReVSI场景上得分67.2，较同骨干直接视频问答提升19.9分。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:35.243528+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.40568v1",
+      "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+      "abstract": "Wetlab robotics is a demanding setting for self-improving agents. Physical experiments take time and consume materials, leaving limited opportunities for trial and error. A wetlab measurement can tell the agent whether a procedure met its target, but not necessarily where it went wrong. We introduce LabApprentice, a wetlab robotics harness in which a coding agent recursively improves at the harness level. Without robot demonstrations, and without changing the model weights, the agent accumulates executable tools, written skills and bench measurements in a skill store that each run extends for the next. Our key insight is to use the laboratory's own instruments, unmodified, as step-level verifiers that confirm or refute a claim the agent records after each experimental step. On a Kinova Gen3 arm, we evaluate five tasks spanning common laboratory operations, including liquid handling, heating, vessel manipulation, and electrical measurement. We rerun each repeated task under a changed target, position or vessel orientation and compare against controls that start from an empty store. The agent measured the liquid that still arrived after a pour had stopped, stored a rule to stop that much earlier, and wrote a potentiostat program during execution. Agent-and-robot time fell by 22-59% from the first to the last run of each repeated task, and single empty-store controls of pouring and splitting took 1.6-3.5x as long as the runs they repeated. The last task, a four-hour hydrogel workflow, combined the programs developed in the earlier tasks. The two resulting gels had conductivities of 0.71 and 1.12 S/m, within the range reported for similar hydrogels, and a gel prepared by hand from the same recipe measured 0.71 S/m. These results show that programs developed through separate physical experiments can be reused and composed to execute a complete wetlab workflow.",
+      "authors": [
+        "Guoyue Xu",
+        "Mengzhao Jia",
+        "Yu Zhou",
+        "Qiang Jiang",
+        "Yangyu Huang",
+        "Renzheng Zhang",
+        "Bryan D. Paulsen",
+        "Yanliang Zhang",
+        "Brett Savoie",
+        "Mengxue Hou",
+        "Meng Jiang",
+        "Tengfei Luo"
+      ],
+      "published": "2026-11-30T06:49:21Z",
+      "updated": "2026-11-30T06:49:21Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.40568v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40568v1",
+      "venue": "cs.RO",
+      "score": 30,
+      "matched_terms": [
+        "self-improving agents",
+        "self-evolution + agent",
+        "recursive self-improvement"
+      ],
+      "ai_summary_zh": "LabApprentice面向湿实验室机器人，构建无需机器人演示且不改变模型权重的执行框架，让编码智能体借助实验室仪器作为步骤级验证器，在技能库中递归积累可执行工具与书面技能。在Kinova Gen3机械臂的五类实验室操作任务中，重复任务耗时下降22%至59%，并成功完成四小时水凝胶流程。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:36.927277+00:00"
+    },
     {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7235457668",
@@ -35,6 +191,34 @@
     },
     {
       "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2611.39123v1",
+      "title": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+      "abstract": "Recursively self-improving LLM agents propose candidates, verify them against a reward, and build on what works. Existing agents assume this reward can be queried repeatedly without consequence. In this paper, we show that this assumption fails in randomized experiments, where the outcomes that verify an agent's proposals are also the evidence it reports: reusing them invalidates the reported confidence intervals, and false positives reach 11% where 5% is expected. To address this, we propose Lock Before Reveal (LBR), a simple rule that fixes the analysis of each batch before its outcomes are revealed. The treatment-effect estimate then provably stays unbiased under any search policy, and in our tests false positives return to the level of an analysis with no search. Building on LBR, we develop a self-improving agent that searches for programs that sharpen the estimate, with exploration driven by a causal reward. Across ten experiments built from real-world databases and twelve LLMs, it preserves valid coverage while using 100% of the observations, reducing confidence interval widths by up to 44% compared to unadjusted estimation.",
+      "authors": [
+        "Langzhou He",
+        "Qitian Wu",
+        "Junhua Liu",
+        "Linjie Xu",
+        "Philip S. Yu",
+        "David Wipf"
+      ],
+      "published": "2026-11-28T22:05:34Z",
+      "updated": "2026-11-28T22:05:34Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.39123v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39123v1",
+      "venue": "cs.LG",
+      "score": 21,
+      "matched_terms": [
+        "self-improving agent",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "该研究聚焦递归自我改进的LLM智能体在随机实验中重复使用验证结果所导致的置信区间失效与假阳性升高问题，提出“先锁定后揭示”规则，确保任意搜索策略下处理效应估计保持无偏，并据此构建以因果奖励驱动探索的自改进智能体，在真实数据库与十二个LLM的十项实验中保持有效覆盖并最多将置信区间宽度缩小44%。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:38.937459+00:00"
+    },
+    {
+      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.36802v1",
       "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
       "abstract": "Self-evolving agents rewrite reusable skills to adapt, but edits can silently break behaviors that other tasks depend on. Aggregate safeguards such as regularization and replay do not identify the behaviors at risk. Self-Regression-Test (SRT) gives each skill a versioned regression suite as a partial contract. A synthesizer turns past trajectories into outcome, trace, and negative predicates with severity labels. Predicates run on cached inputs, and semantic outcomes use a five-vote LLM judge checked in an independent audit. An executor checks each proposed edit against the suite, and a controller uses the verdicts to commit, attempt bounded repair, or roll back the edit. SRT refreshes the suite periodically and leaves policy weights and the upstream evolution operator untouched. Across four operators and three benchmarks, SRT improves retained accuracy by 8.3-11.4 points at a 0.8-1.5-point adaptation cost, with paired confidence intervals excluding zero in all twelve cells. Default overhead is about 14%. A six-cell matched-budget comparison separates this gain from rejection alone and extra computation. In a 2-by-2 study, persistent tests lower erosion by 1.6 points compared with regenerating tests at the same verifier budget and with the same repair loop. A 600-update independent audit reaches F1 0.90, and 150 naturally proposed updates yield F1 0.85. Hidden paraphrases pass at 90.3% versus 71.0% for snapshot exact match. The contract certifies behavior only on inputs its predicates deterministically cover. LLM judge errors are measured empirically, and per-skill contracts do not compose across simultaneous multi-skill refactorings.",
@@ -59,12 +243,14 @@
       "venue": "cs.AI",
       "score": 20,
       "matched_terms": [
-        "self-evolving agents",
-        "self-evolution + agent"
+        "self-evolution + agent",
+        "self-evolving agents"
       ],
       "ai_summary_zh": "该研究提出自回归测试（SRT），为每个可复用技能构建带版本号的回归测试套件作为部分行为契约，通过合成器将历史轨迹转化为结果、轨迹与负向谓词并标注严重度，由执行器校验每次技能编辑并决定提交、有限修复或回滚。在四个进化算子和三个基准上，SRT以0.8至1.5个百分点的适应成本将保留准确率提升8.3至11.4个百分点，默认开销约14%。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-11-30T08:46:27.628210+00:00"
+      "ai_summary_updated_at": "2026-11-30T08:46:27.628210+00:00",
+      "first_seen": "2026-12-01T16:21:29.195680+00:00",
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -161,7 +347,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:50.279770+00:00",
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -195,24 +381,24 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:51.968089+00:00",
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.34303v1",
+      "source_id": "http://arxiv.org/abs/2611.34303v2",
       "title": "IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?",
       "abstract": "As LLM agents increasingly learn from their own experience, the tasks they learn from and are evaluated on are almost always in English. We ask whether self-evolution transfers from English to Urdu, and release IRTIQA, a benchmark of aligned English, Urdu-translated, and Urdu code-switched variants of DROP, SNIPS, AppWorld, and SkillsBench, built with a matrix-language code-switching pipeline and human verification. Using IRTIQA, we evaluate three self-evolving frameworks, Tool-R0 (self-play RL), AgentEvolver (experience-guided RL), and Autogenesis (protocol-level evolution), against their unevolved backbones. Self-evolution often raises capability: AgentEvolver lifts AppWorld goal completion from near zero to 20-36% across all conditions, and Autogenesis improves SkillsBench pass rate from 16.48% to 22.22%. But it rarely closes the language gap. Evolved systems remain stronger in English, by up to 0.26 DROP F1, the gap is largest on multi-step tasks, and code-switching behaves as a distinct condition rather than degraded translation. On a shared Gemma-4 31B backbone, the gap exists before evolution, and RL-based evolution can hurt Urdu reasoning more than English. Language parity must therefore be an explicit design target, as it does not emerge from self-improvement alone.",
       "authors": [
         "Abdullah Hashmat",
         "Danish Javed",
-        "Usman Naseem",
-        "Agha Ali Raza"
+        "Agha Ali Raza",
+        "Usman Naseem"
       ],
       "published": "2026-11-25T12:56:41Z",
-      "updated": "2026-11-25T12:56:41Z",
+      "updated": "2026-11-29T08:02:37Z",
       "doi": "https://doi.org/10.48550/arxiv.2611.34303",
-      "url": "https://arxiv.org/abs/2611.34303v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.34303v1",
+      "url": "https://arxiv.org/abs/2611.34303v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.34303v2",
       "venue": "cs.CL",
       "score": 24,
       "matched_terms": [
@@ -223,7 +409,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:53.635454+00:00",
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -287,7 +473,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:57.066779+00:00",
       "first_seen": "2026-11-26T08:40:48.969227+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -567,7 +753,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:39.368800+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -599,7 +785,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:41.394601+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -635,7 +821,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:42.788231+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -797,7 +983,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:45.013556+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -827,7 +1013,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:46.669813+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1028,7 +1214,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:48.209551+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1293,7 +1479,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-23T07:56:12.730293+00:00",
       "first_seen": "2026-11-24T10:09:38.387392+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -1323,7 +1509,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:34:15.270206+00:00",
       "first_seen": "2026-11-21T07:29:32.040060+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1899,7 +2085,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:48:24.866783+00:00",
       "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -1934,7 +2120,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:48:27.195667+00:00",
       "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -1961,7 +2147,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:48:29.303316+00:00",
       "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -1987,7 +2173,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:48:31.225137+00:00",
       "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2217,7 +2403,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:48:33.185888+00:00",
       "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -2248,7 +2434,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:12:08.176202+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -2284,7 +2470,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:12:10.061274+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -2309,7 +2495,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:12:12.184316+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2509,7 +2695,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:12:14.229449+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2572,7 +2758,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:12:16.153776+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2815,7 +3001,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:46.973122+00:00",
       "first_seen": "2026-11-14T06:47:44.112982+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -2848,7 +3034,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:49.461602+00:00",
       "first_seen": "2026-11-14T06:47:44.112982+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -2885,7 +3071,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:51.200814+00:00",
       "first_seen": "2026-11-14T06:47:44.112982+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2998,7 +3184,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-11T06:50:46.950067+00:00",
       "first_seen": "2026-11-12T07:28:07.861546+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3456,7 +3642,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-10T07:33:09.865902+00:00",
       "first_seen": "2026-11-11T06:50:45.616149+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -3485,7 +3671,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-10T07:33:11.968970+00:00",
       "first_seen": "2026-11-11T06:50:45.616149+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -3519,7 +3705,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-10T07:33:13.938007+00:00",
       "first_seen": "2026-11-11T06:50:45.616149+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3840,7 +4026,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-07T06:17:15.713570+00:00",
       "first_seen": "2026-11-08T06:23:11.409376+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4156,7 +4342,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-05T07:09:32.658221+00:00",
       "first_seen": "2026-11-07T06:17:13.976767+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4193,7 +4379,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:33.236032+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4226,7 +4412,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:35.494232+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4354,7 +4540,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:39.338913+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4576,7 +4762,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:41.191777+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4606,7 +4792,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:43.243107+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4643,7 +4829,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:44.993352+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4673,7 +4859,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:46.797027+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "arXiv",
@@ -4703,7 +4889,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:46:48.546367+00:00",
       "first_seen": "2026-11-05T07:09:30.866084+00:00",
-      "last_seen": "2026-11-30T08:46:25.625267+00:00"
+      "last_seen": "2026-12-01T16:21:29.195680+00:00"
     },
     {
       "source": "OpenAlex",

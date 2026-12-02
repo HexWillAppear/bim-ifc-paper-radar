@@ -1,9 +1,88 @@
 {
-  "generated_at": "2026-12-01T16:20:54.534866+00:00",
+  "generated_at": "2026-12-02T21:47:01.818320+00:00",
   "query_window_days": 30,
-  "count": 1812,
+  "count": 1837,
   "warnings": [],
   "papers": [
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241996096",
+      "title": "Development of an interior auto-mapping tool for office buildings using spatial properties",
+      "abstract": "Purpose The purpose of this study is to propose an information-centered automated interior finish mapping approach using spatial object properties within a building information modeling (BIM) authoring environment. Instead of geometry-driven detailing or surface-level material assignment, this study aims to enrich early-stage BIM models by automatically adding interior finish layers and material properties based on spatial properties, thereby improving modeling efficiency and consistency. The approach is particularly relevant to office buildings, where repetitive spatial configurations and standardized interior finishes make automated finish mapping highly effective. Design/methodology/approach The proposed approach was implemented as a BIM add-in that identifies spatial objects and their associated walls, floors and ceilings using spatial property and boundary relationship information. Interior finish layers and material attributes were automatically determined based on spatial properties and external specification data, and then applied to existing BIM elements without modifying their geometric representation. The tool was demonstrated using three BIM models with different scales and spatial configurations developed at an early design stage corresponding to LoD 200. Findings The demonstration results confirm that interior finish layers and material properties can be consistently added to walls, floors and ceilings while preserving the original geometry of BIM models. Single-layer building elements were extended into multi-layer configurations enriched with interior finish information, enhancing model information from LoD 200 toward an LoD 300-equivalent level. The automated process reduced repetitive manual modeling tasks and supported efficient and consistent interior finish modeling across different building scales and spatial conditions. Originality/value This study offers an information-centered approach to interior finish automation by using spatial object properties to enrich existing BIM elements without geometric modification. Unlike geometry-driven detailing or surface-level material assignment, the proposed method focuses on semantic enrichment through internal finish layers and material attributes. The approach is broadly applicable to BIM-based projects and is particularly valuable for office buildings, where repetitive spatial configurations and standardized interior finishes increase the effectiveness of automated finish mapping in early-stage design workflows.",
+      "authors": [
+        "Taesik Nam",
+        "Jin-Kook Lee"
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1108/jcre-12-2025-0082",
+      "url": "https://doi.org/10.1108/jcre-12-2025-0082",
+      "pdf_url": null,
+      "venue": "Journal of Corporate Real Estate",
+      "score": 31,
+      "matched_terms": [
+        "BIM",
+        "bim models",
+        "bim-based",
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究面向办公建筑，提出一种以信息为中心、基于BIM创作环境中空间对象属性的室内装修自动映射方法，并开发为BIM插件，通过识别空间对象及其关联墙体、楼板和天花板，结合外部规格数据自动添加装修层与材料属性，在不改变原有几何表达的前提下将LoD 200模型信息提升至接近LoD 300水平，从而减少重复手工建模并提高建模效率与一致性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:21.141923+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242019843",
+      "title": "An evolved AWP framework for precast transportation: an ontology-driven approach to proactive constraint management",
+      "abstract": "Purpose While precast construction addresses labour shortages and carbon emissions, its efficiency is often hampered by complex logistics. Standard advanced work packaging (AWP) frameworks currently lack the capacity to manage the critical information flows connecting manufacturing, logistics and installation. Design/methodology/approach To bridge the identified gap, this study proposes a knowledge-based AWP framework. It extends the standard architecture by explicitly introducing the precast work package (PWP) to unify engineering and site management. Additionally, detailed installation work package (IWP) constraints are formalised into a domain ontology to build a knowledge graph (KG), following the standard iterative development methodology. This KG integrates heterogeneous sources, including building information modelling (BIM) data, production status, regulations and real-time IoT data streams. Findings Validated through a proof of concept (PoC) case study of a social housing project, the system utilises SPARQL queries to demonstrate: (1) automated constraint checking, using semantic reasoning to update IWP readiness; and (2) proactive risk reasoning, which detects implicit conflicts within the data, such as clashes between vehicle dimensions and GIS-based road height limits. Originality/value The present study introduces a PWP-centric management framework that transcends traditional 4D visualisation through a scalable and knowledge-driven architecture. It transforms AWP dashboards from passive displays into active decision-support engines, significantly enhancing logistics predictability and safety while laying the groundwork for cognitive digital twins.",
+      "authors": [
+        "Ru-Guan Wang",
+        "Chien‐Cheng Chou"
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1108/ecam-12-2025-2030",
+      "url": "https://doi.org/10.1108/ecam-12-2025-2030",
+      "pdf_url": null,
+      "venue": "Engineering Construction & Architectural Management",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "针对预制构件运输中AWP框架难以管理制造、物流与安装间关键信息流的问题，提出以预制工作包（PWP）统一工程与现场管理、并将安装工作包约束形式化为领域本体以构建知识图谱的方法，融合BIM数据、生产状态、法规与实时物联网数据流，通过社会住房项目验证了自动约束检查与主动风险推理能力。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:23.027059+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241656547",
+      "title": "High-rise PPVC structural design based on modular building mechanical behavior model",
+      "abstract": "Purpose The purpose of this study is to address the challenges posed by complex mechanical behavior, multiobjective optimization, and high computational costs in the structural design of high-rise prefabricated prefinished volumetric construction (PPVC) buildings through the development of a multilayer collaborative intelligent optimization model. Design/methodology/approach First, isometric mapping is used to reduce the dimensionality of the high-dimensional design space via manifold learning. Then, Ant Colony Optimization is applied in the reduced space to efficiently search for a discretized macrostructural skeleton. Next, Bayesian Optimization is introduced to perform continuous fine-tuning of skeleton parameters. Finally, deep reinforcement learning is used as a meta-policy coordinator to generate structural design schemes. Findings On a high-rise modular building simulation data set and a multimodal data set of building information modeling for PPVC, it is found that the proposed model performs better in terms of overall structure stability, design time and node fatigue pass rate compared to other methods. The cost variation rates for regular and irregular buildings are −31.89% and −33.65%, respectively, and the adaptation rate for different regions and buildings is as high as 98.69%. Originality/value The results demonstrate that the deep modular building intelligence architecture model effectively improves optimization quality, computational efficiency and engineering adaptability in high-rise PPVC structural design, providing reliable technical support for intelligent design and safety assessment of modular buildings.",
+      "authors": [
+        "Huanqing Jiang",
+        "王兴佩"
+      ],
+      "published": "2026-12-02",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1108/jedt-04-2026-0231",
+      "url": "https://doi.org/10.1108/jedt-04-2026-0231",
+      "pdf_url": null,
+      "venue": "Journal of Engineering Design and Technology",
+      "score": 12,
+      "matched_terms": [
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "针对高层预制预装修模块化建筑结构设计中力学行为复杂、多目标优化与计算成本高的问题，构建多层协同智能优化模型，融合等距映射降维、蚁群算法搜索骨架、贝叶斯优化精细调参及深度强化学习协调生成方案，并在BIM多模态数据上验证其稳定性、设计效率与工程适应性优势。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:24.602520+00:00"
+    },
     {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7241642298",
@@ -15,7 +94,7 @@
         "Christiane Margerita Herr"
       ],
       "published": "2026-12-01",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.1007/978-3-032-39685-3_6",
       "url": "https://doi.org/10.1007/978-3-032-39685-3_6",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-39685-3_6.pdf",
@@ -28,10 +107,154 @@
         "ifc models"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建了融合GIS数据、BIM自动化与多智能体大语言模型的框架，采用混合检索增强生成策略处理场地特定数据与法规指南，通过专业智能体迭代协作生成体量模型并细化为空间模型，最终借助Revit参数化重构转化为IFC模型，并采用分层数据方法与并行数据流实现多尺度设计信息的组织与实时同步。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:11.632210+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242014963",
+      "title": "BIM application in residential projects: an analysis of interoperability, cost estimating, and scheduling in three case studies",
+      "abstract": "This study analyzed the application of Building Information Modeling (BIM) in three residential case studies to assess its practical implementation in the cost-estimating and scheduling stages, its compatibility with national cost databases, and model coordination through clash detection tools. The case studies involved the integrated development of architectural, structural, and building services designs, as well as cost estimates and construction schedules. The qualitative analysis addressed the adopted workflows, software interoperability, and the procedures employed to ensure continuity across the different stages. In the cases analyzed, IFC-based interoperability presented limitations related to the loss or inconsistency of structural-element data, requiring supplementary manual quantity takeoffs. Fragmentation between cost-estimating and scheduling platforms also resulted in rework and the duplication of data structures. Conversely, model coordination using clash detection tools contributed to identifying and resolving clashes before the scheduling and cost-estimating stages. It was concluded that, in the cases examined, the continuity of BIM workflows was constrained by interoperability limitations between platforms and by the need for supplementary procedures to integrate modeling, model coordination, cost estimating, and scheduling.",
+      "authors": [
+        "Dênia Caetano Melo",
+        "Ernandes Resende da Silva Júnior",
+        "Juliano Branjão Zonta",
+        "Ana Carolina Fernandes Maciel"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.47236/2594-7036.2026.v10.2385",
+      "url": "https://doi.org/10.47236/2594-7036.2026.v10.2385",
+      "pdf_url": "https://doi.org/10.47236/2594-7036.2026.v10.2385",
+      "venue": "Revista Sítio Novo",
+      "score": 33,
+      "matched_terms": [
+        "BIM",
+        "building information modeling",
+        "IFC",
+        "ifc-based"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "研究基于三个住宅项目案例，考察BIM在成本估算与进度安排阶段的实施情况、与本国成本数据库的兼容性及碰撞检测协调效果，发现基于IFC的互操作性存在结构构件数据丢失或不一致问题，需人工补充算量，成本与进度平台间的割裂导致返工和数据重复。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:26.132057+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242017068",
+      "title": "AI-Enabled BIM and Digital Twin Framework for Integrating Cost and Whole-Life Carbon in Building Design: A Critical Review",
+      "abstract": "The growing environmental and economic pressures facing the construction sector have intensified the need for integrated assessment of building life-cycle costs and whole-life carbon emissions. This critical narrative review examines Building Information Modelling (BIM), artificial intelligence (AI) and digital twin integration and proposes a conceptual framework for coordinated cost–carbon decision-making. Literature was identified thematically through its relevance to BIM-based life-cycle assessment and costing, AI-assisted prediction and optimisation, digital twins, and multi-objective decision support. The synthesis of the cited literature indicates that product-stage embodied carbon and initial construction costs are more readily addressed than maintenance, replacement, refurbishment and end-of-life impacts; operational monitoring is also weakly connected to design-stage cost and carbon estimates. Persistent challenges include interoperability, inconsistent assessment boundaries, data quality, predictive uncertainty and limited life-cycle continuity. The proposed framework comprises five functional layers supported by cross-cutting data governance and validation. It links structured building information, cost and carbon calculations, AI-assisted prediction, operational feedback and transparent decision support. A conceptual comparison of glazing alternatives illustrates how competing initial and operational impacts can be evaluated using consistent life-cycle assumptions. The framework provides a basis for integrated assessment rather than empirical evidence of performance improvements. Future research should prioritise standardised data exchange, explainable AI, longitudinal operational assessment and validation across diverse building contexts.",
+      "authors": [
+        "Kanyinsola Fikayo Daramola",
+        "Samuel Olumide Ojo",
+        "Yewande Oluwatise Fagbemi"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.9734/jerr/2026/v28i122060",
+      "url": "https://doi.org/10.9734/jerr/2026/v28i122060",
+      "pdf_url": "https://doi.org/10.9734/jerr/2026/v28i122060",
+      "venue": "Journal of Engineering Research and Reports",
+      "score": 32,
+      "matched_terms": [
+        "BIM",
+        "bim-based",
+        "building information modelling",
+        "digital twin"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该综述围绕建筑全生命周期成本与全生命周期碳排放的整合评估，梳理BIM、人工智能与数字孪生相关文献，指出产品阶段隐含碳与初始成本较易处理，而运维、维护及报废阶段影响和设计阶段估算衔接仍薄弱，并提出含五层功能与数据治理支撑的概念框架，以支持成本—碳协同决策。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:27.742352+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241942180",
+      "title": "Construction Project Management: The Effectiveness of BIM-Based Risk Management for Reducing Cost Overruns",
+      "abstract": "Construction cost overruns remain a persistent project management problem because they arise from interacting risks, including inaccurate estimates, design changes, fragmented information, weak cost forecasting and coordination, resource and market uncertainty, and inadequate cost monitoring. Building Information Modelling (BIM) has emerged as one of the digital approaches that support the identification, assessment, and mitigation of potential risks throughout the construction project lifecycle. BIM particularly when linked with cost information through five-dimensional BIM (5D BIM), may strengthen risk management by improving quantity extraction, design coordination, cost forecasting, and the visibility of changes. This critical literature review examines how BIM-based processes can contribute to construction cost-overrun mitigation and identifies the conditions that influence their practical value. The review considers literature on cost-overrun factors, conventional mitigation practices, BIM-enabled cost management, and the limitations of implementation. Thirty studies were selected and examined thematically in relation to the themes. The reviewed literature indicates that BIM can support more accurate and timely cost information, facilitate early identification of design and quantity, improve coordination and decision making. Despite its numerous benefits, Building Information Modelling (BIM) has yet to achieve widespread adoption within the construction industry. BIM application is not simple, BIM cannot independently predict external uncertainties such as inflation, market volatility, client financial difficulties, or unforeseen ground conditions. Its contribution also depends on model accuracy, interoperability, data quality, professional competence, stakeholder collaboration, and organizational readiness. The review concludes that BIM is best understood as an enabling management and information integration tool, rather than a standalone solution. Cost overrun reduction requires BIM to be integrated with professional judgement, established cost control procedures, and continuous project risk management. By comparing findings from diverse literature articles, this study seeks to learn the effectiveness of BIM-based risk management strategies and identify areas requiring further improvement. The findings are expected to provide insights into how BIM can support more effective decision-making, improve project performance, and enhance cost control in construction projects.",
+      "authors": [
+        "Jessica Magdalena",
+        "Mohd Saidin Misnan",
+        "Muzani Mustapa",
+        "Nurshikin Mohamad Shukery"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.47772/ijriss.2026.101100612",
+      "url": "https://doi.org/10.47772/ijriss.2026.101100612",
+      "pdf_url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss11-pg8871-8889-202612_pdf.pdf",
+      "venue": "International Journal of Research and Innovation in Social Science",
+      "score": 29,
+      "matched_terms": [
+        "BIM",
+        "bim-based",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该综述围绕施工成本超支问题，采用主题分析法系统梳理30项研究，考察BIM及5D BIM通过提升工程量提取、设计协调与成本预测来识别和缓解风险的作用，并指出模型精度、数据质量、互操作性及外部不确定性等制约其实际成效的条件。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:29.231451+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242003484",
+      "title": "An Integrated HBIM Methodology for Architectural Heritage Documentation: Application to Three Fortified Heritage Sites in Spain",
+      "abstract": "Digital documentation of built heritage presents significant challenges arising from its formal, spatial, constructional, and material complexity, as well as from the particular characteristics of its setting and immediate surroundings. This article presents a methodology based on Heritage Building Information Modeling (HBIM) for the documentation of architectural heritage, integrating the representation of the asset within its immediate surroundings through a Scan-to-BIM approach and incorporating heritage-related and diagnostic information by means of specific geometric entities spatially linked to the HBIM model. The geometric representation of the asset was developed from data acquired through terrestrial laser scanning and terrestrial and aerial photogrammetry, combining the modeling of the architecture and the topographic context with the use of parametric families for singular elements. In addition, specific entities were developed to represent and locate archaeological information and lesions, as well as testing and monitoring systems, while maintaining their spatial correspondence with the architectural elements. The methodology was applied to three case studies—the walled enclosure of Cáceres and the Alcazabas of Badajoz and Reina—selected because they present different morphological, topographic, and site conditions. The results demonstrate the capacity of the approach to integrate, within a single digital environment, the geometry of the asset, its relationship with the surrounding context, and the associated heritage-related and diagnostic information.",
+      "authors": [
+        "María José Marín Miranda",
+        "F. Javier Chorro-Domínguez",
+        "Manuel Sánchez-Fernández",
+        "José Juan de Sanjosé Blasco"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.3390/heritage9120517",
+      "url": "https://doi.org/10.3390/heritage9120517",
+      "pdf_url": "https://doi.org/10.3390/heritage9120517",
+      "venue": "Heritage",
+      "score": 25,
+      "matched_terms": [
+        "BIM",
+        "building information modeling",
+        "scan-to-bim"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究提出一套遗产建筑信息模型（HBIM）方法，融合地面激光扫描与地面/航空摄影测量数据，采用Scan-to-BIM流程对建筑本体及周边地形建模，并开发专用几何实体以空间关联考古信息、病害及监测系统。方法应用于西班牙卡塞雷斯城墙及巴达霍斯、雷纳两处城堡，验证了在统一数字环境中整合建筑几何、环境关系与遗产诊断信息的能力。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:30.918920+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241975405",
+      "title": "AI-Assisted Surrogate-Based Multi-Objective Optimization of Energy-Carbon Trade-Offs in Early-Stage Building Design",
+      "abstract": "Early-stage envelope decisions affect operational energy and embodied carbon, but repeated simulations constrain their joint exploration within building information modeling (BIM) workflows. This study presents a surrogate-assisted framework for exploring energy-carbon trade-offs with massing, construction typology, internal gains and system assumptions fixed. The framework addresses gaps identified in a systematic review of 46 studies by combining BIM-based EnergyPlus simulation, life cycle assessment (LCA), Morris screening and multi-objective optimization. A Random Forest (RF) predicts energy use intensity (EUI), while a coefficient-based equation directly evaluates product-stage global warming potential (GWP, modules A1-A3). In a Montreal residential case, 71 simulations taking about one hour train the RF surrogate. It achieves a cross-validated R 2 of 0.951 and a mean absolute percentage error of 1.58% on seven re-simulated Pareto configurations. With this surrogate, optimization takes seconds, compared with an estimated 307 hours for an equivalent budget of direct simulations. The resulting equally weighted compromise solution reduces predicted EUI by 14.6% (14.2% verified with EnergyPlus) and calculated GWP by 0.19% relative to baseline. The share of embodied carbon in product-stage and operational emissions (A1-A3 + B6) depends on the electricity context. Under Quebec’s direct emission factor and ideal loads, this share is 96.0% over 60 years. It falls to 46-62% with life-cycle or decarbonizing factors and 6-32% with Canadian-average or fossil-intensive grids. Yet across these scenarios, the selected designs retain near-minimum glazing ratios and near-maximum airtightness. Transfer to Vancouver repeats this cycle with new simulations and a retrained surrogate ( R 2 = 0.86 ), leaving the framework unchanged.",
+      "authors": [
+        "Narimene Midoune",
+        "Ivanka Iordanova"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1016/j.enbuild.2026.118616",
+      "url": "https://doi.org/10.1016/j.enbuild.2026.118616",
+      "pdf_url": "https://doi.org/10.1016/j.enbuild.2026.118616",
+      "venue": "Energy and Buildings",
+      "score": 24,
+      "matched_terms": [
+        "BIM",
+        "bim-based",
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "研究针对建筑信息模型工作流中早期围护结构决策难以兼顾运行能耗与隐含碳的问题，构建了代理辅助多目标优化框架，融合BIM能耗模拟、生命周期评价、Morris筛选与随机森林代理模型，在蒙特利尔住宅案例中以约一小时71次模拟训练代理模型（交叉验证R²为0.951），使优化由估算307小时缩短至数秒，所得折中方案预测能耗强度降低14.6%、产品阶段全球变暖潜势降低0.19%。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:32.741470+00:00"
     },
     {
       "source": "OpenAlex",
@@ -44,7 +267,7 @@
         "Chau Ngoc Dang"
       ],
       "published": "2026-12-01",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.1108/jedt-05-2026-0337",
       "url": "https://doi.org/10.1108/jedt-05-2026-0337",
       "pdf_url": null,
@@ -55,10 +278,90 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究以2010至2025年Scopus和Web of Science收录的195篇文献为对象，运用绩效分析、关键词共现、主题映射、文献耦合与结构化内容编码等文献计量方法，梳理了5D BIM在施工成本管理中的研究脉络，识别出成本估算与工程量计算、全过程成本管理、对工料测量师的影响、与先进技术和智能算法的集成、可持续性与专业项目应用五类主题集群，并揭示出组织准备度、专业能力、工作流集成与真实项目验证等实施缺口。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:14.094656+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241950922",
+      "title": "Proposição de uma estrutura integrada de Gestão BIM para construção e reforma de áreas industriais em unidades de fertilizantes nitrogenados",
+      "abstract": "O artigo propõe uma estrutura conceitual integrada de gestão baseada em Building Information Modeling (BIM) para a administração das engenharias em unidades industriais de fertilizantes nitrogenados que combinam áreas existentes em operação e construções novas, sobre a SABIC Agri-Nutrients, como referência contextual. O BIM é considerado um sistema de gestão da informação capaz de integrar engenharia, arquitetura, design, produção, suprimentos, construção, comissionamento, operação e manutenção ao longo do ciclo de vida do ativo. A problemática está na dificuldade de trabalhar o sistema brownfield (documentação incompleta e/ou desatualizada) em indústrias grandes, com divergências entre condição física e registros existentes, interferências entre instalações novas e existentes, inconsistências entre modelos e listas, perda de informações nas transições entre projeto, construção e operação. Objetiva-se estruturar um sistema que organize de forma hierárquica e codifique áreas, sistemas, subsistemas e ativos. Como requisitos de informação por etapa do ciclo de vida, tem-se como base os conceitos de LOD, LOG, LOI e LOIN; um modelo de matriz de rastreabilidade entre modelos, documentos, listas de materiais, compras, comissionamento e manutenção; e categorias de inconsistência com indicadores candidatos de qualidade da informação. Apresenta-se metodologia de caráter qualitativo, exploratório, baseada em revisão bibliográfica, análise documental, normas ABNT e ISO, padrões BIM e informações públicas da SABIC. O estudo propõe uma estrutura conceitual de cinco componentes (hierarquia e codificação, matriz de requisitos de informação, modelo de matriz de rastreabilidade, categorias de inconsistência e indicadores, que futuramente pode ser validada estudos aplicados.",
+      "authors": [
+        "Jacqueline Aparecida Goncalves Fernandes de Castro",
+        "Ana Flávia Pontes Vieira",
+        "Fernanda Camila Martinez Delgado",
+        "Rodolfo Nucci Porsani",
+        "Letícia Di Giorgio"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.59237/fibinova.v6i.975",
+      "url": "https://doi.org/10.59237/fibinova.v6i.975",
+      "pdf_url": "https://doi.org/10.59237/fibinova.v6i.975",
+      "venue": "Revista FIBinova.",
+      "score": 20,
+      "matched_terms": [
+        "BIM",
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "论文针对氮肥工业装置在运营区与新建工程并存的棕地条件下，BIM管理面临文档不全、模型与物料清单不一致及信息移交丢失等问题，提出一个由层级编码、信息需求矩阵、可追溯性矩阵、不一致类别与指标等五个部分组成的集成概念框架，并以SABIC Agri-Nutrients为情境参考，采用文献综述、文档分析及相关标准进行构建。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:34.537623+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242001108",
+      "title": "4D-BIM for Construction Workspace Conflicts and Tower Crane Safety",
+      "abstract": "The construction site and construction machinery are often in the same place. Discoordination may result in a delay of the project. Based on the existing literature and case studies of the Xiamen Haicang Tunnel and Guangzhou West Tower, this paper investigates how the combination of Building Information Modelling (BIM) and construction timelines can be employed to identify and manage conflicts. 4D-BIM can be used to present the sequence of tasks and space distribution at different stages of construction, helping supervisors determine changes in the construction plan, identify equipment-building clashes, and assess the impact of these modifications on the overall design. Workplace conflicts are physical confrontations and other dangers that can result from the behaviour of co-workers at the construction site. The two cases show different problems: the first is that the current progress of tunnel construction deviates from the original design, and the second is that there has been a change in the spatial arrangement of tower cranes and structural frameworks during the construction of high-rise buildings. Determine the root causes of such conflicts and then take corresponding measures to address the problems in the construction or machinery. According to the particular features of the project and its construction stage, appropriate assessments will be carried out for the machinery, and any modifications will be approved later. These processes will help to maintain the model consistency with the on-site realities and facilitate construction scheduling and security oversight.",
+      "authors": [
+        "Yiwen Dong"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.54254/2753-8818/2027.39672",
+      "url": "https://doi.org/10.54254/2753-8818/2027.39672",
+      "pdf_url": null,
+      "venue": "Theoretical and Natural Science",
+      "score": 20,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "以厦门海沧隧道和广州西塔为案例，探讨将BIM与施工进度结合形成4D-BIM以识别和管理施工空间冲突，通过呈现不同施工阶段的任务顺序与空间分布，辅助管理者发现设备与建筑碰撞并评估方案变更影响，从而维护模型与现场一致性并支持施工调度与安全监管。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:36.330328+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242024321",
+      "title": "A review of BIM guidelines and frameworks in the Construction Industry",
+      "abstract": "Building Information Modelling (BIM) has the potential to improve efficiency and productivity in the architecture, engineering, and construction (AEC) industry. Thus, many government authorities, corporate institutions, and organisations have therefore developed standards, frameworks and guidelines to support BIM adoption. This study reviews government-approved BIM guidelines, standards, and frameworks to establish their areas of coverage and the similarities and disparities between them. A structured comparative review was conducted on 55 government-approved BIM guidelines and framework documents published across the United States, Europe, and Asia, and each document was coded against six coverage categories. The results identified project planning, modelling requirements, and data exchange as the main similarities across the reviewed government-approved BIM guidelines and framework documents. In contrast, the main disparities were found in the document scope, level-of-detail definition, and the specific purpose for which BIM is applied across the reviewed countries. These differences limit the consistency of information delivery, model development, and BIM application, thereby reducing the effectiveness of implementation.",
+      "authors": [
+        "Oluwaseun Enoch Akindele",
+        "Saheed O Ajayi"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.25448/lbu.35140057",
+      "url": "https://doi.org/10.25448/lbu.35140057",
+      "pdf_url": "https://doi.org/10.25448/lbu.35140057",
+      "venue": "Leeds Beckett Repository (Leeds Beckett University)",
+      "score": 20,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究对来自美国、欧洲和亚洲的55份政府认可的BIM指南与框架文件进行结构化比较审查，并按六个覆盖类别编码，发现项目规划、建模要求和数据交换是主要共性，而文件范围、细节层次定义及BIM应用目的存在明显差异，这些差异影响信息交付、模型开发与BIM应用的一致性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:37.717660+00:00"
     },
     {
       "source": "OpenAlex",
@@ -81,10 +384,225 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦建筑5.0与数字化转型，通过文献综述识别出信息物理技术与数字孪生、CDE信息基础设施、社会5.0社会维度、可持续性与韧性、质量管理五大主题集群，指出数字孪生与CDE在施工执行阶段的实证集成研究缺失、数字化转型社会维度研究不足及三大支柱整合薄弱等关键研究空白，为BIM与CDE协同支撑建筑5.0落地提供了综述性贡献。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:15.975079+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241939875",
+      "title": "Digital Readiness for Responsible Technology Adoption in South African Quantity Surveying: The Role of Transformational Leadership",
+      "abstract": "Digital technologies such as Building Information Modelling (BIM), artificial intelligence, automation and digital platforms are reshaping quantity surveying, but responsible adoption depends on organisational readiness rather than tool availability alone. This paper examines the role of transformational leadership in organisational digital readiness for the responsible adoption of technology in South African quantity surveying practice. A cross-sectional quantitative survey was conducted among professionally registered quantity surveyors. Invitations were distributed to 153 potential respondents, and 39 usable responses were analysed. The questionnaire measured transformational leadership across six competency domains and digital readiness across four dimensions: digital strategy, business model, enablers and orchestration. Descriptive statistics and Pearson correlation analysis were used to assess leadership prevalence, readiness levels and associations between the constructs. Transformational leadership behaviours were strongly reported, with the Social and Execution domains rated highest. Organisational digital readiness was moderate rather than high. Enablers were the strongest readiness dimension, suggesting some progress in IT infrastructure, digital skills and training; weaker areas included formal digital roadmaps, digital revenue streams, governance structures and performance measurement. Contrary to the expected positive relationship, the overall association between transformational leadership and digital readiness was negligible (average r ≈ –0.03), and the few statistically significant item-level correlations were negative. The paper provides sector-specific evidence that strong transformational leadership can coexist with only moderate digital transformation readiness. It therefore challenges leadership-centric assumptions about technology adoption and argues that responsible digital transformation in quantity surveying requires complementary organisational capabilities, including strategy, governance, resourcing, business model development, and implementation systems. The findings are relevant to built-environment firms seeking to integrate emerging technologies without weakening professional judgement, accountability or strategic control.",
+      "authors": [
+        "Phumeza Tshikila",
+        "Gerrit Crafford"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.25448/lbu.35140102",
+      "url": "https://doi.org/10.25448/lbu.35140102",
+      "pdf_url": "https://doi.org/10.25448/lbu.35140102",
+      "venue": "Leeds Beckett Repository (Leeds Beckett University)",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "研究以南非注册工料测量师为对象，通过153人受邀、39份有效问卷的横截面调查，测量变革型领导六项能力与数字准备度四个维度，发现变革型领导普遍较强但组织数字准备度仅中等，二者总体相关性接近于零，提示领导力强并不必然带来BIM等技术的负责任采纳。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:39.677667+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241946645",
+      "title": "Navigating AI and Digital Technologies in Construction: A Risk-Based Approach to Sustainability and Social Impact",
+      "abstract": "The rapid development of Artificial Intelligence (AI) and digital technologies in construction brings both opportunities and challenges for green ecological engineering. While technologies such as Building Information Modelling (BIM) and AI-driven analytics can elevate environmental and social outcomes, decisions related to adopt or delay implementation carry substantial risks. These risks can include operational inefficiency, financial uncertainty, regulatory non-compliance, and neglect of ecological and societal responsibilities. This paper takes a conceptual approach to examine how technological decisions and indecisions shape sustainability outcomes within construction management. By reviewing existing literature and industry practices, it highlights how factors such as organisational readiness, cost pressures, and uncertainty often lead to either rushed implementation or delayed integration of new technologies. The study proposes a risk-based framework that links technological adoption and indecision to sustainability and social outcomes. This framework provides construction managers with practical guidance to ensure that AI and digital innovations are implemented in ways that support ecological and societal goals.",
+      "authors": [
+        "Nadine Abu-Shaaban",
+        "Eman Alswaity"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.25448/lbu.35131453",
+      "url": "https://doi.org/10.25448/lbu.35131453",
+      "pdf_url": "https://doi.org/10.25448/lbu.35131453",
+      "venue": "Leeds Beckett Repository (Leeds Beckett University)",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究以建筑施工中人工智能与BIM等数字技术为对象，采用概念性文献综述方法，探讨技术采纳或延迟决策如何影响可持续性与社会效益，并提出将技术采纳与犹豫决策关联至可持续及社会成果的风险框架，为管理者提供实践指导。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:41.153747+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241972362",
+      "title": "Exploring the Potential Impact of Artificial Intelligence in Australian Engineering Project and Asset Management",
+      "abstract": "There is ongoing interest in the use of intelligent systems and processes in engineering project management, design, construction and ongoing asset management; internationally and across Australia. The advent of artificial intelligence (AI) has further enhanced resource efficiency, reduction of construction waste, promoting circular construction practices, improving interdisciplinary coordination and strengthening overall project performance and asset management processes. Across Australia, the development of engineering project and asset management is being increasingly driven by the growing complexity of, and demand for, infrastructure delivery in both urban and rural areas. This complexity has intensified the demand for smarter and more sustainable practices in engineering design, construction, asset management, mining and the development and use of tourist and related facilities. It is important to manage energy consumption and greenhouse gas emissions, and to achieve relevant United Nations Sustainable Development Goals. Good design practices that utilize advanced practices like building information modelling (BIM), attention to sustainable construction and life cycle management processes, along with the integration of advanced digital technologies, have the potential to improve the achievement of sustainability targets as well as improving efficiency. Such technologies are increasingly being enhanced by the use of AI. Meanwhile, there are barriers that continue to constrain the widespread adoption and utilization of AI in Australian civil engineering design and construction project and asset management. These barriers include challenges associated with system interoperability, the relatively high energy consumption required by AI systems, the requirement to enhance AI competencies relating to the utilization of AI systems, and other factors that can make their implementation difficult, costly or unsuccessful. Exploring and addressing these barriers is essential to unlocking the full potential of intelligent design and construction systems, and to the enhancement of the value and impact of AI. These, along with advanced uses of BIM and other smart construction and asset management systems, are important supporting mechanisms that need to become positive contributors to an improved/future-ready smart Australia, in which the built environment delivers positive sustainable benefits for community.",
+      "authors": [
+        "David Thorpe",
+        "Nasim Aghili",
+        "Kylie Munn",
+        "Haywantee Rumi Ramkissoon"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.25448/lbu.35133874",
+      "url": "https://doi.org/10.25448/lbu.35133874",
+      "pdf_url": "https://doi.org/10.25448/lbu.35133874",
+      "venue": "Leeds Beckett Repository (Leeds Beckett University)",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究聚焦澳大利亚工程设计与资产管理领域，探讨人工智能结合建筑信息模型（BIM）等技术在提升资源效率、减少施工浪费、促进循环建造及改善跨专业协调方面的潜力，同时分析系统互操作性不足与AI高能耗等制约其广泛应用的障碍。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:43.012876+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241995198",
+      "title": "Practical Dilemmas and Collaborative Pathways of Sustainable Management in Construction Projects",
+      "abstract": "Against the backdrop of the \"dual carbon\" strategy driving the green and low-carbon transformation of the construction industry, this study reviews research achievements on construction project management under sustainable development. This article analyzes the current development status of the industry from two dimensions: policy environment guidance and application of digital technologies. Currently, the national and local governments have successively introduced policies on green buildings and intelligent construction. However, the industry as a whole still faces problems such as limited proportion of demonstration projects and the fixation of traditional thinking in ordinary projects; Building Information Modeling (BIM) and smart construction sites are gradually being promoted, but the application is highly polarized. Based on this, three core dilemmas existing in the current practice are summarized：sustainability concepts constrained by cost and schedule factors, shortcomings in supervision and supporting management systems, and insufficient reserves of interdisciplinary engineering management talent. The research finds that the root cause of cost-related challenges lies in management mindset rather than green technologies themselves. Therefore, establishing locally adapted management mechanisms should not rely solely on digital technologies but must also strengthen institutional oversight and talent development simultaneously, offering valuable insights for construction enterprises pursuing green project management. Furthermore, it emphasizes that only through coordinated efforts—technological empowerment, institutional safeguards, and talent support—can sustainable principles be effectively implemented in construction projects, thereby advancing the construction industry toward green, low-carbon, and high-quality development.",
+      "authors": [
+        "高逸峰"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.54254/2753-8818/2027.39651",
+      "url": "https://doi.org/10.54254/2753-8818/2027.39651",
+      "pdf_url": null,
+      "venue": "Theoretical and Natural Science",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究围绕“双碳”战略下建筑项目可持续管理的实践困境展开，从政策引导与数字技术应用两方面分析行业现状，指出BIM与智慧工地推广呈两极分化，并归纳出成本工期制约理念、监管与配套制度不足、跨学科人才储备薄弱三重困境，提出技术赋能、制度保障与人才支撑协同推进的路径。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:44.608107+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242011115",
+      "title": "Memory-centric heritage building information modelling (HBIM): A collect-store-recall workflow for integrating tangible and intangible cultural heritage",
+      "abstract": "",
+      "authors": [
+        "Ridha Farajalah",
+        "Tigin TÖRE"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1016/j.daach.2026.e00618",
+      "url": "https://doi.org/10.1016/j.daach.2026.e00618",
+      "pdf_url": null,
+      "venue": "Digital Applications in Archaeology and Cultural Heritage",
+      "score": 14,
+      "matched_terms": [
+        "building information modelling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究聚焦遗产建筑信息建模（HBIM），提出一种以记忆为中心、包含采集—存储—回溯环节的工作流程，用于整合物质与非物质文化遗产，为HBIM中两类遗产信息的协同组织提供方法框架。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:46.696735+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241975497",
+      "title": "Assessment of Sustainable Options in Tunnel Diameter Selection for the HızRay High-Speed Rail Line",
+      "abstract": "This study investigates the feasibility and sustainability implications of tunnel diameter selection for the HızRay urban high-speed rail line -conceived as a mobility vision project for Istanbul- within the framework of sustainable transport policy and low-carbon infrastructure design. Although an internal diameter of 6.7 m is generally adopted for conventional high-speed railway projects in accordance with international standards, it exceeds the capacity of Turkey's existing tunnel boring machine fleet and requires new machine investment. This research questions whether the existing fleet with a 5.7 m internal diameter meets the operational requirements of HızRay (140 km/h operating speed) through a multidisciplinary set of simulations. Within the scope of the study, piston effect and pressure fluctuation analyses, catenary-electrical-rail system integration, and Building Information Modeling based sustainability assessments are presented. Analyses supported by simulations indicate that a 5.7 m diameter remains within comfort limits. Furthermore, it was determined that reducing the tunnel diameter lowers total costs and external costs associated with embodied carbon emissions by decreasing excavation volume and material usage. Consequently, it is shown that an optimized tunnel diameter strategy offers a low-carbon and cost-effective sustainable approach for urban infrastructure projects.",
+      "authors": [
+        "Sami Cankat Tanrıverdi",
+        "Nergül İştahlı",
+        "Setenay Yavaş",
+        "Ceyhun Avşar"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.25448/lbu.35132959",
+      "url": "https://doi.org/10.25448/lbu.35132959",
+      "pdf_url": "https://doi.org/10.25448/lbu.35132959",
+      "venue": "Leeds Beckett Repository (Leeds Beckett University)",
+      "score": 12,
+      "matched_terms": [
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "研究以伊斯坦布尔HızRay城市高速铁路为对象，通过活塞效应与压力波动模拟、接触网—电气—轨道系统集成分析及基于建筑信息模型的可持续性评估，检验5.7米内径隧道在140公里/小时运营速度下是否满足要求。结果表明该直径仍在舒适度限值内，且减小开挖量与材料用量可降低总成本及隐含碳排放相关外部成本，为城市基础设施提供低碳经济的隧道直径优化策略。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:48.378693+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241992701",
+      "title": "Advanced digital technologies in construction and demolition waste management: A systematic literature review",
+      "abstract": "Efficient construction and demolition waste (CDW) management is a critical challenge in achieving circular economy goals in the construction sector, and recent advances in digital technologies have created new opportunities to improve the monitoring, prediction, sorting, recycling, and reuse of CDW. This study aims to analyze the development of research on the application of advanced digital technologies in CDW management. To this end, a bibliometric review of 684 publications (1997 – 31 March 2026) indexed in the Web of Science Core Collection™ was conducted. The results indicate rapid growth in the number of publications since 2018, accompanied by increasing application of artificial intelligence, building information modeling, and other data-driven approaches. Building on the bibliometric analysis, this study synthesizes research published between 2019 and 31 March 2026, examining the application of advanced digital technologies across five major thematic areas of CDW management, namely waste monitoring and prediction, sorting and recycling, reverse supply chains, material reuse platforms and digital marketplaces, and decision support tools for sustainable CDW management. A meta-analysis further synthesizes the findings across these thematic areas by examining life cycle integration, geographical concentration, and the primary barriers to the implementation and scalability of advanced digital technologies. The study highlights a shift towards integrated digital solutions while identifying key challenges and future research directions related to technology integration, data standardization, practical implementation, and broader sociotechnical issues.",
+      "authors": [
+        "Artūras Kaklauskas",
+        "Laura Tūpėnaitė",
+        "Natalija Lepkova",
+        "Julija Semionova",
+        "Gintvile Bagdonaviciute"
+      ],
+      "published": "2026-12-01",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.1016/j.clwas.2026.100607",
+      "url": "https://doi.org/10.1016/j.clwas.2026.100607",
+      "pdf_url": "https://doi.org/10.1016/j.clwas.2026.100607",
+      "venue": "Cleaner Waste Systems",
+      "score": 12,
+      "matched_terms": [
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究对Web of Science核心合集1997年至2026年3月收录的684篇文献开展文献计量分析，系统梳理人工智能、建筑信息模型等先进数字技术在建筑拆除废弃物管理中的应用，并归纳监测预测、分选回收、逆向供应链、再利用平台与决策支持等主题及实施障碍。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:50.111314+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7242028764",
+      "title": "BIM-Based Dynamic Assessment of Building Smart Readiness: Towards a Data- and Model-Informed SRI Method C",
+      "abstract": "Advanced building automation and intelligent control strategies play an important role in improving building energy efficiency and supporting sustainable operation. However, their effectiveness depends on both available functionalities and their actual operation. Conventional Smart Readiness Indicator (SRI) assessments primarily evaluate installed automation capabilities, with limited consideration of operational performance. This paper proposes a Building Information Modeling (BIM)-based framework for dynamic smart-readiness assessment, contributing to the development of the prospective SRI Method C. The framework integrates Industry Foundation Classes (IFC), Brick Schema, operational measurements, and automatically generated Digital Twin (DT) models in MATLAB/Simulink. The original contribution lies in a structured methodology translating measured and model-derived variables into functionality, domain, and impact-level assessments used to calculate an experimental time-dependent indicator, SRI(t). The approach distinguishes installed automation capabilities from their observed operational performance under changing conditions. The methodology is demonstrated using operational data from 51 thermal zones of Lawrence Berkeley National Laboratory Building 59. Temporal analyses, operational scenarios, and sensitivity tests demonstrate the applicability of the framework while identifying limitations related to data availability, assessment criteria, and model accuracy. The proposed approach complements conventional SRI Methods A and B, supporting further development of dynamic assessment procedures for sustainable building operation and lifecycle management.",
+      "authors": [
+        "Gabriela Walczyk",
+        "Andrzej Ożadowicz"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.20944/preprints202611.3153.v1",
+      "url": "https://doi.org/10.20944/preprints202611.3153.v1",
+      "pdf_url": "https://doi.org/10.20944/preprints202611.3153.v1",
+      "venue": "Preprints.org",
+      "score": 49,
+      "matched_terms": [
+        "BIM",
+        "bim-based",
+        "building information modeling",
+        "digital twin",
+        "IFC",
+        "industry foundation classes"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该研究提出一种基于BIM的动态智能就绪度评估框架，服务于SRI方法C的开发，融合IFC、Brick Schema、运行实测数据及MATLAB/Simulink自动生成的数字孪生模型，将实测与模型变量转化为功能、领域和影响层面评估以计算随时间变化的实验性指标SRI(t)，并利用劳伦斯伯克利国家实验室59号楼51个热区的运行数据验证其适用性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:51.631173+00:00"
     },
     {
       "source": "OpenAlex",
@@ -110,7 +628,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对BIM模型中数据缺失降低工程量清单可靠性的问题，提出基于极端梯度提升（XGBoost）的机器学习框架，对住宅公寓综合体BIM工程量清单数据进行缺失值模拟与预测补全，预测准确率在77.5%至92.2%之间，类别与材料特征优于几何属性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:45:52.862540+00:00"
@@ -128,10 +646,10 @@
         "Kay Smarsly"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.52825/ocp.v12i.3697",
       "url": "https://doi.org/10.52825/ocp.v12i.3697",
-      "pdf_url": "https://doi.org/10.52825/ocp.v12i.3697",
+      "pdf_url": "https://www.tib-op.org/ojs/index.php/ocp/article/download/3697/4050",
       "venue": "Open Conference Proceedings",
       "score": 41,
       "matched_terms": [
@@ -142,7 +660,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "以IFC标准表达的BIM模型为对象，将其转换为含建筑构件、空间包含与连通关系的属性图，并借助模式引导的Text2Cypher机制把自然语言巡检请求转为图查询，检索任务子图后生成世界状态供分层任务网络规划；在三个IFC-Bench-v2模型上以53条查询评估检索，14B模型正确率达96.2%，且能力约束可使规划不可行性显式呈现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:17.773709+00:00"
@@ -158,7 +676,7 @@
         "Balázs Nagy"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.3311/ppci.43479",
       "url": "https://doi.org/10.3311/ppci.43479",
       "pdf_url": "https://pp.bme.hu/ci/article/download/43479/24837",
@@ -171,7 +689,7 @@
         "IFC"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究以布达佩斯技术与经济大学物理馆为对象，构建“历史数字孪生”框架，将LoRaWAN物联网温湿度传感数据映射至符合IFC标准的HBIM模型，形成动态空间数据容器，用于评估室内环境质量与居住舒适度并识别供热故障与湿热风险。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:19.602926+00:00"
@@ -225,7 +743,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究以长跨桥梁施工为对象，采用案例研究法构建三维BIM模型并集成四维进度模拟与五维成本估算，结果显示BIM使设计碰撞检测精度提升约25%、工期缩短约12%、材料量估算误差低于1%，表明其在提升时间、成本与协调效率方面具有有效性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:45:54.378884+00:00"
@@ -259,7 +777,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-10-22T05:05:20.767393+00:00",
       "first_seen": "2026-10-24T04:50:10.593433+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -271,10 +789,10 @@
         "Sohrab Donyavi"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24674677",
       "url": "https://doi.org/10.5281/zenodo.24674677",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24674677",
+      "pdf_url": "https://zenodo.org/records/24674678/files/exploring-the-challenges-and-opportunities-of-integrating-blockchain-and-bim-in-sustainable-construc-IJERTV15IS111618.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 20,
       "matched_terms": [
@@ -282,7 +800,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦英国可持续施工管理，结合ISO 19650与《2022年建筑安全法》的监管背景，提出一种分层架构：模型仍存于公共数据环境，仅将哈希值、状态变更和碳数值锚定在区块链账本上，并以一栋六层钢筋混凝土办公楼框架为案例进行设计阶段评估。结果表明，该组合流程可将常规信息处理时间减少约55%至97%，主要障碍在于源头数据质量、节点治理、供应链技能及账本记录的法律地位。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:23.159315+00:00"
@@ -297,10 +815,10 @@
         "Ronyclei Raimundo da Silva"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.23900/artefactum.v25i15.178",
       "url": "https://doi.org/10.23900/artefactum.v25i15.178",
-      "pdf_url": "https://doi.org/10.23900/artefactum.v25i15.178",
+      "pdf_url": "https://artefactumjournal.com/index.php/artefactum/article/download/6224/4406",
       "venue": "Artefactum",
       "score": 20,
       "matched_terms": [
@@ -308,7 +826,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究通过文献综述分析BIM在建筑项目管理中对信息整合与决策支持的贡献，从项目管理、信息整合和决策支持三个维度考察六篇文献，发现BIM有助于专业间协调、冲突识别及技术与预算信息用于方案评估，但存在互操作性、文件共享和交付期限等局限，结论认为BIM需配合适当的管理程序与团队协调才能支持有依据的决策。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:25.566336+00:00"
@@ -322,19 +840,21 @@
         "Slávek Zbirovský"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24679614",
       "url": "https://doi.org/10.5281/zenodo.24679614",
       "pdf_url": "https://doi.org/10.5281/zenodo.24679614",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 18,
       "matched_terms": [
-        "scan-to-bim",
-        "BIM"
+        "BIM",
+        "scan-to-bim"
       ],
       "ai_summary_zh": "该发布提供SYNBLAP-1k数据集的读取器、一致性检查器和逐构件scan-to-BIM评分器，并附带自测试功能，用于支持扫描到BIM重建结果的自动化校验与评估。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-01T16:20:27.065483+00:00"
+      "ai_summary_updated_at": "2026-12-01T16:20:27.065483+00:00",
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -345,7 +865,7 @@
         "Sapkal Rajendra Nandkishor"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.48175/ijarsct-41237",
       "url": "https://doi.org/10.48175/ijarsct-41237",
       "pdf_url": "https://doi.org/10.48175/ijarsct-41237",
@@ -356,7 +876,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦建筑与土木工程图纸协调不足引发的施工缺陷，通过文献综述与实践分析框架，将协调问题归类为尺寸、位置、标高、洞口、详图、规格及修订控制等类型，并提出涵盖图纸核验、基准检查、叠图审查、跨专业评审与受控修订的系统化识别与缓解流程，同时指出BIM与自动碰撞检测可辅助早期发现，但有效协调仍依赖明确职责与规范文档管理。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:28.795453+00:00"
@@ -372,7 +892,7 @@
         "О.М. Лобода"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.30525/2256-0742/2026-12-5-282-298",
       "url": "https://doi.org/10.30525/2256-0742/2026-12-5-282-298",
       "pdf_url": "https://doi.org/10.30525/2256-0742/2026-12-5-282-298",
@@ -383,7 +903,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究以乌克兰战后重建为对象，基于RDNA5等2019—2025年数据，结合系统分析与情景建模，构建涵盖制度、金融、数字技术、循环经济与社会振兴的综合战略管理框架，强调以BIM等数字技术推动重建从碎片化修复转向一体化治理。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:30.609652+00:00"
@@ -411,7 +931,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建了KostenLab交互环境，将BIM/IFC产品信息与持久化施工过程模型及派生时间网络相连接，支持围绕混凝土主体对钢筋和模板构件进行分组，从而不必复刻IFC对象分解。采用设计科学研究方法，通过归档实验与三个受控案例验证了工序持续时间的数量/速率规则一致性、关系端点可解析性及依赖图无环性，并借助溯源审计区分计算输出与预设指标。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:45:56.233665+00:00"
@@ -428,7 +948,7 @@
         "Sergio Coll"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.1016/j.culher.2026.11.007",
       "url": "https://doi.org/10.1016/j.culher.2026.11.007",
       "pdf_url": "https://doi.org/10.1016/j.culher.2026.11.007",
@@ -438,7 +958,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对历史砌体拱顶原始几何定义缺失的问题，提出利用地面激光扫描点云进行几何形态评估的简化方法，比较手工建模、基于RANSAC的自动建模与二次计算三种策略生成参考形状，并在马略卡大教堂哥特式拱顶上验证，表明自动方法精度相当且显著减少处理时间与主观性，为结构诊断及HBIM语义对象集成提供开源可复现流程。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:32.369249+00:00"
@@ -466,7 +986,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对建筑与建成环境教育中数字能力培养缺乏系统框架的问题，提出由纽卡斯尔大学建筑与建成环境学院开发的五年期数字卓越框架DEF2030，包含以人为本价值观、十个数字能力领域和五大战略支柱三层结构，并借助含BIM查看器、游戏化采购与数字孪生的PixelSpace实验室落地实施，为整合BIM、数字孪生等新兴技术提供了可审计的院校级模型。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:45:58.917426+00:00"
@@ -481,7 +1001,7 @@
         "Václav Nežerka"
       ],
       "published": "2026-11-30",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24680408",
       "url": "https://doi.org/10.5281/zenodo.24680408",
       "pdf_url": "https://doi.org/10.5281/zenodo.24680408",
@@ -492,7 +1012,9 @@
       ],
       "ai_summary_zh": "SYNBLAP-1k数据集包含1,005个程序化生成的建筑IFC4模型及配套模拟地面激光扫描点云，每个扫描点均带有19类语义标签和可解析至IFC GlobalId的实例编号，共约804亿个标注点，为BIM与点云语义分割研究提供大规模基准数据。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-01T16:20:34.377432+00:00"
+      "ai_summary_updated_at": "2026-12-01T16:20:34.377432+00:00",
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -503,7 +1025,7 @@
         "Bjarne Kortmann"
       ],
       "published": "2026-11-29",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24664139",
       "url": "https://doi.org/10.5281/zenodo.24664139",
       "pdf_url": "https://doi.org/10.5281/zenodo.24664139",
@@ -517,7 +1039,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究探讨将建筑信息建模（BIM）方法迁移至考古发掘记录，提出“考古信息建模”（AIM）概念，并基于开放标准IFC与开源软件Bonsai，把埃塞俄比亚Yeha一处两周发掘的完整记录转入地理参照的四维数据库。案例显示IFC语义本体可映射绝大多数发掘实体，但高细节几何处理仍存技术局限，需界面优化与子类标准化等后续工作。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:36.688185+00:00"
@@ -624,7 +1146,7 @@
         "ifc model"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "IfcUSD 1.1.0实现IFC建筑模型与OpenUSD之间的双向完整转换，支持将USD舞台重建为IFC模型或从任意USD场景创建IFC元素，并借助标准IFC机制扩展机器人与仿真数据（含物理属性、轨迹时间序列及语义分类），通过合并模式仅更新变更内容而不删除缺失构件，保证转换可复现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:44.860083+00:00"
@@ -651,7 +1173,7 @@
         "ifc model"
       ],
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该数据集汇集德国亚琛Domhof 6建筑的现状资料，包括现场照片、现有及设计图纸和一个IFC模型，由亚琛工业大学建筑学院设计计算团队创建，作为Oliver Schulz博士论文的组成部分。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:20:46.489189+00:00"
@@ -667,7 +1189,7 @@
         "Farzad Pour Rahimian"
       ],
       "published": "2026-11-28",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24628608",
       "url": "https://doi.org/10.5281/zenodo.24628608",
       "pdf_url": "https://doi.org/10.5281/zenodo.24628608",
@@ -682,7 +1204,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:46:00.780735+00:00",
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -707,7 +1229,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对伊拉克现有医疗机构运维中的BIM应用，重新分析345份问卷（185个五级量表题项），发现各题组间相关极高、区分效度不足，仅能提取单一主导因子，说明问卷未测得分明的多维构念；据此结合访谈主题与BIM-FM文献提出四支柱实施框架，但该框架尚未验证，需在设施层面开展前瞻性评估。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:46:02.959028+00:00"
@@ -841,7 +1363,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:46:09.281994+00:00",
       "first_seen": "2026-12-01T16:20:10.473355+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -871,7 +1393,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-29T07:45:16.526652+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建了基于云端的协作决策支持系统IDROM-fit，将既有住宅节能改造的诊断、方案比选与改造后监测整合于同一生命周期流程，融合openBIM/IFC模型 federation、审批工作流、能耗评估、工业化干式改造方案目录及物联网室内温湿度监测数据流，并通过受控测试与含预制围护结构、热泵和光伏系统的回溯性住宅案例初步验证了BIM与物联网联动工作流的可行性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:18.261180+00:00"
@@ -935,7 +1457,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-29T07:45:16.526652+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对IFC模式复杂嵌套导致非专业用户难以访问建筑信息的问题，提出IfcLLM框架，融合关系型与图表示并按查询类型路由至更合适的后端，借助大语言模型智能体迭代重试与精化，在三个IFC模型的30个查询场景中最高达96%准确率，并展示开源权重模型本地部署潜力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:21.877475+00:00"
@@ -962,7 +1484,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-29T07:45:16.526652+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "以五篇文献为样本，采用描述性、探索性质性文献综述与内容分析法，考察BIM如何提升小型工程企业在施工管理中的竞争力，发现其有助于项目协调、4D进度控制、预算精度与团队协作，但初始时间、资金与培训投入构成主要障碍，竞争优势取决于将BIM内化为工作方法而非仅购置技术。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:23.630881+00:00"
@@ -1018,7 +1540,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-09T06:55:50.949485+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该数据集围绕澳大利亚建筑项目中BIM与沉浸式技术（ImT）集成标准的优先级排序，采用德尔菲法与层次分析法（AHP）相结合的混合方法构建，为识别和权衡各项集成标准的重要性提供数据支撑。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-09T06:55:58.626683+00:00"
@@ -1207,7 +1729,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:33.951785+00:00",
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1232,7 +1754,7 @@
         "scan-to-bim"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述系统梳理了从点云自动生成建筑结构BIM的框架，突破以往仅关注几何维度的局限，涵盖需求、几何、结构关系与结构信息丰富四个维度，提出含需求分析、数据采集、预处理、几何建模、结构丰富与验证的六步框架，并指出数据融合、多模态语言模型与自动合规检查等未来研究方向。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:09:54.886643+00:00"
@@ -1260,7 +1782,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究面向葡萄牙建筑许可场景，提出基于开源工具与开放标准的端到端合规检查Web应用原型，内置可视化编程语言并借助领域模型将本地术语映射为IFC标准，实现自定义许可规则创建与IFC模型自动核查。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:09:56.574572+00:00"
@@ -1274,10 +1796,10 @@
         "Karol Zawada"
       ],
       "published": "2026-11-26",
-      "updated": "2026-11-29T10:15:13.290424",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24561480",
       "url": "https://doi.org/10.5281/zenodo.24561480",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24561480",
+      "pdf_url": "https://zenodo.org/records/24561481/files/Standardy_BIM_i_Normy_prezentacja.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 23,
       "matched_terms": [
@@ -1289,7 +1811,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:09:58.384357+00:00",
       "first_seen": "2026-11-29T07:45:16.526652+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1524,7 +2046,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对道路线性基础设施BIM项目中IFC 4.3模型导出与验证问题，面向ISTRAM平台开发了可复现流程，用于量化导出模型保留的信息量，并形成可操作的方法指南，借助IDS形式化信息需求弥补仅靠目视检查无法发现分类缺失、属性集不完整或空间关系断裂的不足。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:46:13.479440+00:00"
@@ -1554,7 +2076,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-27T08:51:25.812349+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对美国108名建筑从业者的结构化调查显示，64.8%的组织已使用BIM，但应用多集中于3D可视化（78.8%）与设计协调（72.9%），4D及以上能力仅占10.6%–28.2%，且仅32.4%的用户在至少半数项目中结合4D以上应用。研究还发现openBIM认知度有限（23.5%）、约半数受访者使用过IFC文件，并将技能人才缺乏、变革阻力与初始成本列为主要障碍，据此区分了BIM采用与BIM集成，为培训、数据交换标准与互操作性举措提供参考。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:27.770360+00:00"
@@ -1670,7 +2192,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:34.172025+00:00",
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1683,7 +2205,7 @@
         "Jie Zhu"
       ],
       "published": "2026-11-25",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.1007/s44163-026-02235-7",
       "url": "https://doi.org/10.1007/s44163-026-02235-7",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02235-7.pdf",
@@ -1695,7 +2217,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-27T08:51:25.812349+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建了基于BIM的AI驱动预测性数字孪生框架，利用含1200条项目记录和28个属性的BIM-AI集成数据集，经均值插补、IQR异常值处理、归一化及独热编码后，以10%成本或工期阈值为偏差标注，并引入可解释的成本比、工期比和资源强度特征，采用随机森林进行分类预测与特征重要性分析，实现95.6%准确率和98.2%的ROC-AUC，识别出设备利用率、异常评分和材料用量为最关键预测因子，为施工成本偏差检测、风险评估和可解释决策支持提供主动控制手段。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:36.395320+00:00"
@@ -1860,7 +2382,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:43.603470+00:00",
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1919,7 +2441,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究结合PRISMA 2020系统文献综述与多案例研究，梳理3D高斯泼溅（3DGS）的基本原理及其在建筑全生命周期中的应用，将74项研究归纳为十大应用主题，并通过八个用例及3DGS到IFC转换流程分析其定位。结果表明3DGS并非毫米级几何测量的替代方案，而是以感知为中心的补充表征层，在逼真可视化、反射透明表面、低成本快速采集及连接实景捕捉、BIM与人工智能方面具有潜力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:16.911423+00:00"
@@ -2082,7 +2604,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:26.956095+00:00",
       "first_seen": "2026-11-27T08:51:25.812349+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2270,7 +2792,7 @@
         "scan-to-bim"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦历史建筑保护与能源可持续性的平衡问题，采用扫描到建筑信息模型（Scan-to-BIM）方法，为文化遗产建筑的节能改造与历史风貌维护提供技术途径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:54:49.795551+00:00"
@@ -2302,7 +2824,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:19.959559+00:00",
       "first_seen": "2026-11-29T07:45:16.526652+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2384,7 +2906,7 @@
         "ifc models"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究提出一种半自动逐构件工作流，将三座历史砖石礼拜堂的十二个点云子集转换为简化且语义分类的IFC4模型，并记录各构件几何来源为测绘导出、混合或预设。所有模型通过IFC验证与闭合网格检查，双向点云对比显示测绘导出几何与点云吻合最佳，预设厚度可使体积变化达20%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:54:55.625154+00:00"
@@ -2415,7 +2937,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:54:57.088409+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2512,7 +3034,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究钢筋混凝土框架建筑中建筑、结构与计算模型间的信息交换，提出基于Revit经IFC传输至SAPFIR并准备LIRA-SAPR计算简图的流程，并设定几何、属性、计算连接及模型版本的校验准则，通过框架与工程管网示例说明不一致的识别、记录与修正后复核。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:03.902679+00:00"
@@ -2693,7 +3215,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:13.526293+00:00",
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2876,7 +3398,7 @@
         "BIM"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对施工图像与设计模型属性之间的BIM构件缺陷关联问题，提出一种PointNeXt Adapter改进模型，将现场图像裁剪、局部点云块及BIM构件标识与几何、材料、安装阶段等属性对齐到构件级检查窗口，由PointNeXt学习局部几何偏差、适配器注入BIM属性以区分不同构件类型的同类几何异常，并融合输出构件链接、缺陷类别、概率、置信度与建议复核动作。基于合成多源BIM检查数据集的实验表明，属性感知点学习在关联准确率、缺陷召回率和置信度校准上优于仅图像、仅点云、简单融合及无适配器基线。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:22.107484+00:00"
@@ -2910,7 +3432,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:22.158284+00:00",
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2938,7 +3460,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究通过比较瑞典与布里斯班两场工作坊的结构化投票反馈，探讨BIM与建筑能耗建模集成中的互操作性、语义缺口与跨领域知识不足等挑战，揭示不同专业群体对openBIM标准满意度和知识短板的认知差异，为IEA Annex 91提供参考。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:09:52.400225+00:00"
@@ -2947,20 +3469,21 @@
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7237088020",
       "title": "Change-Aware BIM Compliance Checking: Code and Synthetic IFC Reproducibility Package",
-      "abstract": "Version 1.1.0 — Corrected Research Reproducibility Package This release supersedes v1.0.0 for the corrected synthetic mutation experiment associated with the manuscript Change-Aware BIM Compliance Checking: A Semantic Knowledge-Graph Framework for Pre-Commit Rule Re-evaluation. Main changes Dedicated landing-handrail ontology class and measurement property for Rule 13. Updated IFC extraction, RDF mapping, procedural checking, SPARQL and SHACL implementations. Corrected 72-case synthetic mutation protocol and experimental records. FAIL-first procedural baseline aggregation. Improved illustrative MEP assessment and missing-information handling. Extended regression tests and reproducibility documentation. Updated SHA-256 file manifest. Computational verification 72/72 controlled mutation cases completed. All expected target-rule transitions reproduced. Zero missed class-scoped rule transitions. Zero recorded SPARQL–SHACL discrepancies. Final 72-case verification reproduced all non-timing outcomes. The previously documented M050 GUI discrepancy remains explicitly reported. The 30-repetition performance results and the subsequent outcome-only verification are provided separately. Research limitations The package supports controlled computational verification using synthetic IFC fixtures. It does not establish independently validated regulatory compliance or reproduce the nonpublic external-model experiments. The original v1.0.0 archive is preserved for provenance. A corresponding corrected Zenodo version is to be archived.",
+      "abstract": "Version 1.2.0 — Revised Research Reproducibility Package This release accompanies the revised manuscript Change-Aware BIM Compliance Checking: A Semantic Knowledge-Graph Framework for Pre-Commit Rule Re-evaluation. Major improvements Ontology-driven dependency selection for 14 active semantic rules. Structural and compound multi-component graph-change experiments. Controlled SPARQL and SHACL scalability benchmarks. Explicit regulatory-profile selection. Strict IFC dimensional normalization and measurement provenance. Component-level transition detection and complete report reconstruction. Computational validation 96 regression tests passed in the author-executed Windows environment. 84 required component-level transitions detected across 72 IFC mutation cases, with zero misses. Complete SPARQL and SHACL report reconstruction agreement across all 72 cases. Resolution of the historical M050 aggregate-reporting discrepancy. Maximum observed SHACL validation-stage speedup of 28.92× in the archived rc4 scalability experiment. Reproducibility and limitations Historical experimental records are preserved. Later author-reported results are identified separately. The confidential IFC model is excluded. The experiments establish computational consistency within the tested scope, not independent regulatory certification. Software and ontology: MIT. Synthetic data and documentation: CC BY 4.0, subject to the repository's file-specific licensing terms.",
       "authors": [
         "Amirhossein Asgari",
         "Hosein Taghaddos",
         "Amirmohammad Ramezanianpour"
       ],
       "published": "2026-11-20",
-      "updated": "2026-11-25T09:40:18.809321",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24406899",
       "url": "https://doi.org/10.5281/zenodo.24406899",
       "pdf_url": "https://doi.org/10.5281/zenodo.24406899",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 24,
       "matched_terms": [
+        "BIM",
         "IFC",
         "ifc model",
         "ifc models"
@@ -2969,7 +3492,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:09:54.138376+00:00",
       "first_seen": "2026-11-23T07:55:50.998725+00:00",
-      "last_seen": "2026-11-26T08:40:17.022555+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2992,7 +3515,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究通过系统文献综述与常用BIM工具及插件评估，梳理BIM在消防安全中的潜力并按协作用途分类，发现其应用集中于火灾模拟、疏散分析与信息管理，而在设计决策、智能技术、人的行为、城市尺度及遗产建筑方面研究仍有限。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:09:55.642349+00:00"
@@ -3023,7 +3546,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "欧盟DORADO项目研究将BIM、数字孪生、机器人、传感器融合、本体知识管理与人工智能集成于统一数据驱动平台，依托数字孪生交换标准实现模块实时通信，并开发点云变化检测、巡检路线优化与动态BIM更新等方法，在芬兰、挪威、比利时和立陶宛核设施数据上演示验证，以降低人员辐射暴露并提升退役作业安全与知识管理水平。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:09:57.871632+00:00"
@@ -3160,7 +3683,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对建筑设计迭代过程与能耗分析脱节的问题，将ISO 52016-1准稳态计算框架嵌入Autodesk Revit，直接从活动BIM模型驱动分析引擎，在瑞典隆德气候条件下以三种几何复杂度建筑验证，表明集成规范化计算可在不依赖外部数据导出的情况下持续支持早期节能决策。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:11.006156+00:00"
@@ -3241,7 +3764,7 @@
         "ifc-based"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对IFC建筑信息模型中暖通系统语义不足制约BIM2BEM工作流的问题，以大型多模态模型从管道仪表图提取的不完整知识图谱为对象，依据五项面向建筑能耗模型的合规规则，测试单问题、规则集定向与自主泛化三种人在回路提示策略。结果表明，引导式策略在三轮交互内将F1分数由81.4%提升至100%，而自主策略仅收敛于95.9%，说明大模型可在规则引导下辅助知识图谱修正，但尚不能自主发现并解决全部不一致。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:05.222343+00:00"
@@ -3272,7 +3795,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:20.449649+00:00",
       "first_seen": "2026-11-23T07:55:50.998725+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3349,7 +3872,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-24T10:09:08.814220+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究通过整合性综述方法分析2000至2024年Scopus和Google Scholar文献，运用NVivo 12 Pro主题分析构建BIM实施风险分解结构，识别出采用IFC标准数据模式缓解互操作性问题、运用模糊分析减少文化障碍等关键管理策略，为建筑行业利益相关者提供风险应对的知识库。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:23.890019+00:00"
@@ -3404,7 +3927,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-27T08:51:25.812349+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对建筑信息模型（BIM）在施工阶段应用不足的问题，开发了一套基于增强现实（AR）的BIM模型可视化实用系统，并在施工现场通过实验任务和成熟量表评估其可用性，同时考察先前BIM或AR经验与可用性的关联；结果显示系统可用性表现不一，经验关联亦无明确趋势。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:50.774841+00:00"
@@ -3569,7 +4092,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究以巴西建筑生命周期与法规框架为背景，采用定性、探索性文献与文件综述方法，考察BIM在建筑废弃物管理中的潜力与局限。研究表明BIM可在设计、施工至拆除全过程支持材料量化、冲突识别与废弃物物流规划，但其效益依赖高质量数据、系统互操作性与专业协作。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:31.236069+00:00"
@@ -3597,7 +4120,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "系统检索Scopus与Web of Science中112篇同行评审研究，识别出人工智能与机器学习、物联网、增材制造、数字孪生及BIM结合生命周期评价五大技术领域，并评估其在建材制造中的质量、效率与环境表现，进而提出整合框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:32.719117+00:00"
@@ -3624,7 +4147,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对建筑生命周期中数字化程度最低的拆除阶段，通过综合现有文献构建了BIM、物联网与人工智能集成的理论框架，提出以BIM为信息核心、物联网负责实时感知与数据采集、人工智能支持智能分析与决策的闭环系统，并将交互划分为拆除前评估、拆除执行和拆除后评估三个阶段，为拆除实践的数字化转型提供了结构化理论基础。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:34.336015+00:00"
@@ -3728,7 +4251,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述按PRISMA 2020检索2021年1月至2025年6月五大出版平台的英文文献，从788条记录中纳入143项研究，提出统一数字环境（UDE）概念框架、自下而上的分层分类及五级成熟度模型，发现多数研究仅整合两三种技术，互操作性、数据治理与组织准备度是主要障碍，证据多为概念或模拟而非实际应用。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:39.152163+00:00"
@@ -3843,7 +4366,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:40.997301+00:00",
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3919,7 +4442,7 @@
         "BIM"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该报告介绍杜伊斯堡-埃森大学建筑技术教学法团队自2021年起与职业学校合作开发的BIM4School培训系列，涵盖从基础、标准化、信息需求与交付、工具、实施、法律到运营与设施管理等十个模块，并以CC BY 4.0开放教育资源形式发布，配有幻灯片、讲稿及教学脚本，为职业学校教师提供系统的BIM方法培训。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:13.836015+00:00"
@@ -3953,7 +4476,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究面向铁路桥梁运维，在欧盟RAIL FP1 MOTIONAL项目框架下，采用基于IFC的BIM方法并以Python实现原型，将物联网传感器采集的数据无缝提取用于桥梁运营，构建数字孪生模型以支持桥梁检查人员开展维护，提升运营性能、全生命周期管理与效率，并兼顾桥梁安全与健康。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:08.383928+00:00"
@@ -3981,7 +4504,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究选取一段道路，用不同软件建模并导出为IFC2x3与IFC4.3，结合八位专家问卷评估，识别出影响道路基础设施BIM项目IFC标准应用效果的六个关键指标并确定其重要性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:32:41.713318+00:00"
@@ -4012,7 +4535,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对中东铁路穆棱河桥遗产长期受环境应力与反复修缮影响、现状记录与档案证据分散的问题，构建了基础设施遗产建筑信息模型（InfraHBIM）与地理信息系统（GIS）集成框架，整合档案整理、无人机摄影测量、点云生成、视觉损伤标注、多阶段建模及定制IFC映射，并通过该桥案例验证其在可更新保护知识系统中的适用性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:32:43.528228+00:00"
@@ -4038,7 +4561,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对带斜向钢筋的钢筋混凝土连梁节点区钢筋密集、施工可行性难以提前判断的问题，依据ACI 318与NSR-10定义配筋参数，生成5553种无边缘构件配置，统计角部钢筋数量并在多个体积中计算密度，结合逻辑回归等监督机器学习算法预测几何排布标签，最优方法AUC接近0.95，并实现可生成IFC模型的Web平台以比较方案、辅助设计早期预警。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:44.727007+00:00"
@@ -4090,7 +4613,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究聚焦机场运维中BIM与计算机化维护管理系统（CMMS）的集成，基于盖特威克、丹佛及希思罗机场的案例与行业规范进行定性分析，揭示集成在优化维护流程、减少运行故障和改善决策方面的效益，同时指出系统互操作性、组织能力与经济可行性等障碍，并提出实施指南与绩效指标建议。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:32:49.319703+00:00"
@@ -4140,7 +4663,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究系统梳理了BIM与机器视觉融合用于预制构件施工质量智能检测的最新进展，将主流视觉算法分类并比较其对拼缝错位、钢筋布置不规范和保护层厚度不足三类缺陷的适用性，识别出场景泛化差、虚实域不匹配、计算开销大及缺乏统一检测标准等瓶颈，并提出轻量化解耦检测框架与少样本迁移学习路径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:15.497328+00:00"
@@ -4330,7 +4853,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:03.261297+00:00",
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4353,7 +4876,9 @@
       ],
       "ai_summary_zh": "该研究以预制混凝土热养护技术为对象，采用文献驱动的层次分析法（AHP）评估蒸汽养护、热风养护、保温覆盖养护与直接电养护（DEC）四种方案，在基准及两种调整权重情景下比较六项准则，DEC均获最高全局优先级（0.456–0.459），并通过敏感性及判断扰动测试识别蒸汽养护反超条件；同时提出BIM–IoT–数字孪生概念数据架构以支持后续监测与技术再评估，强调排序为条件性模型输出而非普遍工业优越性证据。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-01T16:20:51.998313+00:00"
+      "ai_summary_updated_at": "2026-12-01T16:20:51.998313+00:00",
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4394,10 +4919,10 @@
         "Mazyyeva Aynur"
       ],
       "published": "2026-11-18",
-      "updated": "2026-11-23T12:01:36.302904",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24351513",
       "url": "https://doi.org/10.5281/zenodo.24351513",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24351513",
+      "pdf_url": "https://zenodo.org/records/24351514/files/Geotechnical%20Engineering,%20High-Rise%20Foundation%20Mechanics,%20and%20Digital%20BIM%20Construction%20Management.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 8,
       "matched_terms": [
@@ -4407,7 +4932,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:04.786312+00:00",
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4456,7 +4981,7 @@
         "BIM"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究依托IEA太阳能供热制冷技术合作项目，聚焦子任务C中BIM支持集成照明方案及其底层数据的连续工作流程，旨在通过跨学科国际协作打通建筑照明设计与能耗数据之间的衔接环节，为太阳能建筑中照明系统的集成化设计与信息流转提供方法参考。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:49.731202+00:00"
@@ -4515,7 +5040,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-19T07:45:47.517421+00:00",
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4542,7 +5067,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对工业建设中BIM与IFC模型无法直接定义施工工作区、排序逻辑及资源约束的问题，提出基于体素的模型驱动框架，将IFC项目数据转化为结构化空间表示并关联工作包、组件、专业与排序规则，包含体素化、施工逻辑生成、约束处理引擎和生产率分析四个模块，并通过三个真实工业项目验证其可行性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:06.563552+00:00"
@@ -4575,7 +5100,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-10-02T05:55:06.811855+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究以IFC标准信息交换为对象，结合文献综述、17位从业者访谈与DEMATEL-ISM因果建模，揭示信息质量维度间的因果层级及从业者认知与真实成因的错位，即“冰山效应”，并提出按因果优先排序的二元质量评估框架，经四个IFC模型、27704个缺陷验证。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-10-02T05:55:35.126698+00:00"
@@ -4607,7 +5132,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究构建了一套集成移动机器人平台、360度摄像头盔、网页用户界面与机器学习算法的施工现场自动监测系统，通过网页界面交互编辑和更新IFC文件中的施工进度信息，并利用定制YOLO算法分析视觉数据以检测与BIM模型的偏差，从而实现实时更新与精准监测，显著减少人工需求并提升项目管理精度。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:52.919097+00:00"
@@ -4638,7 +5163,7 @@
         "ifc models"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究提出一种自动化施工进度监测方法，利用无人机定期航拍生成摄影测量模型，并与IFC格式的BIM模型进行对比，以识别计划状态与实际状态之间的差异，重点判定窗户安装的施工进度，从而为施工现场的自动进度监测提供新途径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:54.737135+00:00"
@@ -4668,7 +5193,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究提出一种基于IFC模型的缺陷管理方法，通过图形界面与缺陷管理软件API集成，实现缺陷信息与模型元素的唯一ID关联及实时更新，并在大学建筑案例中验证其能预警延期缺陷、支持分包商更新状态，从而提升施工进度监控的效率与准确性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:56.388760+00:00"
@@ -4698,7 +5223,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对铁路等AEC项目中交换信息需求（EIR）的管理与质量控制难题，提出融合EIR本体与一致性规则、案例推理及小型IFC参考模型构建EIR案例库的AI方法，以提升BIM信息交付效率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:28:57.829327+00:00"
@@ -4777,7 +5302,7 @@
         "industry foundation class"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究利用二维平面构建多层建筑BIM并将复杂产权单元可视化为三维棱柱，探讨IFC与LADM标准的互操作以建立三维地籍数据库，进而提出基于开放平台和BIM的众包三维土地利用登记方法，用于社区土地管理与邻里追踪。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:29:03.307723+00:00"
@@ -4828,7 +5353,7 @@
         "scan-to-bim"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究面向住宅木框架施工粗装阶段，构建了从全密度地面激光点云到可导入Revit的IFC MEP模型的五阶段自动化工作流，并发布十七个标注场景数据集；提出基于Point Transformer V3的MEP-Net语义分割模型与免训练几何插值方法GeoStitch，以应对细薄管线占比小、木龙骨遮挡及缺乏基准等问题，在留出场景取得61.83%平均IoU，并显著提升管线连通性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:12.877448+00:00"
@@ -4854,7 +5379,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对施工仿真模型输出难以直观呈现、现有可视化工具与特定仿真模型绑定且复用性差的问题，提出并开发了一个集成可视化平台，在Blender中实现并基于开放的IFC标准，将静态模型转化为交互式、数据驱动的施工过程表示，以支持进度监控与决策。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:14.578518+00:00"
@@ -4910,7 +5435,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究遵循PRISMA流程系统综述2014至2025年间99篇文献，按自动化水平、互操作性策略、可持续性维度和数字资源分析BIM与生命周期可持续性评价（LCSA）集成的技术演进，揭示从手工与半自动流程向语义技术、人工智能、数字孪生和物联网监测等互操作性工作流的转变，并提出按用途、自动化水平和可持续性维度分类的分层数字资源分类法，以支持工作流选择并识别自动化与互操作性方面的技术缺口。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:18.454199+00:00"
@@ -5019,7 +5544,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:19.985143+00:00",
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5046,7 +5571,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:29:11.707480+00:00",
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5152,7 +5677,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:29:16.099992+00:00",
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5329,7 +5854,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对建筑行业规则法规结构复杂、相关方难以自行判断项目需遵循哪些内容的问题，提出一种智能过滤系统概念，基于buildingSMART信息交付标准定义的信息需求库，对依据IFC标准提交的信息模型进行逐条规则匹配核查，输出附带全部相关文件元数据的增强信息模型，并探讨了潜在应用与面向德国建筑法规的实施方法。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:29:21.079633+00:00"
@@ -5358,7 +5883,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-21T07:29:23.230244+00:00",
       "first_seen": "2026-11-22T07:09:51.229424+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5387,7 +5912,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:17.066374+00:00",
       "first_seen": "2026-11-23T07:55:50.998725+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5421,7 +5946,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "INCEPT项目为应对既有建筑环境的气候中和挑战，开发了绿色转型理论汇编、在线培训课程（涵盖BIM/数字孪生等数字化全生命周期管理）以及跨萨格勒布、布加勒斯特和索非亚的气候中和建筑设计工作坊，后者以适应性再利用为核心方法，将再生系统与低碳材料应用于遗产建筑和棕地等真实城市场景，验证了以遗产尊重和系统性环境思维为导向的建筑教育新模式。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:38.334350+00:00"
@@ -5459,10 +5984,10 @@
         "Baxtiyor Rixsibayevich Umarov"
       ],
       "published": "2026-11-17",
-      "updated": "2026-12-01T09:48:08.866793",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24643943",
       "url": "https://doi.org/10.5281/zenodo.24643943",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24643943",
+      "pdf_url": "https://zenodo.org/records/24643944/files/SDG2026_108.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 8,
       "matched_terms": [
@@ -5471,7 +5996,9 @@
       ],
       "ai_summary_zh": "研究聚焦乌兹别克斯坦建筑企业，探讨将EDGE、LEED、BREEAM等绿色建筑标准与BIM、数字孪生、AI、物联网等数字技术融合以提升竞争力，通过系统分析、中亚比较及NUR住宅综合体等本地案例，构建绿色—数字竞争力模型与指数，测算联合投资回收期约4.5年，并识别财务、制度与人力资源障碍，提出四阶段路线图以支撑可持续发展目标11和12。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-01T16:20:53.961456+00:00"
+      "ai_summary_updated_at": "2026-12-01T16:20:53.961456+00:00",
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5505,7 +6032,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究聚焦建筑行业中BIM与扩展现实（XR）的集成应用，提出以DIN EN ISO 19650信息管理流程为基础、以IFC文件为通用数据格式的“增强助手”概念，将BIM规划信息经VR整合为结构化任务包并通过AR应用和数字工具支持现场精准安装，以厨房规划为案例进行验证。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:43.140688+00:00"
@@ -5538,7 +6065,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:47:11.861686+00:00",
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5563,7 +6090,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对铁路接触网设备，提出融合拓扑感知分割、规则分类与模板驱动几何重建的自动化方法，可从点云数据生成IFC模型，在遮挡场景下实现公里级几何数字孪生，18.5公里数据测试F1达84.1%–98.3%，较人工节省98.6%时间。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:47:09.798018+00:00"
@@ -5596,7 +6123,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "以尼日利亚东南部三所技术教育学院的120名NCE建筑与木工技术学生为对象，采用前后测非等效对照组准实验设计，实验组接受12周基于Revit的BIM教学、对照组接受传统讲授，并用协方差分析比较发现实验组在施工管理能力与创新技能上显著优于对照组，表明BIM融合教学是技术教师教育课程改革的有前景模式。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:47:13.724272+00:00"
@@ -5651,7 +6178,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:39.239244+00:00",
       "first_seen": "2026-11-30T08:45:51.522913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5663,10 +6190,10 @@
         "Nathan Ozioma Ajukwara"
       ],
       "published": "2026-11-16",
-      "updated": "2026-11-20T13:11:24.684918",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24283854",
       "url": "https://doi.org/10.5281/zenodo.24283854",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24283854",
+      "pdf_url": "https://zenodo.org/records/24283855/files/Development%20And%20Evaluation%20of%20an%20Artificial%20Intelligence-Based%20Model%20for%20Automat.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 18,
       "matched_terms": [
@@ -5675,7 +6202,7 @@
         "ifc model"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究开发并评估了一种基于人工智能的工程量测量模型（AI-QSM），融合卷积神经网络目标检测与分割、光学字符识别、IFC模型解析及规则测量引擎，可从二维图纸和BIM模型自动提取工程量并按BESMM4生成工程量清单；在120个尼日利亚建筑项目上验证，清单编制时间平均缩短80.4%，清单价值平均绝对百分比误差为5.81%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:45.062012+00:00"
@@ -5753,7 +6280,7 @@
         "bim models"
       ],
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦“全面BIM”（Total BIM）这一以生产为导向、以BIM模型取代图纸作为合同约束性设计与施工信息源的新兴模式，旨在厘清其特征、实施方式及其对价值交付的影响。基于瑞典和挪威四个已建成建筑项目，采用半结构化访谈、工作坊、现场观察、项目文档及成本与生命周期评估数据等定性方法，从整体BIM实施框架、数字颠覆视角和虚拟设计与施工框架进行分析，发现实施涉及采购、设计、验证与现场作业方式变革，主要依托商用技术但需项目特定的合同与组织安排、领导力、培训及持续支持，并重新分配了工程量准确性责任。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:49.303699+00:00"
@@ -5962,7 +6489,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-17T08:11:31.306411+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该范围综述方案旨在梳理人工智能技术如何用于核验、处理和自动化BIM/IFC模型中的信息质量，并考察信息质量如何依据模型预期用途（如成本估算、能耗分析、运维等）被定义与评估。方案遵循JBI范围综述方法并按PRISMA-ScR报告，检索Scopus和Web of Science核心合集，聚焦2019年以来的英文同行评审文献，通过结构化表单提取数据并描述性综合结果。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:11:32.665960+00:00"
@@ -5992,7 +6519,7 @@
         "scan-to-bim"
       ],
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述以2022至2026年间25项自动化Scan-to-BIM研究为对象，提出涵盖数据准备、分割、几何抽象与BIM对象创建的四层功能框架，逐层识别代表性自动化策略并评估人工干预程度，发现数据准备自动化与报告最少、仅4项研究四层均高度自动化，进而指出遮挡噪声敏感、依赖预定义族库、非几何属性提取不足及实例处理中空间拓扑丢失等瓶颈，并提出语义感知数据准备、学习式点云补全、多传感器融合与图或大语言模型辅助拓扑重建四个优先方向。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:47:26.072883+00:00"
@@ -6021,7 +6548,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-27T08:51:25.812349+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对多房间建筑中瓷砖边角料浪费问题，提出二维布局与装箱算法，使四种铺贴模式遵循最小切割规则，并利用模拟退火搜索跨房间余料复用的可行顺序，从IFC模型单向读取几何信息，在五个基准上比较浪费、切割工作量和隐含碳指标，跨房间复用使浪费较房间内复用降低24%至70%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:51:52.588028+00:00"
@@ -6055,6 +6582,37 @@
     },
     {
       "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7237188189",
+      "title": "From digitalisation to climate action in buildings: Report of the RETIME webinar (Version 0.1)",
+      "abstract": "On 16 October 2026, the RETIME consortium organised an online webinar entitled From digitalisation to climate action in buildings, which explored how digital building information can support climate action across Europe. The event targeted a diverse audience of Architecture, Engineering, and Construction (AEC) practitioners, students and educators in courses on BIM (Building Information Modeling), life cycle assessment (LCA), and building energy simulation, as well as public energy agencies and climate action offices, European Construction Technology Platform (ECTP), and Built4People Innovation Clusters (B4PICs).",
+      "authors": [
+        "Stefania Stellacci",
+        "Sara Parece",
+        "Ricardo Pontes Resende",
+        "Fábio Veríssimo",
+        "Ulrich Leopold",
+        "Ali Reza Yaghoubi",
+        "Catarina Ferreira da Silva"
+      ],
+      "published": "2026-11-15",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.24264230",
+      "url": "https://doi.org/10.5281/zenodo.24264230",
+      "pdf_url": "https://zenodo.org/records/24264231/files/RETIME_From%20digitalisation%20to%20climate%20action%20in%20buildings_Report%20of%20the%20RETIME%20webinar_v0.1.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 17,
+      "matched_terms": [
+        "BIM",
+        "building information modeling"
+      ],
+      "first_seen": "2026-12-02T21:46:19.963268+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
+      "ai_summary_zh": "该 webinar 报告记录了 RETIME 联盟于 2026 年 10 月 16 日举办的线上研讨会，探讨建筑数字信息如何支撑欧洲气候行动，面向 AEC 从业者、BIM 与生命周期评估及建筑能耗模拟课程师生、公共能源机构等多元受众。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:53.019120+00:00"
+    },
+    {
+      "source": "OpenAlex",
       "source_id": "https://openalex.org/W7233580804",
       "title": "Measurement Reliability and AI-Assisted Point Cloud Analysis Using FJDynamics S2MAX and T1 3D Scanners",
       "abstract": "Preliminary Field Observations and Applications in Reverse Engineering, Deformation Monitoring, and Geometric Inspection Primary KeywordsFJDynamics, FJD Trion S2MAX, FJD Trion T1, 3D laser scanning, point cloud analysis, SLAM LiDAR, mobile laser scanning, terrestrial laser scanning, measurement accuracy, measurement uncertainty, AI-assisted analysis, reverse engineering, deformation monitoring, geometric inspection, digital twins Additional KeywordsAs-built documentation, scan-to-CAD, scan-to-BIM, dimensional inspection, structural health monitoring, tunnel convergence monitoring, crane geometry inspection, UHPC installation assessment, point cloud registration, change detection, industrial heritage documentation, 3D Gaussian Splatting Author AffiliationILJIN SCTECH Co., Ltd., Republic of Korea gyosu200@naver.com ,+82-10-5966-1594 Document TypeTechnical Report / Preliminary Case Study",
@@ -6062,10 +6620,10 @@
         "Gyosu Kim"
       ],
       "published": "2026-11-15",
-      "updated": "2026-11-17T12:49:18.490984",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24239640",
       "url": "https://doi.org/10.5281/zenodo.24239640",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24239640",
+      "pdf_url": "https://zenodo.org/records/24239641/files/IJSC_FJDynamics_AI_Scanning_Technical_Report_EN.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 13,
       "matched_terms": [
@@ -6076,7 +6634,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:11:36.982365+00:00",
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6098,7 +6656,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-17T08:11:31.306411+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建集成决策支持框架，识别最适合破解建筑业内嵌财务、组织与文化障碍的工业4.0技术。通过系统文献综述与专家验证保留11项开放创新障碍和7项技术，结合毕达哥拉斯模糊DEMATEL与灰色MABAC分析因果结构并排序，发现高层支持不足是核心中介，建筑信息模型在缓解潜力上显著领先，其次为物联网与人工智能。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:11:38.946848+00:00"
@@ -6125,7 +6683,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:11:40.590321+00:00",
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6173,7 +6731,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-16T06:52:49.153816+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究提出AgenAI-SHM智能体驱动地震健康监测系统，采用物理信息多智能体架构，通过MCP与A2A协议协调五个专业智能体，并借助IFC协议与BIM环境持续同步。基于1994年北岭地震记录在十层钢筋混凝土框架上验证，分类精确率、召回率和F1分数达92.5%–95.6%，可追踪达65%的刚度退化。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-16T06:52:50.437048+00:00"
@@ -6287,7 +6845,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-16T06:52:55.087231+00:00",
       "first_seen": "2026-11-17T08:11:31.306411+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6341,7 +6899,7 @@
         "ifc-based"
       ],
       "first_seen": "2026-11-17T08:11:31.306411+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对铁路基础设施设计中多专业语义一致性维护、工程知识规则化表达及参数化构件复用难题，构建了融合本体语义表示、SWRL规则推理与IFC参数化模型生成的知识驱动框架，开发模块化铁路勘察设计本体并实例化103条规则，经隧道洞门案例验证推理与检索总耗时约0.529秒，为知识驱动的铁路设计提供了可行途径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-17T08:11:54.448316+00:00"
@@ -6396,7 +6954,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-16T06:52:58.855176+00:00",
       "first_seen": "2026-11-17T08:11:31.306411+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6425,7 +6983,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对住宅改造许可阶段Level(s)宏观目标2实施中数据不完整、工作流碎片化的问题，采用设计科学研究方法，基于瑞典住宅改造项目的IFC模型构建BIM到Level(s)的概念验证工作流，整合工程量提取、语义丰富、既有—拟建—增量分类及指标2.1至2.4计算，并引入证据质量评分区分直接可用与代理推断信息，为协同数字平台中的循环性评估提供结构化初步评估路径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:58:58.200475+00:00"
@@ -6455,7 +7013,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-15T06:52:07.467196+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究提出一种面向再利用结构设计的生成式框架，将生命周期评估与强化学习、图神经网络结合，并以材料库参数化，可在约五分钟生成数百个可行桁架方案并比较环境影响。该框架自动衔接结构与可持续性信息流程，最终输出包含几何、结构与物流信息的开放IFC格式BIM模型，支持概念阶段决策。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-15T06:52:08.826509+00:00"
@@ -6620,7 +7178,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-15T06:52:07.467196+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述围绕自主土方机械、机器人砌筑与3D混凝土打印、无人机与足式机器人巡检、SLAM与BIM数字孪生、人机协作与外骨骼安全五大方向，梳理建筑机器人及现场自动化的近期进展，指出多数应用仍局限于特定任务或需人工监督，并分析成本、场地变化、互操作性等推广障碍，提出从高风险重复任务起步、逐步迈向BIM驱动与人本化工地的分阶段实施框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-15T06:52:20.934345+00:00"
@@ -6737,17 +7295,17 @@
         "David M. Pera"
       ],
       "published": "2026-11-13",
-      "updated": "2026-11-15T12:55:33.944570",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24202014",
       "url": "https://doi.org/10.5281/zenodo.24202014",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24202014",
+      "pdf_url": "https://zenodo.org/records/24202015/files/WEFORMINGSOFTWAREBUILDINGBLOCKSANDTECHNOLOGICALENABLERS(.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 8,
       "matched_terms": [
         "BIM"
       ],
       "first_seen": "2026-11-16T06:52:49.153816+00:00",
-      "last_seen": "2026-11-18T07:47:08.046913+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该技术报告围绕WeForming项目的软件构建模块与技术使能要素展开，涵盖数字平台、数字孪生、BIM与SRI模型以及AI/ML工具，属于第二次技术发布，为相关建筑数字化平台的组件构成提供说明。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-16T06:53:05.214803+00:00"
@@ -6874,7 +7432,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述围绕混凝土模板的BIM智能排布与优化，梳理了BIM与IFC信息表达、模板标准化与模块化、成型面几何与连接约束、库存复用及组合优化等关键因素，比较了现有方法在标准板覆盖、规划效率、三维生成和项目级资源配置方面的表现，并指出数据互操作、评价一致性与现场反馈等不足，提出构建通用信息模型、基准案例和多目标评价体系的研究方向。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-14T06:47:20.489485+00:00"
@@ -6907,7 +7465,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-15T06:52:24.801663+00:00",
       "first_seen": "2026-11-16T06:52:49.153816+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6987,7 +7545,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对离场建造中循环经济数字机制碎片化的问题，基于40篇同行评审文献的系统综述，构建了融合BIM与材料护照的五层数字集成框架，涵盖数据输入、BIM平台、集成、生命周期反馈和循环决策支持，识别了循环经济元数据缺失与互操作性不足等瓶颈，为材料追溯、再利用规划和循环决策提供可扩展路线图。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:08.369485+00:00"
@@ -7039,7 +7597,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究分析文化遗产对象损伤记录面临的技术、组织管理与社会挑战，提出基于HBIM的损伤分类器结构，将技术数据与构件实际状态、严重性、可修复性及真实性信息关联，并通过摄影测量与激光扫描数据的室内分析验证BIM可补充识别现场检查中遗漏的损伤，为构建专家标注数据集和后续自动识别算法验证奠定基础。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-14T06:47:26.549485+00:00"
@@ -7065,7 +7623,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究聚焦德国办公楼项目规划阶段，通过焦点小组与访谈识别中小企业BIM信息生产中的数据质量障碍，发现不完整信息需求、接口未解决及三维交付不一致等关键问题，最受影响维度为完整性、可靠性与可用性，并提出以对象模板为核心、涵盖目的驱动设计、区域适配、类型级模块化及专有格式集成的改进框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-14T06:47:28.319771+00:00"
@@ -7124,7 +7682,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-14T06:47:30.571869+00:00",
       "first_seen": "2026-11-15T06:52:07.467196+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -7204,7 +7762,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦巴西建筑声学模拟与BIM环境的整合问题，采用文献综述与小型声学咨询公司定性案例相结合的方法，考察工作流程、数据交换及技术局限。研究发现IFC模式偏重几何数据而声学参数表达不足，巴西市场声学产品供应商参数化BIM对象匮乏，并提出诊断框架以支持更集成、数据驱动的声学设计流程。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:23.593736+00:00"
@@ -7266,7 +7824,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:01.934091+00:00",
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -7342,10 +7900,34 @@
         "ifc schema"
       ],
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对荷兰建筑企业与市政当局之间建筑数据交换中完整IFC模型过度披露专有数据且缺乏受治理机器可读访问的问题，将建筑表示为基于BOT、AiC和CB-NL本体的RDF图并按语句类型划分命名图，设计并实现配置驱动的数据空间连接器Nijhuis Data Hub，以基于角色的选择性披露确保各认证角色仅获取其所需数据子集，并在两个建筑模型、七种角色和两个IFC模式版本上验证了披露正确性与结构性隔离。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:06.354844+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7240060263",
+      "title": "Building Information Modeling (Bim) And Digital Transformation in Modern Construction Management",
+      "abstract": "The construction industry has traditionally relied on two-dimensional drawings, manual quantity estimation, and fragmented communication among project stakeholders. Such practices often result in design inconsistencies, delays, cost overruns, and inefficient resource utilization. With increasing project complexity and the growing demand for sustainable infrastructure, there has been a significant shift toward digital technologies that enhance project planning, coordination, and execution. Building Information Modeling (BIM) has emerged as one of the most transformative technologies in the architecture, engineering, and construction (AEC) industry. BIM is a digital representation of the physical and functional characteristics of a facility and serves as a shared knowledge resource throughout the life cycle of a project. Unlike conventional drawings, BIM integrates geometric information, material properties, scheduling, cost estimation, and maintenance data within a single platform. The adoption of BIM has revolutionized construction practices by enabling better collaboration among stakeholders, reducing rework, improving productivity, and enhancing project quality. The integration of BIM with emerging technologies such as artificial intelligence, digital twins, cloud computing, and the Internet of Things is further accelerating the digital transformation of the construction sector.",
+      "authors": [
+        "Pavan P S",
+        "Raghavendra Prasad H. D."
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.24548957",
+      "url": "https://doi.org/10.5281/zenodo.24548957",
+      "pdf_url": "https://zenodo.org/records/24548958/files/Chapter%2028.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 22,
+      "matched_terms": [
+        "building information modeling",
+        "BIM"
+      ],
+      "ai_summary_zh": "论文综述BIM作为建筑、工程与施工行业数字化转型核心技术的作用，指出其将几何信息、材料属性、进度、成本估算与维护数据集成于统一平台，克服传统二维图纸与碎片化沟通导致的設計不一致、延误和成本超支问题，并探讨BIM与人工智能、数字孪生、云计算及物联网融合对施工管理数字化的加速作用。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:54.616675+00:00"
     },
     {
       "source": "OpenAlex",
@@ -7497,7 +8079,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究面向建筑遗产的预防性与计划性保护，构建需求驱动框架，将保护需求转化为数字需求，通过角色化问题库与规则支持机制减少翻译歧义并提升协作，形成可追溯、可比较的信息链条，并在意大利雷贾宫大画廊的HBIM案例中验证了需求、配置、实施与评估记录的关联及量化比较。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:21.553204+00:00"
@@ -7530,7 +8112,7 @@
         "bim-based"
       ],
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对既有建筑生命周期信息不完整条件下构件再利用所需的结构化数据问题，提出一种可复用构件数据模型的推导方法，通过明确可用性与合格性标准及筛选规则确定信息需求，并组织为通用信息结构加构件特定要求。模型在Building Legacy平台中借助BIM提取与补充录入的半自动化流程实现，应用于六类构件，含66个通用参数，参数覆盖率约53%至63%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-14T06:47:36.211077+00:00"
@@ -7557,7 +8139,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:33.359864+00:00",
       "first_seen": "2026-11-14T06:47:17.129447+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -7672,7 +8254,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-12T07:27:28.476824+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对埃及建设项目识别出64个风险因素并归为九类，构建模糊模型将风险发生概率与成本、时间影响相结合，分析BIM对施工风险的缓解作用；结果显示BIM在缓解安全法规不足及进度与成本估算误差等风险方面作用显著。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-12T07:27:34.344025+00:00"
@@ -7832,7 +8414,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-12T07:27:28.476824+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究针对BIM与扩展现实（XR）施工质量检查中配准误差带来的空间不确定性，提出融合机器可读规则、配准误差传播与通过、需复核、不合格三态逻辑的不确定性评估框架，并通过20万次蒙特卡洛模拟在±20 mm容差下考察不同配准误差对误判率的影响，为判断AR/MR叠加何时可支持合规评定提供定量依据。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-12T07:27:45.519917+00:00"
@@ -7950,10 +8532,10 @@
         "Ernest Mandisodza"
       ],
       "published": "2026-11-10",
-      "updated": "2026-11-12T12:28:57.059296",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24099902",
       "url": "https://doi.org/10.5281/zenodo.24099902",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24099902",
+      "pdf_url": "https://zenodo.org/records/24100633/files/RoIM_White_Paper_v1.1.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 10,
       "matched_terms": [
@@ -7961,7 +8543,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-11-15T06:52:07.467196+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "提出面向机器人就绪建筑信息的Robotics Information Modelling（RoIM）框架草案，包含四大支柱、R0–R4五级就绪度及IFC属性集草案，并附开源规范仓库，供BIM、施工与机器人领域协作验证。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-13T06:59:31.295992+00:00"
@@ -7989,7 +8571,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-12T07:27:28.476824+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究构建含五处缺陷与一处陷阱的IFC4合成测试模型，用Python与IfcOpenShell开发基于确定性规则、不依赖语言模型的软件代理，自主从IFC模型生成含自动视点与构件选择的BCF 2.1文件，并经独立库及Revit插件验证，实现0.83精确率与全召回。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-12T07:27:49.415733+00:00"
@@ -8098,7 +8680,7 @@
         "IFC"
       ],
       "first_seen": "2026-11-11T06:50:17.398792+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对建筑设计中符合IFC标准的BIM语义与运行能力整合问题，提出一种基于混合专家模型微调的方法，以在BIM/IFC框架下兼顾语义表达与运行支持。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-11T06:50:21.217099+00:00"
@@ -8199,10 +8781,10 @@
         "Pieter de Wilde"
       ],
       "published": "2026-11-09",
-      "updated": "2026-11-11T12:16:26.678958",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.24085855",
       "url": "https://doi.org/10.5281/zenodo.24085855",
-      "pdf_url": "https://doi.org/10.5281/zenodo.24085855",
+      "pdf_url": "https://zenodo.org/records/24085856/files/Survey%20Results%20Open%20BIM%20in%20Design%20-%20IEA%20EBC%20Annex%2091.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 8,
       "matched_terms": [
@@ -8212,7 +8794,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-12T07:27:58.616383+00:00",
       "first_seen": "2026-11-13T06:58:56.341320+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -8403,7 +8985,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-10T07:32:51.994693+00:00",
       "first_seen": "2026-11-11T06:50:17.398792+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -8429,7 +9011,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-10T07:32:50.554094+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究以埃及及阿拉伯语境下的遗产建筑为对象，采用混合方法解释性序列设计，通过20位专家访谈与32名遗产专业人员问卷调查，运用描述统计、主成分因子分析和线性回归评估7D BIM对设施管理效率的影响。结果显示BIM采纳可解释遗产设施管理效率51.6%的变异，并识别出文档质量、运营效率、风险与安全管理、长期维护规划四个维度，提出将BIM采纳与可测量设施管理绩效相联系的框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-10T07:32:54.114154+00:00"
@@ -8454,7 +9036,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-09T06:55:50.949485+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究从项目管理视角评估遗产建筑信息模型（HBIM）应用对进度与成本效率的影响，通过内容分析和比较评估，对土耳其及国外20个HBIM项目的数据采集方法、软件使用、建模流程和项目周期进行定性比较分析，发现HBIM能显著提升项目效率、强化数据完整性与利益相关方协调，并强调其应被视为文化遗产项目中的有效项目管理工具而非仅是数字记录手段。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-09T06:55:52.623018+00:00"
@@ -8516,7 +9098,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-09T06:55:55.106680+00:00",
       "first_seen": "2026-11-10T07:32:50.554094+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -8552,7 +9134,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-07-08T02:11:01.470653+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "提出首个公开的IDS生成基准Ishigaki-IDS-Bench，包含166个由六位BIM/IFC专家编写的双语场景及对应黄金标准文件。通过形式有效性和内容保真度两阶段评估，测试10种大语言模型在零样本下的表现，发现最高内容通过率仅为33.1%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-07-08T09:08:19.962350+00:00",
@@ -8581,7 +9163,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-18T07:47:08.046913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究系统比较了4D设计软件的两类计算范式：AECO领域基于OpenBIM IFC时序模式（IfcWorkSchedule、IfcTask等）的4D BIM时空施工模拟，以及增材制造中4D打印逆向设计的化学—力学形变仿真。实证表明，集成3D+4D+5D BIM工作流可将基准综合精度由78.4%提升至96.7%，变更后重估时间缩短97.1%，模块化现场工期减半，并消除高达100%的时空管线碰撞。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-18T07:47:32.400833+00:00"
@@ -8639,7 +9221,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-08T06:22:41.103778+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究针对工厂短周期再规划中整体数字工厂模型无法有效转入运营阶段、难以与数字孪生关联并随运营更新的问题，基于结构化文献综述和两次焦点小组讨论，提出一种将整体数字工厂模型迁移至运营阶段并在下一再规划接口提供更新模型的方法，并在增材多材料制造实验室场景中结合能耗监测与MES数据验证其可行性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-08T06:22:45.067889+00:00"
@@ -8663,7 +9245,7 @@
         "bim-based"
       ],
       "first_seen": "2026-11-09T06:55:50.949485+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究面向桥梁工程，探讨以本体驱动的BIM合规检查方法，并采用多模型验证途径检验其适用性，为桥梁合规审查提供方法参考。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-09T06:55:57.080809+00:00"
@@ -8695,7 +9277,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-08T06:22:41.103778+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究以某多专业建筑项目的钢筋混凝土结构为对象，采用经buildingSMART认证的BIM软件，在共通数据环境（CDE）中通过IFC格式完成结构发射、分析与设计及详图，实现建筑与工程多专业协同。结果表明BIM促进了专业间集成，结构分析设计获得流程自动化与精度提升，但IFC在结构分析工作流中的实施仍受复杂性及结构分析模型视图定义（MVD）不足制约，需推动IFC 4.3在商业软件中的落地。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-08T06:22:47.551058+00:00"
@@ -8806,7 +9388,7 @@
         "building information modelling"
       ],
       "first_seen": "2026-11-07T06:16:44.870200+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该概念研究提出面向马来西亚建成环境教育的数字建成环境教育框架（DBEEF），通过结构化补充文献检索与解释性综合78项研究，并结合政策分析及TAR UMT院校案例分析，构建涵盖自适应学习与个性化、智能内容交付、协作沟通强化、AI使用伦理治理、课程对齐与产业相关性五大支柱，为BIM与AI融合教学的试点实施与实证评估提供循证基础。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-07T06:16:52.942247+00:00"
@@ -8832,7 +9414,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-08T06:22:41.103778+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究聚焦区块链赋能的BIM如何促进数字建造中的信任与透明，采用系统文献映射结合滚雪球法与描述性主题内容分析，梳理其应用现状并揭示数据可追溯、智能合约自动化及与物联网和数字孪生互操作等效益。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-08T06:22:49.472576+00:00"
@@ -9025,7 +9607,7 @@
         "scan-to-bim"
       ],
       "first_seen": "2026-09-09T04:55:44.949705+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对罗马台伯河城市段，应用扫描到BIM与数字孪生架构，覆盖约8公里河段及十六座桥梁。研究生成高分辨率点云、IFC 4.3信息模型及地理空间上下文，提出面向水力风险与水文监测的目标架构，并阐明实施约束与未来演进路径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-09-09T04:55:50.337586+00:00"
@@ -9079,7 +9661,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-06T07:05:26.818956+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述系统评估了物联网技术在建筑项目管理中用于进度、成本和资源多维优化的应用，分析2019至2026年文献，探讨连续传感器数据如何将挣值管理、关键路径法等被动框架转变为预测性控制系统，并提出整合传感器架构、预测模型与数字孪生的九层概念框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-06T07:05:30.272297+00:00"
@@ -9338,10 +9920,10 @@
         "Lorena Abib Penna Pagnan"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902409",
       "url": "https://doi.org/10.5281/zenodo.23902409",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902409",
+      "pdf_url": "https://zenodo.org/records/23902410/files/anais-9-a-era-bim-2026-artigo-23902410.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 56,
       "matched_terms": [
@@ -9353,7 +9935,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究通过文献综述与基础建筑建模实验，对比开源工具Bonsai（基于Blender、原生支持IFC模式）与Autodesk Revit的OpenBIM工作流，从互操作性、工具成熟度、成本、建模灵活性和定制能力等方面分析二者差异，为开源工具在BIM协作中的应用提供参考。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:12.689265+00:00"
@@ -9370,10 +9952,10 @@
         "Samuel Ferreira Gil"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902503",
       "url": "https://doi.org/10.5281/zenodo.23902503",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902503",
+      "pdf_url": "https://zenodo.org/records/23902504/files/anais-9-a-era-bim-2026-artigo-23902504.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 45,
       "matched_terms": [
@@ -9384,7 +9966,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究面向地铁运营商的IFC模型合规审查需求，开发了基于人工智能的网页平台，通过定制规则检查引擎自动核验建筑、土木和系统等专业属性集的存在性、数据类型、完整性与取值，并借助GUID实现元数据可追溯以符合ISO 19650，将验证时间从数天缩短至五分钟以内且实现全要素覆盖。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:15.056166+00:00"
@@ -9399,10 +9981,10 @@
         "David Paulo Rodrigues de Oliveira"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902390",
       "url": "https://doi.org/10.5281/zenodo.23902390",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902390",
+      "pdf_url": "https://zenodo.org/records/23902391/files/anais-9-a-era-bim-2026-artigo-23902391.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 40,
       "matched_terms": [
@@ -9413,7 +9995,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究构建了Solibri与巴西BIPc基准平台的系统集成框架，通过自动化校验IFC模型数据并以JSON格式提取传输，实现基于本国供应商的本地化碳排放区间评估，从而降低信息摩擦并支持合规审查。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:16.834670+00:00"
@@ -9443,7 +10025,7 @@
         "industry foundation classes"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该系统性文献综述基于Web of Science核心合集，检索2022至2026年同行评审文献并筛选分析33项研究，考察扩展现实、建筑信息建模与数字孪生在AECO行业中支持施工监测、数据集成与不一致检测的方式，指出互操作性主要依托IFC与API实现，但多数方案仅在受控实验环境中验证，缺乏真实工程实证。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:18.765795+00:00"
@@ -9457,10 +10039,10 @@
         "Tamires Rodrigues Lima"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902448",
       "url": "https://doi.org/10.5281/zenodo.23902448",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902448",
+      "pdf_url": "https://zenodo.org/records/23902449/files/anais-9-a-era-bim-2026-artigo-23902449.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 37,
       "matched_terms": [
@@ -9473,7 +10055,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:20.423403+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9486,10 +10068,10 @@
         "Raquel Naves Blumenschein"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902265",
       "url": "https://doi.org/10.5281/zenodo.23902265",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902265",
+      "pdf_url": "https://zenodo.org/records/23902266/files/anais-9-a-era-bim-2026-artigo-23902266.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 34,
       "matched_terms": [
@@ -9502,7 +10084,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:23.057031+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9514,10 +10096,10 @@
         "Gustavo Aparecido de Oliveira"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902493",
       "url": "https://doi.org/10.5281/zenodo.23902493",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902493",
+      "pdf_url": "https://zenodo.org/records/23902494/files/anais-9-a-era-bim-2026-artigo-23902494.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 33,
       "matched_terms": [
@@ -9527,7 +10109,7 @@
         "openbim"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对大型住宅开发商依据IDS审核大量设计方交付IFC模型时，IDS 1.0无法区分交付阶段与偏差严重性、且适用性条款无法标记模型中完全缺失构件的问题，采用设计科学研究方法设计并评估了一个生产级Web应用，通过IfcOpenShell与IfcTester验证IFC，并以对齐ISO 19650-1信息成熟度状态的两级审核及可覆盖综合评分的外部JSON关键检查层扩展IDS；三个月内对635个不同IFC文件执行2181次审核，结果显示达到90%通过阈值的结果中有41.4%仍被关键检查否决，表明将IDS与程序化逻辑及外部配置组合可在不破坏OpenBIM互操作性的前提下扩大审核覆盖范围。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:25.122207+00:00"
@@ -9546,10 +10128,10 @@
         "Camila de Couto Lopes"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902419",
       "url": "https://doi.org/10.5281/zenodo.23902419",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902419",
+      "pdf_url": "https://zenodo.org/records/23902420/files/anais-9-a-era-bim-2026-artigo-23902420.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 31,
       "matched_terms": [
@@ -9559,10 +10141,58 @@
         "openbim"
       ],
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该研究提出并评估了一套集成工作流，将信息需求、创作环境中的IFC映射与基于IDS的自动验证相衔接，通过Revit插件依据IFC模式开源实现生成实体列表并写入导出参数，再将表格化需求模板编译为IDS文件在Bonsai BIM中校验，并以高速公路运营服务基地建筑为案例验证了形式化需求的系统化核查。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:26.717838+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7238831269",
+      "title": "Parametric modeling and DfMA in hybrid construction systems: a BIM-based approach to industrialized residential production",
+      "abstract": "This study proposes a methodological framework for industrializing residential construction, establishing replicable digital workflows that integrate design, coordination, quantity take-off, costing, and production planning. Through an applied case study of a 200-unit residential development, it examines parametric Building Information Modeling (BIM) and Design for Manufacture and Assembly (DfMA) applied to a hybrid system of precast concrete and Light Steel Framing (LSF), developed in Autodesk Revit with progressive multidisciplinary coordination. Derived quantities were linked to SINAPI cost references to compare the hybrid system with conventional construction, and production planning combined service quantities, estimated productivity, technological constraints, and overlapping work fronts. The cost and productivity figures illustrate the workflow's applicability and are not validated empirical results. The study advances BIM-enabled DfMA for repetitive housing and outlines the conditions for empirical validation of productivity and schedules.",
+      "authors": [
+        "Paulo Victor Dias Maia"
+      ],
+      "published": "2026-11-03",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.23902382",
+      "url": "https://doi.org/10.5281/zenodo.23902382",
+      "pdf_url": "https://zenodo.org/records/23902383/files/anais-9-a-era-bim-2026-artigo-23902383.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 29,
+      "matched_terms": [
+        "building information modeling",
+        "bim-based",
+        "BIM"
+      ],
+      "ai_summary_zh": "研究以200套住宅开发项目为案例，在Autodesk Revit中构建参数化BIM与面向制造和装配的设计（DfMA）方法框架，整合预制混凝土与轻钢龙骨混合体系的设计、协调、工程量计算、成本与生产计划，并将工程量关联SINAPI造价参考以对比传统建造方式，为重复性住宅的BIM化DfMA提供可复制工作流。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:56.237302+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7238813225",
+      "title": "Didactic proposal for the construction III course: integrating BIM into real-scenario-based learning",
+      "abstract": "Architectural education requires professionals who can integrate technical, economic, and regulatory data to ensure project viability, aligning with the efficiency and transparency demands of the New Bidding Law. Traditional teaching, however, remains fragmented, hindering students' understanding of building systems as interconnected wholes and often limiting Building Information Modeling (BIM) to instrumental, software-based use. This study aimed to outline a pedagogical restructuring of the Construction III course at the Federal University of Rio de Janeiro (UFRJ), utilizing BIM as an active learning resource. Using a qualitative, design-based research (DBR) approach, a 14-class intervention was developed around a BIM model of a forty m2 social housing unit. Students alternate between the roles of investors, users, and construction managers to negotiate cost, performance, and management decisions. In the expected results and discussion, the proposal indicates that simulating real-world scenarios enhances students' technical and financial decision-making, moving beyond instrumental training. Data collection comprises weekly observation reports, a field visit, and two consolidated assignments, evaluated through content and document analysis.",
+      "authors": [
+        "Olivia Nascimento de França Páscoa"
+      ],
+      "published": "2026-11-03",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.23902299",
+      "url": "https://doi.org/10.5281/zenodo.23902299",
+      "pdf_url": "https://zenodo.org/records/23902300/files/anais-9-a-era-bim-2026-artigo-23902300.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 27,
+      "matched_terms": [
+        "building information modeling",
+        "BIM",
+        "bim model"
+      ],
+      "ai_summary_zh": "针对里约热内卢联邦大学建筑III课程，采用定性设计与基于设计的研究方法，围绕40平方米社会住房BIM模型设计14课时教学干预，让学生轮流扮演投资者、用户和施工管理者，以协商成本、性能与管理决策，探索将BIM作为主动学习资源而非仅软件工具的教学重构路径。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:57.833428+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9618,7 +10248,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:28.722793+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9655,10 +10285,10 @@
         "José Vinícius Silva-Martins"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902516",
       "url": "https://doi.org/10.5281/zenodo.23902516",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902516",
+      "pdf_url": "https://zenodo.org/records/23902517/files/anais-9-a-era-bim-2026-artigo-23902517.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 21,
       "matched_terms": [
@@ -9670,7 +10300,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:30.899119+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9745,7 +10375,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-11-28T08:09:53.519913+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "研究以巴西索罗卡巴市政社会住房采购文件编制为对象，采用应用型探索性单案例方法，结合文档分析与参与式观察，考察BIM在设计协调、工程量提取和成本估算中的效益与局限。结果表明BIM支持了预施工决策，但将模型工程量关联公共成本数据库仍需技术判断与补充估算。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:25.701294+00:00"
@@ -9840,10 +10470,10 @@
         "Bruno Germano de Oliveira"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902512",
       "url": "https://doi.org/10.5281/zenodo.23902512",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902512",
+      "pdf_url": "https://zenodo.org/records/23902513/files/anais-9-a-era-bim-2026-artigo-23902513.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 15,
       "matched_terms": [
@@ -9854,7 +10484,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:32.788900+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9890,10 +10520,10 @@
         "Nicholas Picin Casagrande"
       ],
       "published": "2026-11-03",
-      "updated": "2026-11-26T09:34:50.682384",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.5281/zenodo.23902473",
       "url": "https://doi.org/10.5281/zenodo.23902473",
-      "pdf_url": "https://doi.org/10.5281/zenodo.23902473",
+      "pdf_url": "https://zenodo.org/records/23902474/files/anais-9-a-era-bim-2026-artigo-23902474.pdf",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "score": 13,
       "matched_terms": [
@@ -9904,7 +10534,29 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-25T08:55:34.406315+00:00",
       "first_seen": "2026-11-26T08:40:17.022555+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7238779510",
+      "title": "Neural reconstruction of complex ornamental elements from point clouds and their integration into HBIM: a case study of a historic mausoleum",
+      "abstract": "Heritage Building Information Modeling (HBIM) plays a key role in the documentation, management, conservation, and safeguarding of built heritage. Recent advances in artificial intelligence (AI) have created new possibilities for supporting the surveying, modeling, and analysis of historic buildings. Although the literature reports progress in the semantic segmentation of point clouds and the parametric reconstruction of regular architectural components, Research dedicated to reconstructing nonparametric surfaces that represent complex ornamental elements and integrating them into HBIM environments remains limited. This study proposes an AI-assisted, semi-automated workflow for digitally reconstructing ornamental elements from a point cloud acquired from a historic mausoleum and integrating semantic information into an HBIM environment. The results demonstrate the feasibility of the proposed workflow for producing nonparametric digital representations of unique elements and indicate its potential to reduce manual modeling effort.",
+      "authors": [
+        "Edmara Paiva Santana"
+      ],
+      "published": "2026-11-03",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.23902269",
+      "url": "https://doi.org/10.5281/zenodo.23902269",
+      "pdf_url": "https://zenodo.org/records/23902270/files/anais-9-a-era-bim-2026-artigo-23902270.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 12,
+      "matched_terms": [
+        "building information modeling"
+      ],
+      "ai_summary_zh": "针对历史陵墓点云中复杂装饰构件的非参数曲面重建与HBIM集成问题，提出一种AI辅助的半自动化工作流，实现装饰元素的数字化重建并将语义信息融入HBIM环境，验证了该流程对独特构件非参数化表达及减少人工建模量的可行性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:46:59.703284+00:00"
     },
     {
       "source": "OpenAlex",
@@ -9930,7 +10582,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-06T07:05:26.818956+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "针对施工全生命周期ESG数据多源异构集成与异步可信处理难题，提出融合本体元数据模式与区块链的分布式数字孪生框架，通过epoch门控智能合约支持ESG知识图谱构建与可追溯交付，并在设计验证场景中验证其可用性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-06T07:05:59.053816+00:00"
@@ -9986,6 +10638,33 @@
     },
     {
       "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7238868779",
+      "title": "Integrated solution for optimizing BIM workflows with point clouds",
+      "abstract": "Point clouds captured through laser scanning are increasingly used in BIM workflows for as-built modeling, yet their manipulation within authoring software still faces computational and operational challenges. Following the Design Science Research (DSR) approach, this study develops and evaluates a plugin for Autodesk Revit to optimize point cloud handling in BIM environments. The tool automates coordinate extraction and geographic referencing, converts large scan files into manageable models, and adds isolation and optimized rendering features that improve the identification of structural and MEP elements. Case studies on a two-story building and a hydroelectric plant validated gains in computational stability, usability, and productivity, with a 33% reduction in total modeling time compared to the native workflow (22.2% for the building; 37.5% for the plant). Addressing data-infrastructure bottlenecks directly within the authoring platform improves the reliability and efficiency of point cloud-to-BIM integration in complex projects.",
+      "authors": [
+        "Thaila Alves",
+        "Leticia Weijh",
+        "Karen Lau",
+        "Igor Ramos",
+        "Marcelo Barboza da Silva Filho",
+        "Matheus Castelo"
+      ],
+      "published": "2026-11-03",
+      "updated": "2026-12-02T15:51:56.393564",
+      "doi": "https://doi.org/10.5281/zenodo.23902483",
+      "url": "https://doi.org/10.5281/zenodo.23902483",
+      "pdf_url": "https://zenodo.org/records/23902484/files/anais-9-a-era-bim-2026-artigo-23902484.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 8,
+      "matched_terms": [
+        "BIM"
+      ],
+      "ai_summary_zh": "针对激光扫描点云在BIM建模软件中处理困难的问题，采用设计科学研究方法开发并评估了一款Autodesk Revit插件，可自动提取坐标与地理配准、转换大型扫描文件并优化渲染与隔离显示；两个案例验证其提升了计算稳定性与效率，总建模时间较原生流程缩短33%。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-02T21:47:01.248108+00:00"
+    },
+    {
+      "source": "OpenAlex",
       "source_id": "https://openalex.org/W7225102358",
       "title": "Project Cost Estimation Based on BIM and Deep Learning",
       "abstract": "Abstract The accuracy of project cost estimation directly affects the effectiveness of construction management, and the nonlinear fluctuation of material prices is a major source of estimation bias. To address this issue, this paper proposes a dynamic cost estimation framework that couples 5D quantities extracted from building information modeling (BIM) with a grey BP neural network optimised by the sparrow search algorithm (SSA‑PGNN) for material price forecasting. Unlike traditional static approaches, the framework introduces a bidirectional event‑driven data interface and a dual‑threshold feedback mechanism that support dynamic updating of cost estimates and proactive risk immunisation. Using data from 62 real construction projects in Liaoning Province, China (2016–2021), material quantities are extracted from BIM models and monthly material prices are forecast by the SSA‑PGNN model. The proposed model achieves a mean absolute percentage error (MAPE) of 2.43%–4.04% for material prices and 2.9% for total project cost under leave‑one‑project‑out cross‑validation, outperforming the PGNN, SSA‑BP, XGBoost, random forest and LSTM benchmarks (p < 0.05) within the present dataset. Time‑series rolling validation, a synthetic extreme‑shock stress test and statistical hypothesis testing support the stability and robustness of the proposed method; however, as the evidence derives from a single regional dataset, external validation beyond the study region remains an essential next step.",
@@ -10034,7 +10713,7 @@
         "digital twin"
       ],
       "first_seen": "2026-11-04T06:44:55.576574+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00",
+      "last_seen": "2026-12-02T21:46:19.963268+00:00",
       "ai_summary_zh": "该综述聚焦建筑安全管理中BIM与数字孪生的集成，采用分层证据策略与结构化主题编码，从集成机制与数据交换、成熟度特征与能力边界、影响成熟度跃迁的社会技术因素三方面梳理文献，发现多数应用仍停留在交互监测阶段，预测能力多见于数据丰富场景，自主适应尚未实现，并指出数据互操作与实时处理是主要瓶颈。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-04T06:44:59.021437+00:00"
@@ -10308,10 +10987,10 @@
         "Seungjun Ahn"
       ],
       "published": "2026-11-02",
-      "updated": "2026-11-21T10:27:49.728292",
+      "updated": "2026-12-02T15:51:56.393564",
       "doi": "https://doi.org/10.3390/s26216934",
       "url": "https://doi.org/10.3390/s26216934",
-      "pdf_url": "https://doi.org/10.3390/s26216934",
+      "pdf_url": "https://www.mdpi.com/1424-8220/26/21/6934/pdf",
       "venue": "Sensors",
       "score": 8,
       "matched_terms": [
@@ -10321,7 +11000,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:33:59.830180+00:00",
       "first_seen": "2026-11-21T07:28:22.926251+00:00",
-      "last_seen": "2026-12-01T16:20:10.473355+00:00"
+      "last_seen": "2026-12-02T21:46:19.963268+00:00"
     },
     {
       "source": "OpenAlex",

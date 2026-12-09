@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-08T11:04:12.058299+00:00",
+  "generated_at": "2026-12-09T11:47:20.752515+00:00",
   "query_window_days": 30,
-  "count": 21,
+  "count": 22,
   "warnings": [],
   "papers": [
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7247812329",
+      "title": "LongShot: Query-Aware Embedding Spaces for Long-Tailed Image Search in Multimodal Retrieval-Augmented Generation",
+      "abstract": "With the rapid innovation of tobacco and nicotine products, public health surveillance must identify sparsely represented products in long-tailed collections of images, product records, and documents, and retrieve corresponding evidence. In this work, we address weak-key scenarios, where the query image identifies the product but carries little information about the answer, which resides in other index records, e.g., nicotine strength. Retrieval-augmented generation (RAG) fits this setting, yet off-the-shelf multimodal retrieval ranks evidence by counts, i.e., of images, records, and graph incidences, rather than by what the question asks. First, products with more images win in identification and fill the context, and image similarity selects a product's records irrespective of the requested attribute. Second, cross-product matching trades fairness for precision, under-returning tail products, i.e., those with few images. Lastly, hypergraph expansion ranks facts by entity degree, favoring generic entities over the product's own. Thus, we propose LongShot, which keeps the encoders and generator off-the-shelf and learns embedding spaces only where off-the-shelf similarity cannot express what a weak-key question asks. LongShot allocates context per product, ranks a product's records by the question, aligns attribute embeddings across products using product-balanced value sets and size-neutral pooling, and replaces degree with a learned fact key in hypergraph expansion, training lightweight heads on the indexed corpus alone. We also introduce NicoPRISM, a collection of 161,563 images of 292 products and 720 documents, with a benchmark of weak-key questions. On its test split, LongShot grounds more answers than any baseline, both within the pictured product and across products.",
+      "authors": [
+        "Manuel Serna-Aguilera",
+        "Thanh-Dat Truong",
+        "Mercy Irungu",
+        "Hudson Neal Trice",
+        "Page Dobbs",
+        "Khoa Luu"
+      ],
+      "published": "2026-12-05",
+      "updated": "2026-12-09T08:50:49.936800",
+      "doi": "https://doi.org/10.48550/arxiv.2612.08469",
+      "url": "https://doi.org/10.48550/arxiv.2612.08469",
+      "pdf_url": "https://arxiv.org/pdf/2612.08469",
+      "venue": "arXiv",
+      "score": 8,
+      "matched_terms": [
+        "hypergraph + RAG"
+      ],
+      "ai_summary_zh": "针对长尾多模态检索增强生成中弱键查询场景，提出LongShot方法，在保持编码器与生成器不变的前提下学习查询感知嵌入空间，按产品分配上下文、依问题排序记录、用产品平衡值集对齐属性嵌入，并以学习式事实键替代超图扩展中的度排序，同时构建含16万余张图像与720份文档的NicoPRISM基准，在弱键问题上优于基线。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-09T11:47:20.250840+00:00"
+    },
     {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7236629137",
@@ -16,7 +43,7 @@
         "Luu Anh Tuan"
       ],
       "published": "2026-11-18",
-      "updated": "2026-12-05T11:01:43.913822",
+      "updated": "2026-12-09T08:50:49.936800",
       "doi": "https://doi.org/10.48550/arxiv.2611.24294",
       "url": "https://doi.org/10.48550/arxiv.2611.24294",
       "pdf_url": "https://arxiv.org/pdf/2611.24294",
@@ -26,7 +53,7 @@
         "hypergraph + RAG"
       ],
       "first_seen": "2026-11-23T07:56:24.969232+00:00",
-      "last_seen": "2026-12-08T11:04:12.057092+00:00",
+      "last_seen": "2026-12-09T11:47:18.880087+00:00",
       "ai_summary_zh": "论文提出全模态知识工程（OmniKE）任务并发布含六项任务、1829个无模型测试项和3960个真实多模态文件的OmniKE-Bench基准，同时构建KnowledgeClaw智能体系统，通过全模态类型化超图、闭环生命周期智能体和按需粒度路由实现知识库的持续更新与多粒度应用，在六项任务上均排名第一，综合OKE达55.9，较最强基线提升14.6。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-23T07:56:26.177881+00:00"
@@ -60,7 +87,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-09-07T06:43:06.145142+00:00",
       "first_seen": "2026-09-08T04:59:24.790456+00:00",
-      "last_seen": "2026-12-08T11:04:12.057092+00:00"
+      "last_seen": "2026-12-09T11:47:18.880087+00:00"
     },
     {
       "source": "OpenAlex",

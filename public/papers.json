@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-09T11:46:17.917355+00:00",
+  "generated_at": "2026-12-11T15:30:14.785350+00:00",
   "query_window_days": 30,
-  "count": 1916,
-  "warnings": [],
+  "count": 1917,
+  "warnings": [
+    "OpenAlex: OpenAlex request failed for \"building information model\": HTTP 429: Too Many Requests"
+  ],
   "papers": [
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2612.16161v1",
+      "title": "SCALE3D: An Indoor Real-world Scene Dataset and Benchmark Beyond Room-scale",
+      "abstract": "Indoor 3D scene understanding and generation have advanced rapidly, yet existing real-world datasets rarely combine whole-floor scans with structured architectural ground truth, limiting evaluation in large indoor environments. We introduce SCALE3D, a large-scale indoor dataset and benchmark pairing terrestrial laser scans with professionally constructed and precisely aligned IFC models. It contains 81 floors covering over 178,000 square meters across diverse building types, capturing real scan artifacts and large-scale spatial structures. To evaluate models under these realistic whole-floor conditions, we establish benchmarks for scan-to-CAD reconstruction, semantic and instance segmentation, and floorplan estimation. Room-scale models generalize poorly to whole floors; fine-tuning on SCALE3D improves performance. The project page is available at https://ex2333.github.io/scale3d/",
+      "authors": [
+        "Yiming Hao",
+        "Jiewen Xiao",
+        "Jinjian Zhao",
+        "Huanmin Huang",
+        "Yaozhao Gu",
+        "Yuancheng Zhou",
+        "Xiaoguang Han",
+        "Kun Zhou"
+      ],
+      "published": "2026-12-10T05:45:21Z",
+      "updated": "2026-12-10T05:45:21Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.16161v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16161v1",
+      "venue": "cs.CV",
+      "score": 13,
+      "matched_terms": [
+        "ifc models",
+        "IFC"
+      ],
+      "ai_summary_zh": "SCALE3D是一个大规模室内数据集与基准，将地面激光扫描与专业构建且精确对齐的IFC模型配对，覆盖81层逾17.8万平方米的多种建筑类型，并设立扫描到CAD重建、语义与实例分割及平面图估计等基准，揭示房间尺度模型在全楼层场景下泛化较差、经该数据集微调后可提升性能。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-11T15:30:14.209012+00:00"
+    },
     {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7248783676",
@@ -1309,7 +1341,7 @@
         "building information modeling"
       ],
       "first_seen": "2026-12-04T01:16:24.321945+00:00",
-      "last_seen": "2026-12-09T11:45:29.448154+00:00",
+      "last_seen": "2026-12-11T15:30:12.124668+00:00",
       "ai_summary_zh": "提出EnterCity框架，从稀疏航拍视图生成可物理进入的多层城市，核心是共享程序化BIM壳体，其水密部件与真实贯穿开口统一约束立面与室内，并配合宿主约束壳体合成与结构保持解耦外观方法，实现室内外连续一致的三维城市生成。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-04T01:16:25.810626+00:00"
@@ -5501,7 +5533,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:22.158284+00:00",
       "first_seen": "2026-11-25T08:54:46.320530+00:00",
-      "last_seen": "2026-12-09T11:45:29.448154+00:00"
+      "last_seen": "2026-12-11T15:30:12.124668+00:00"
     },
     {
       "source": "OpenAlex",
@@ -7140,7 +7172,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-19T07:45:47.517421+00:00",
       "first_seen": "2026-11-20T07:32:40.657334+00:00",
-      "last_seen": "2026-12-09T11:45:29.448154+00:00"
+      "last_seen": "2026-12-11T15:30:12.124668+00:00"
     },
     {
       "source": "OpenAlex",

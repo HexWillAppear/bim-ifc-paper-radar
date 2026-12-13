@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-12-12T14:58:15.892640+00:00",
+  "generated_at": "2026-12-13T13:40:10.062827+00:00",
   "query_window_days": 30,
-  "count": 22,
+  "count": 23,
   "warnings": [],
   "papers": [
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7250251796",
+      "title": "Catching Inconsistencies in Vector Similarity Retrieval",
+      "abstract": "The rapid adoption of large language models and AI agents has driven the extensive use of vector databases for fundamental tasks such as retrieval-augmented generation, yet the issue of vector data consistency remains largely unaddressed despite significant optimizations in indexing and storage. Current systems rely on distance metrics that are insufficient to express complex logical dependencies, frequently resulting in vectors with high cosine similarity that correspond to semantically conflicting documents. Furthermore, detecting these inconsistencies using large language models incurs substantial computational overhead that conflicts with the stringent latency requirements of vector databases. To address this gap, we propose a fine-grained, efficient, and interpretable method for determining the consistency of vector data. Our approach utilizes a hypergraph representation of the retrieved documents to capture the semantics in natural language. Based on this representation, we formalize vector data consistency through hyper simulation, which extends graph simulation to recursively check the consistency of entities and relations. We further develop HyperMatch to compute the hyper simulation relation. Experimental results demonstrate that our method improves Answer F1 by 3.94% on average (up to 10.78%) in RAG tasks and F1 score by 0.94% on average (up to 2.80%) in conflict detection over the baselines. Additionally, it maintains an average execution time of 1.247 seconds per query, achieving speedups of up to 34.38× over LLM-based methods and 30.65× over graph simulation approaches.",
+      "authors": [
+        "Zixiao Huang",
+        "Ruochun Jin",
+        "Haotian Wang",
+        "Meng Zhang",
+        "Yuhua Tang"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.1145/3856321",
+      "url": "https://doi.org/10.1145/3856321",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856321?download=true",
+      "venue": "Proceedings of the ACM on Management of Data",
+      "score": 8,
+      "matched_terms": [
+        "hypergraph + RAG"
+      ],
+      "ai_summary_zh": "针对向量相似度检索中高余弦相似度却语义冲突的一致性问题，提出基于超图表示文档语义、并以超模拟递归校验实体与关系一致性的细粒度可解释方法HyperMatch；在RAG任务中Answer F1平均提升3.94%（最高10.78%），冲突检测F1平均提升0.94%，单查询平均耗时1.247秒。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-13T13:40:09.561092+00:00"
+    },
     {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7247812329",
@@ -18,7 +44,7 @@
         "Khoa Luu"
       ],
       "published": "2026-12-05",
-      "updated": "2026-12-12T07:42:16.572039",
+      "updated": "2026-12-13T07:27:06.082647",
       "doi": "https://doi.org/10.48550/arxiv.2612.08469",
       "url": "https://doi.org/10.48550/arxiv.2612.08469",
       "pdf_url": "https://arxiv.org/pdf/2612.08469",
@@ -31,7 +57,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:47:20.250840+00:00",
       "first_seen": "2026-12-12T14:58:15.891136+00:00",
-      "last_seen": "2026-12-12T14:58:15.891136+00:00"
+      "last_seen": "2026-12-13T13:40:08.590111+00:00"
     },
     {
       "source": "OpenAlex",
@@ -45,7 +71,7 @@
         "Luu Anh Tuan"
       ],
       "published": "2026-11-18",
-      "updated": "2026-12-09T08:50:49.936800",
+      "updated": "2026-12-13T07:27:06.082647",
       "doi": "https://doi.org/10.48550/arxiv.2611.24294",
       "url": "https://doi.org/10.48550/arxiv.2611.24294",
       "pdf_url": "https://arxiv.org/pdf/2611.24294",
@@ -55,7 +81,7 @@
         "hypergraph + RAG"
       ],
       "first_seen": "2026-11-23T07:56:24.969232+00:00",
-      "last_seen": "2026-12-12T14:58:15.891136+00:00",
+      "last_seen": "2026-12-13T13:40:08.590111+00:00",
       "ai_summary_zh": "论文提出全模态知识工程（OmniKE）任务并发布含六项任务、1829个无模型测试项和3960个真实多模态文件的OmniKE-Bench基准，同时构建KnowledgeClaw智能体系统，通过全模态类型化超图、闭环生命周期智能体和按需粒度路由实现知识库的持续更新与多粒度应用，在六项任务上均排名第一，综合OKE达55.9，较最强基线提升14.6。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-23T07:56:26.177881+00:00"

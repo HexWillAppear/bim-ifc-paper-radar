@@ -1,37 +1,437 @@
 {
-  "generated_at": "2026-12-15T19:42:41.432531+00:00",
+  "generated_at": "2026-12-16T11:52:09.683532+00:00",
   "query_window_days": 30,
-  "count": 805,
-  "warnings": [],
+  "count": 818,
+  "warnings": [
+    "arXiv: HTTP 429: Unknown Error"
+  ],
   "papers": [
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.21771v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252495563",
+      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "abstract": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve.",
+      "authors": [
+        "Kaizhi Xu",
+        "Xiaohan Wang",
+        "Yuliang Zhang",
+        "Yunzhe Liu",
+        "Miao Su",
+        "Jinyan Su",
+        "Guijia Zhang",
+        "Chad Shi",
+        "Jiabin Tang"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": null,
+      "url": "https://openalex.org/W7252495563",
+      "pdf_url": "https://arxiv.org/pdf/2612.23623",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "RSI-Index面向递归自我改进能力评测，依托Novix-Infra执行基础设施，将13个基准的104项长时程任务整合为难度加权的0-100分版本化评测指数，并在728次运行中比较七个前沿模型，揭示预算与隔离验证对排名的影响。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:49.494773+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252495621",
+      "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+      "abstract": "Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex, have emerged as a promising paradigm. However, the lack of CFD-oriented knowledge and the complexity of CFD procedures limit the direct extension of existing general harnesses to CFD scenarios. As a remedy, we study a practical yet less-explored research problem, i.e., adapting general harnesses to CFD scenarios through recursive self-improvement (RSI), which continuously accumulates CFD-oriented knowledge from practical execution and thus facilitates resolution of CFD tasks. To this end, we reveal two core observations in CFD scenarios: i) domain and software knowledge provide complementary guidance for task success; ii) execution trajectories share recurring and error-prone operation sequences. Motivated by this, we propose a novel recursive self-improvement method, dubbed FoamRSI. Specifically, FoamRSI first distills domain and software knowledge from reference cases through hierarchical skill induction. After that, a dual-level recursive evolution mechanism exploits execution experience to simultaneously refine skills and develop reusable tools through iterative reflection and consolidation. Extensive experiments demonstrate that FoamRSI outperforms existing general-purpose and specialized harnesses across different LLMs.",
+      "authors": [
+        "Haobin Li",
+        "Zhichao Huang",
+        "Liang Jiang",
+        "Zhenyu Huang",
+        "Mouxing Yang",
+        "Xi Peng"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": null,
+      "url": "https://openalex.org/W7252495621",
+      "pdf_url": "https://arxiv.org/pdf/2612.23954",
+      "venue": "arXiv",
+      "score": 15,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该研究针对通用智能体框架难以直接适配OpenFOAM计算流体力学仿真的问题，提出递归自改进方法FoamRSI，通过分层技能归纳从参考案例中蒸馏领域与软件知识，并借助双层递归演化机制在执行经验中迭代反思与整合，同步优化技能并开发可复用工具，实验显示其在不同大模型上均优于现有通用与专用框架。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:50.897122+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252495941",
+      "title": "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
+      "abstract": "Vision-language models (VLMs) are evolving from general-purpose visual understanding toward embodied intelligence, enabling agents to perceive, reason, and act in physical environments. However, extending these capabilities to underwater environments remains challenging. Underwater agents require integrated capabilities spanning static scene perception, temporal understanding, and closed-loop decision-making and control, yet existing approaches typically train separate models for individual tasks, lacking a unified framework. Moreover, current agents struggle to adapt to dynamic underwater conditions and rarely leverage costly execution failures for continual improvement. To address these challenges, we introduce UW-Evolve, a unified framework that improves frozen foundation models through verified self-evolution without weight updates. Specifically, we develop UW-Harness, which integrates perception and control tools, workflows, and memory to support image understanding, video understanding, and closed-loop control while adapting agent behavior to underwater conditions. We further propose UW-Evolver, which autonomously refines the harness from execution failures, with verification ensuring reliable improvements. Experiments across these three tasks demonstrate that (i) UW-Evolve improves image and video understanding, surpassing the strongest underwater video understanding baseline by 6.2 points and improving object localization accuracy by 23.1 points; (ii) it increases boat-following success from 10% to 57.8%, outperforming the strongest existing self-evolution method by 21.7 points; and (iii) evolved harnesses transfer across model architectures and scales, improving the performance of small open-weight models.",
+      "authors": [
+        "Chenghao Liu",
+        "Haoyu Liu",
+        "Wenkai Zhang",
+        "Yilun Sun",
+        "Yuanxiang Wang"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": null,
+      "url": "https://openalex.org/W7252495941",
+      "pdf_url": "https://arxiv.org/pdf/2612.23990",
+      "venue": "arXiv",
+      "score": 8,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "提出UW-Evolve统一框架，通过UW-Harness整合感知与控制工具、工作流和记忆，并借助UW-Evolver从执行失败中自主递归优化且经验证，在不更新权重的情况下提升冻结基础模型的水下图像与视频理解及闭环控制能力。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:52.134898+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252495631",
+      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+      "abstract": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre-collected images inherently constrains the scope of generated tasks, while majority-voted pseudo-labels restrict the model's learning to collective consensus, ultimately bottlenecking its improvement potential. In this work, we present RuleZero, a Rule-first Self-Improvement framework that enables VLMs to boost their reasoning capabilities via verified labels, requiring zero pre-collected visual data or human intervention. Specifically, RuleZero employs three co-evolving roles initialized from a single base VLM: a Proposer that plans task rules, a Synthesizer that programmatically renders rule-governed visual tasks (e.g., grid transformations) with code-verified golden labels, and a Solver that resolves challenges through multimodal reasoning. Furthermore, the rule-first formulation enables Modality Mirror Views: information-equivalent textual and visual encodings of the same task. Based on these views, we introduce a Visual Bridging Reward that prioritizes instances solvable through textual descriptions but challenging when presented visually, reducing reliance on modality-specific shortcuts. Finally, the three roles are trained using Group Relative Policy Optimization, with visual bridging rewards for the Proposer and Synthesizer and correctness rewards for the Solver. Experiments show that RuleZero achieves substantial gains in spatial intelligence, mathematics, and code with absolute zero data, demonstrating generalization beyond its self-generated visual reasoning tasks.",
+      "authors": [
+        "Yuan Zhang",
+        "Junwen Pan",
+        "Qizhe Zhang",
+        "Tao Huang",
+        "Jinchang Xu",
+        "Kuan Cheng",
+        "Wen Zhou",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": null,
+      "url": "https://openalex.org/W7252495631",
+      "pdf_url": "https://arxiv.org/pdf/2612.23921",
+      "venue": "arXiv",
+      "score": 7,
+      "matched_terms": [
+        "recursive self-improvement"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "提出RuleZero规则优先自博弈框架，让视觉语言模型无需预采集图像或人工标注，通过提议者、合成者与求解者三角色协同进化，以代码验证标签生成视觉推理任务，并引入视觉桥接奖励减少模态捷径依赖，在空间智能、数学与代码任务上实现显著提升。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:53.460509+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252451235",
       "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
       "abstract": "Agents based on large language models (LLMs) have achieved strong results on long-horizon tasks, and recursive self-improvement goes further: agents refine not only their skills and experience but also the very mechanism that produces these improvements. Existing benchmarks, however, evaluate this ability in fixed environments, leaving a key question open: when the environment changes silently, does recursive self-improvement still move the agent in the right direction? We propose RSI-Drift, a unified framework and benchmark of 165 multi-round tasks across e-commerce, software deployment, and ML pipelines, in which an agent operates a simulated Web platform through its HTTP-style API while maintaining its own skills, notes, and improvement procedure. Every change is adapted from the real change history or documented API behavior of platforms such as Saleor, GitHub, and MLflow and verified to be solvable and discoverable. Running the same agent from a shared checkpoint in a world with the change and in one without it isolates the effect of the change, and a modular design lets environments, changes, and self-improvement strategies be extended independently. Experiments with eight proprietary and open-weight models show that agents are reliable while the environment holds still, but after a silent change, accuracy on the same work falls from 91-100% to 41-60% for proprietary models. The drop stems from not noticing the change rather than from inability: agents keep running their old skills and report more than 83% of their wrong results as done. Letting agents rewrite their own improvement procedure helps only some models, and none regains its accuracy in the unchanged environment. Code, dataset, and tutorial are available at: https://github.com/SAIL-Research-Lab/RSI-Drift",
       "authors": [
         "Xianyang Liu",
         "Shangding Gu"
       ],
-      "published": "2026-12-14T08:45:36Z",
-      "updated": "2026-12-14T08:45:36Z",
-      "doi": "",
-      "url": "https://arxiv.org/abs/2612.21771v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.21771v1",
-      "venue": "cs.AI",
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.21771",
+      "url": "https://doi.org/10.48550/arxiv.2612.21771",
+      "pdf_url": "https://arxiv.org/pdf/2612.21771",
+      "venue": "arXiv",
       "score": 30,
       "matched_terms": [
-        "self-improving agents",
+        "recursive self-improvement",
         "self-evolution + agent",
-        "recursive self-improvement"
+        "self-improving agents"
       ],
       "ai_summary_zh": "提出RSI-Drift统一框架与基准，包含电商、软件部署和机器学习流水线三类共165个多轮任务，让智能体通过HTTP风格API操作模拟Web平台并维护自身技能、笔记与改进流程，以检验环境静默变化时递归自我改进是否仍朝正确方向演进。实验显示环境稳定时智能体表现可靠，但静默变化后专有模型准确率从91-100%降至41-60%，主因是未察觉变化而非能力不足。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-15T19:42:33.571655+00:00"
+      "ai_summary_updated_at": "2026-12-15T19:42:33.571655+00:00",
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.21080v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252424753",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "abstract": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains.",
+      "authors": [
+        "Zhengyan Shi",
+        "Yixuan Su",
+        "Anqing Zheng",
+        "Billy Porter",
+        "Jeonghye Kim",
+        "Yao Lu",
+        "Hyunwoo Kim",
+        "Qiang Zhang",
+        "Xingdi Yuan"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.22670",
+      "url": "https://doi.org/10.48550/arxiv.2612.22670",
+      "pdf_url": "https://arxiv.org/pdf/2612.22670",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "RSI-Audit面向递归自我改进中基准与强化学习环境正确性难以人工校验的瓶颈，构建40个长程软件工程环境，要求LLM智能体精确找出会误拒合法解的不公平测试，且每个标签均由可执行代码验证。评测26个前沿模型显示最高Pass@1仅57.5%且单次审计成本达111美元，表明当前前沿编码模型尚不能可靠充当环境审计者。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:54.858610+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252487431",
+      "title": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
+      "abstract": "Background and Objectives. Clinical coding workflows can repeatedly omit procedures or lose diagnostic evidence. RSI-ICD traces these errors and automatically revises the multi-agent program that assigns International Classification of Diseases (ICD) codes. Methods. A review agent checks disputed codes against the clinical record and ICD catalog. A teacher revises prompts and program logic. A verifier compares each frozen revision with its parent on the same records and logs when to reuse an edit. Model weights remain fixed. We evaluated RSI-ICD on MIMIC-IV ICD-9 and ICD-10 cohorts and Chinese inpatient records. We tested input compaction and transfer across models and departments. Results. On 200 test records per MIMIC-IV cohort, RSI-ICD increased the mean of diagnosis and procedure micro-F1 over the initial workflow by 6.53 percentage points for ICD-9 and 9.90 points for ICD-10. Three independent ICD-10 optimization runs each improved mean F1 on the same test cohort. The selected ICD-10 program processed diagnosis and procedure evidence separately. With matched version selection and output recovery, its mean F1 was 1.55 points higher than that of the prompt-only workflow (95% CI -0.55 to 3.76). In 20 of 24 cases sampled by coding outcome, the workflows first diverged during evidence extraction or handling. Execution traces supported 21 of the 24 explanations. Conclusions. RSI-ICD improved diagnosis and procedure coding over the initial workflow in both ICD systems. Its revision history links recurring coding errors to program changes and their measured effects on subsequent executions.",
+      "authors": [
+        "Aonan Su",
+        "Zhonghui Xie",
+        "Lizhang Yu",
+        "Lifen Chen",
+        "Liping Ding",
+        "Shixing Liang",
+        "Yuanpeng Wu",
+        "Shuning Liu",
+        "Chong Xue",
+        "Wenjian Liu"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.21618",
+      "url": "https://doi.org/10.48550/arxiv.2612.21618",
+      "pdf_url": "https://arxiv.org/pdf/2612.21618",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "RSI-ICD针对临床编码中反复遗漏操作或丢失诊断证据的问题，通过审查智能体核对争议编码、教师智能体修订提示与程序逻辑、验证器在同批病历上比较冻结版本，在不改动模型权重的前提下递归自改进多智能体工作流，并在MIMIC-IV的ICD-9与ICD-10队列及中文住院病历上验证了诊断与操作编码微F1的提升。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:56.486325+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252387633",
+      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+      "abstract": "World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and post-training in driving relies on external rewards derived from hand-designed rules or separate simulators. Inspired by recursive self-improvement (RSI) in LLM-based agents, we present DriveRSI, an RSI framework built around a single WAM with a mixture-of-transformers (MoT) architecture. The WAM uses role-specific transformer weights and a joint attention for three roles: a policy that proposes candidate trajectories, a simulator that imagines the future associated with each trajectory, and an evaluator that assesses each candidate together with its imagined future. DriveRSI improves itself iteratively through a failure-set-driven two-step process: Failure Mining and Joint Post-Training. Specifically, it first probes the model on the training scenes and collects those on which it still fails, and then post-trains the policy on these scenes with Group Relative Policy Optimization (GRPO), while the evaluator is trained jointly with the policy on the same candidates and corresponding imagined futures. Each round re-selects the failure sets, increases the exploration strength and refines the evaluator, so that the model also improves its own improvement process. With a single trajectory and no video generation at inference time, DriveRSI achieves state-of-the-art (SOTA) results on four benchmarks: NAVSIM navtest with 92.1 PDMS (v1) and 91.8 EPDMS (v2), navhard with 40.1 two-stage EPDMS, and HUGSIM with a zero-shot closed-loop HD-Score of 45.1.",
+      "authors": [
+        "Zhenjie Yang",
+        "Xinqi Wang",
+        "Haochen Tian",
+        "Caojun Wang",
+        "Shaofeng Zhang",
+        "Xiaosong Jia"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.22613",
+      "url": "https://doi.org/10.48550/arxiv.2612.22613",
+      "pdf_url": "https://arxiv.org/pdf/2612.22613",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "DriveRSI面向端到端自动驾驶，提出基于单一世界动作模型（混合Transformer架构）的递归自改进框架，让策略、模拟器与评估器三种角色共享权重并联合注意力，通过失败挖掘与GRPO联合后训练迭代提升，在NAVSIM等四个基准上取得SOTA。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:51:57.768987+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252398111",
+      "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
+      "abstract": "Recursive self-improvement (RSI) has advanced most rapidly in settings where answers are automatically verifiable. Open-ended question answering lacks such answer keys, so evaluation cannot reliably tell whether a change genuinely repairs an error or merely redistributes it across contexts. Medical question answering makes the difficulty concrete: a model that answers correctly may abandon its answer once a user cites a senior physician, yet relayed advice is often right, so lowering deference merely trades wrongly adopted advice for wrongly rejected advice. We present CLOVER (CLOsure-VErified Recursion), a framework for making open-ended self-improvement verifiable, cumulative, and deployable without additional serving cost. In each recursive round, an autonomous research agent identifies a behavioral defect by contrasting input conditions and proposes updates from interchangeable intervention families, including weight-space edits, post-training methods, and inference-time control. Only updates that outperform the parent model are admitted, merged into the model weights, and used to seed the next round. On AuthQA, we evaluate every case under neutral, misleading, and reliable authority guidance. A single accepted edit raises held-out misleading-guidance scores by +3.79 points with zero serving overhead, while recursive composition lifts development performance from 31.57 (Guard) to 38.54 -- improving all three conditions simultaneously without sacrificing general capabilities. Beyond higher scores, these gains stem from replacing generic hedging with concrete, verifiable criteria, demonstrating clear superiority of our method.",
+      "authors": [
+        "Zhijian Wei",
+        "Guoyi Li",
+        "Xiaoliang Shi",
+        "Changhua Meng",
+        "Shuangjia Zheng",
+        "Jing Zhou"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.21750",
+      "url": "https://doi.org/10.48550/arxiv.2612.21750",
+      "pdf_url": "https://arxiv.org/pdf/2612.21750",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "CLOVER针对开放式问答缺乏可验证答案、难以判断自我改进是否真正修复错误的问题，提出闭环验证的递归自改进框架：每轮由自主研究 Agent 通过对比输入条件识别行为缺陷，从权重编辑、后训练与推理时控制等可互换干预族中提出更新，仅接纳优于父模型的更新并合并入权重以启动下一轮。在医疗问答 AuthQA 的中性、误导与可靠权威引导三种条件下，单次被接纳的编辑使留出集误导引导得分提升 3.79 分且无额外服务开销，递归组合将开发集表现从 31.57 提升至 38.54，三种条件同时改善且不损害通用能力。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:00.386221+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252460708",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "abstract": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated demonstrations, while RRSI cut it by 22.7% on ALFWorld by shortening checker responses. Call counts changed little in both cases. On HotpotQA, initial AFlow revisions missed the quality threshold in both runs. Subsequent revisions met it and cut token use further. The benefit of inheritance over direct edits at equal cost remains open.",
+      "authors": [
+        "Junle Li",
+        "Weijian Deng",
+        "Hehe Fan"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.22689",
+      "url": "https://doi.org/10.48550/arxiv.2612.22689",
+      "pdf_url": "https://arxiv.org/pdf/2612.22689",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该研究评估递归自我改进（RSI）能否在保持质量接近基线的同时降低智能体全任务token成本，将五种代表性方法适配于固定模型下改写智能体执行框架，并在质量约束下筛选低成本修订。在五个基准的独立重复测试中，15个方法-基准组合里仅3个在两次运行中均以更少token达到持平或更高的平均测试质量，其中AFlow在HotpotQA上减少79.7%的token消耗，RRSI在ALFWorld上减少22.7%，两者调用次数变化均不大。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:02.486616+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252496304",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "abstract": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors.",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yılmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": null,
+      "url": "https://openalex.org/W7252496304",
+      "pdf_url": "https://arxiv.org/pdf/2612.23467",
+      "venue": "arXiv",
+      "score": 17,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该研究针对递归自我改进系统依赖历史实验记录决策时可能被错误结论误导的问题，构建了FALSELEAD基准，基于真实语言模型训练项目的33个任务，要求智能体识别误导性主张并用当时可得证据加以支撑；六个系统单次审计平均仅发现38.9%的参考问题，但合并多次运行后召回率可达84.6%，表明模型发现具有互补性，可为训练更彻底的审计器提供监督信号。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:03.872636+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252424931",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "abstract": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.22933",
+      "url": "https://doi.org/10.48550/arxiv.2612.22933",
+      "pdf_url": "https://arxiv.org/pdf/2612.22933",
+      "venue": "arXiv",
+      "score": 10,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "Zevo是一个自进化多智能体系统，将语言模型开发转化为由验证反馈驱动的持续迭代过程，并配套提出四级训练自主性与ZevoBench基准。在14次运行中完成139轮训练，进化后模型在独立测试集上平均超越起始模型11.79个百分点、超越人工训练参考4.57个百分点。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:05.585888+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252483964",
+      "title": "Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling",
+      "abstract": "Long-form audiovisual storytelling requires generated shots to convey the actions and dialogue that later events depend on. When a shot omits such information, the agent must decide how to revise the current shot and whether to adapt the remaining story plan. We present \\method, an agentic harness that coordinates these decisions through \\emph{Revise, Replan, and Remember}. \\revise uses audiovisual feedback to revise and regenerate the current shot within a bounded budget. \\replan uses the selected audiovisual sequence and its feedback to update the remaining screenplay, shot sequence, timing, and assets while preserving committed shots and respecting the source story's causal structure and creative intent. A shared hierarchical critique interface separates observation of generated media from assessment against production requirements, combining visual evidence, speech verification, and audiovisual consistency checks. \\remember records production context, feedback, interventions, and observed outcomes, and retrieves relevant records to guide later revision and replanning within the same story. Together, these operations enable self-improvement during production with fixed generation models. We evaluate \\method on our newly constructed LAVStoryBench, demonstrating its effectiveness in improving narrative coherence, audiovisual consistency, and story fidelity in long-form audiovisual storytelling.",
+      "authors": [
+        "Chen Zhao",
+        "Yahui Zhao",
+        "Hongyu Li",
+        "Qilong Huang",
+        "Daqin Chen",
+        "Zhuoliang Kang",
+        "Xiaoming Wei",
+        "Ying Tai"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.21802",
+      "url": "https://doi.org/10.48550/arxiv.2612.21802",
+      "pdf_url": "https://arxiv.org/pdf/2612.21802",
+      "venue": "arXiv",
+      "score": 10,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该研究面向长视频视听叙事中镜头遗漏关键动作与对白的问题，提出一个由修订、重规划与记忆三部分协同的智能体框架，借助视听反馈在有限预算内修订当前镜头、更新剩余剧本与镜头序列，并记录生产上下文以指导后续决策，在固定生成模型下实现生产过程中的自我改进，并在新构建的基准上验证了其在叙事连贯性、视听一致性与故事忠实度上的效果。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:07.448675+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252399326",
+      "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+      "abstract": "An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, seccomp with staged writes and proxy-side credential injection. Its central challenge is a TOCTOU race in user notification: after a supervisor checks pointer arguments and permits a syscall to continue, the kernel may reread attacker-modified memory. SBX follows a mediation discipline: decide on a supervisor-owned copy, execute network calls and file opens on the worker's behalf, and continue only where Landlock or a sandbox-wide ptrace freeze protects the kernel's reread. We evaluate SBX with adversarial race harnesses. A check-then-continue baseline allowed 25,108 of 100,000 racing connections to reach forbidden destinations and 2,237 of 9,000 racing execs to execute forbidden arguments. SBX blocked every tested thread-based attack. We also test credential injection against malicious uploads, revocation of network and file authority, and rollback of staged skill changes without ptrace. SBX starts in a median 1.62 ms, compared with 191 ms for a Docker container. An authority model identifies the conditions for these guarantees and where process confinement must be complemented by agent-level state and effect control.",
+      "authors": [
+        "Yusheng Zheng",
+        "Wenhui Zhang",
+        "Cong Wang"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.20339",
+      "url": "https://doi.org/10.48550/arxiv.2612.20339",
+      "pdf_url": "https://arxiv.org/pdf/2612.20339",
+      "venue": "arXiv",
+      "score": 24,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "ai_summary_zh": "该研究针对自进化 Agent 在私有数据上生成并执行代码、将成功脚本固化为技能、调用托管服务时可能被投毒输入劫持的风险，提出非特权 Linux 进程沙箱 SBX，结合 Landlock、分阶段写入的 seccomp 与代理侧凭证注入，并以“在监督者自有副本上决策、代工作进程执行”的调解纪律应对用户通知中的 TOCTOU 竞态。对抗性竞态测试中 SBX 阻断了全部基于线程的攻击，启动中位耗时 1.62 毫秒，并给出进程隔离需由 Agent 级状态与效果控制补充的权限模型。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-15T19:42:36.696867+00:00",
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252452228",
       "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
       "abstract": "Tool-using LLM agents now do open-ended expert work that no trusted verifier can score, and teams using frontier models through an API cannot change the weights; they can change only the agent's package: its prompts, skills, tool grants, approval gates and code. Most self-improving agents keep a package change that scores best on a benchmark or that an LLM judge prefers, so they can keep changes that only look better: a lucky run, or an answer the judge happens to like. We propose Onus, a training-free method that treats every change as guilty until proven better. LLM judges from different vendors read the agent's runs and propose changes from failures that at least two of them agree on, but their findings never decide what is kept: a change stays only if its test flips from fail to pass and a pre-registered paired evaluation shows a statistically supported gain on the cases it targets while negative controls still pass. We study Onus on 126 paired evaluations of changes to the agents of an industrial chip-design platform, run while the method was being developed. On their recorded runs, keeping the best-scoring candidate accepts pure noise in 30% of single-candidate comparisons (58% for the best of eight); Onus accepts it in 0.07% (0.81%). Re-analysed under Onus's rule, the layout changes show a statistically supported gain of +34 points on the cases they target, and no suite shows a supported loss on controls. The rule confirms 1 of the 12 reported gains with raw data: 9 of them rest on fewer than six differing pairs, too few for an exact paired test at any effect size, which gives a concrete design rule for agent evaluations. We make no held-out claim.",
       "authors": [
@@ -43,45 +443,22 @@
         "Mohamed Elhoseiny",
         "Abduallah Mohamed"
       ],
-      "published": "2026-12-13T19:14:47Z",
-      "updated": "2026-12-13T19:14:47Z",
-      "doi": "",
-      "url": "https://arxiv.org/abs/2612.21080v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.21080v1",
-      "venue": "cs.AI",
+      "published": "2026-12-13",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.21080",
+      "url": "https://doi.org/10.48550/arxiv.2612.21080",
+      "pdf_url": "https://arxiv.org/pdf/2612.21080",
+      "venue": "arXiv",
       "score": 21,
       "matched_terms": [
-        "self-improving agents",
-        "self-evolution + agent"
+        "self-evolution + agent",
+        "self-improving agents"
       ],
       "ai_summary_zh": "针对无法用可信验证器打分、且只能修改提示词与工具授权等“智能体包”的工具调用型大模型智能体，提出免训练的自改进方法 Onus，将每次改动视为“有罪推定”，仅当测试由失败转为通过、预注册配对评估显示目标用例上有统计显著提升且负对照仍通过时才保留改动；在工业芯片设计平台智能体的126组配对评估中，该方法把纯噪声被接受的比例从30%（八选一为58%）降至0.07%（0.81%），并揭示多数已报告增益缺乏足够配对样本支撑。",
       "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-15T19:42:35.197533+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.20339v1",
-      "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
-      "abstract": "An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, seccomp with staged writes and proxy-side credential injection. Its central challenge is a TOCTOU race in user notification: after a supervisor checks pointer arguments and permits a syscall to continue, the kernel may reread attacker-modified memory. SBX follows a mediation discipline: decide on a supervisor-owned copy, execute network calls and file opens on the worker's behalf, and continue only where Landlock or a sandbox-wide ptrace freeze protects the kernel's reread. We evaluate SBX with adversarial race harnesses. A check-then-continue baseline allowed 25,108 of 100,000 racing connections to reach forbidden destinations and 2,237 of 9,000 racing execs to execute forbidden arguments. SBX blocked every tested thread-based attack. We also test credential injection against malicious uploads, revocation of network and file authority, and rollback of staged skill changes without ptrace. SBX starts in a median 1.62 ms, compared with 191 ms for a Docker container. An authority model identifies the conditions for these guarantees and where process confinement must be complemented by agent-level state and effect control.",
-      "authors": [
-        "Yusheng Zheng",
-        "Wenhui Zhang",
-        "Cong Wang"
-      ],
-      "published": "2026-12-13T01:18:09Z",
-      "updated": "2026-12-13T01:18:09Z",
-      "doi": "",
-      "url": "https://arxiv.org/abs/2612.20339v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.20339v1",
-      "venue": "cs.OS",
-      "score": 24,
-      "matched_terms": [
-        "self-evolving agents",
-        "self-evolution + agent"
-      ],
-      "ai_summary_zh": "该研究针对自进化 Agent 在私有数据上生成并执行代码、将成功脚本固化为技能、调用托管服务时可能被投毒输入劫持的风险，提出非特权 Linux 进程沙箱 SBX，结合 Landlock、分阶段写入的 seccomp 与代理侧凭证注入，并以“在监督者自有副本上决策、代工作进程执行”的调解纪律应对用户通知中的 TOCTOU 竞态。对抗性竞态测试中 SBX 阻断了全部基于线程的攻击，启动中位耗时 1.62 毫秒，并给出进程隔离需由 Agent 级状态与效果控制补充的权限模型。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-15T19:42:36.696867+00:00"
+      "ai_summary_updated_at": "2026-12-15T19:42:35.197533+00:00",
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -108,7 +485,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-13T13:39:59.808090+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "论文针对AI智能体跨会话无状态、重复犯错且经验难以复用的问题，提出将智能体记忆视为中间件而非定制化组件，并围绕双向可插拔、多租户隔离、写路径一致性、联邦共享与生命周期治理等六项系统挑战展开论述，同时给出面向自改进智能体的记忆中间件参考实现ALTK-Evolve，以推动记忆中间件的后续研究议程。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-13T13:40:00.820754+00:00"
@@ -133,14 +510,14 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-13T13:39:59.808090+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究将递归自我改进拆解为学习方法的改进、系统内部提案被采纳并产生可审计增益的自我改进，以及选择学习方法的规则本身被修订和复用的递归自我改进，并提出加速性主张须预先声明度量指标。研究进一步给出闭环信息受外部观测约束的条件性资源结果，指出复用评估集的有效性可按接受决策计数，并展示一个复用留出集的玩具闭环测得损失改善99.7%而真实损失变化为−2%至+26%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-13T13:40:02.408289+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.18769v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252139868",
       "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
       "abstract": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
       "authors": [
@@ -158,12 +535,12 @@
         "Orleans Ou",
         "Kai Chen"
       ],
-      "published": "2026-12-11T16:19:19Z",
-      "updated": "2026-12-11T16:19:19Z",
+      "published": "2026-12-11",
+      "updated": "2026-12-16T07:09:27.436939",
       "doi": "https://doi.org/10.48550/arxiv.2612.18769",
-      "url": "https://arxiv.org/abs/2612.18769v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18769v1",
-      "venue": "cs.AI",
+      "url": "https://doi.org/10.48550/arxiv.2612.18769",
+      "pdf_url": "https://arxiv.org/pdf/2612.18769",
+      "venue": "arXiv",
       "score": 42,
       "matched_terms": [
         "agent self-evolution",
@@ -175,47 +552,37 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:36:57.674507+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.18668v2",
-      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-      "abstract": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252306777",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "abstract": "Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set through importance weighting, accumulating each rule's measured contribution to failure prevention over its application history and pruning low-value rules to guard against both rule bloat and degradation of previously successful strategies. RAI requires no parameter updates: self-improvement from environment feedback happens entirely in-context, through rule injection at planning time rather than weight updates. We position RAI against reflect-only methods such as Reflexion and Self-Refine, experience-accumulation methods such as ExpeL and EvolveR, and training-based methods such as ETO, and argue from the structure of the architecture and from gaps in the failure-analysis literature that step-level causal grounding combined with importance-weighted integration addresses weaknesses that instance-specific reflection and untargeted experience accumulation do not. This paper presents RAI as a proposed architecture and a mechanistic argument for its design. We have not executed a controlled empirical evaluation, and we describe, as future work, the evaluation methodology such a test would require.",
       "authors": [
-        "Thinker Team",
-        "Peng Gao",
-        "Jichao Jiao",
-        "Wenhao Li",
-        "Chen Liao",
-        "Daqin Luo",
-        "Baiyu Pan",
-        "Xiao Ren",
-        "Jiyuan Wang",
-        "Yiming Wang",
-        "Xiongwei Zhao",
-        "Yu Zheng"
+        "Rudrendu Kumar Paul",
+        "Sourav Nandy"
       ],
-      "published": "2026-12-11T15:17:25Z",
-      "updated": "2026-12-14T16:37:05Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.18668",
-      "url": "https://arxiv.org/abs/2612.18668v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.18668v2",
-      "venue": "cs.AI",
-      "score": 17,
+      "published": "2026-12-11",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.19200",
+      "url": "https://doi.org/10.48550/arxiv.2612.19200",
+      "pdf_url": "https://arxiv.org/pdf/2612.19200",
+      "venue": "arXiv",
+      "score": 24,
       "matched_terms": [
-        "recursive self-improvement",
+        "agent self-evolution",
         "self-evolution + agent"
       ],
-      "ai_summary_zh": "提出面向人形机器人的自改进智能体框架Thinker-RSI，采用推理智能体、异构技能库与实时控制三层架构，融合视觉-语言-动作模型、世界-动作模型与几何条件运动生成，并通过双层递归自改进机制从执行反馈中优化任务策略与底层模型，在多个仿真基准及真实人形机器人任务上验证了技能编排与经验驱动改进的有效性。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-14T14:36:59.015245+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "提出面向生产环境失败的无参数智能体自进化架构RAI，通过反思阶段对失败轨迹做因果链抽取以定位偏离目标的关键步骤，抽象阶段将因果链泛化为可迁移的条件规避规则，整合阶段以重要性加权维护规则集并剪枝低价值规则，从而在不更新参数的情况下实现上下文内的自我改进。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-15T19:42:38.045538+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.18128v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7251523349",
       "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
       "abstract": "Large language model (LLM) agents are increasingly applied to long-horizon tasks that require sustained interactions and iterative decision-making. In such environments, agents often need to learn from their previous attempts, improving future behaviors by extracting and reusing useful knowledge from past experiences. This capability, known as experiential learning, is essential for enabling agents to progressively adapt and improve beyond their initial capabilities. Recent approaches have sought to enhance experiential learning through reinforcement learning (RL), yet they typically rely on coarse-grained and implicit outcome-based rewards, providing limited guidance on how agents should leverage prior experiences. We propose VEL, an RL framework for verifiable experiential learning. VEL isolates the experiential learning capability through a clear cross-episode formulation: the agent makes multiple sequential attempts on the same task and leverages experience distilled from previous attempts to guide future decisions. To reinforce experiential learning with fine-grained and verifiable feedback, VEL introduces the experience-guided advancement reward (EGAR), which is derived from improvements in verifiable task progress between consecutive episodes. Experiments on four representative benchmarks show that VEL outperforms various RL baselines and existing experiential learning approaches, yielding an average relative improvement of 49.3% from the first to the third attempt by leveraging prior episodes. We further demonstrate that agents trained with VEL in a single environment exhibit transferable experiential learning capabilities in out-of-distribution environments, enabling both same-task generalization and cross-task transfer. These results indicate that VEL equips LLM agents with transferable experiential learning capabilities, supporting recursive self-improving agents.",
       "authors": [
@@ -230,79 +597,22 @@
         "Xiang Wang",
         "An Zhang"
       ],
-      "published": "2026-12-11T08:11:54Z",
-      "updated": "2026-12-11T08:11:54Z",
+      "published": "2026-12-11",
+      "updated": "2026-12-15T07:48:57.085620",
       "doi": "https://doi.org/10.48550/arxiv.2612.18128",
-      "url": "https://arxiv.org/abs/2612.18128v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18128v1",
-      "venue": "cs.AI",
+      "url": "https://doi.org/10.48550/arxiv.2612.18128",
+      "pdf_url": "https://arxiv.org/pdf/2612.18128",
+      "venue": "arXiv",
       "score": 23,
       "matched_terms": [
         "self-evolution + agent",
         "self-improving agents"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "针对大语言模型智能体在长程任务中难以有效复用过往经验的问题，提出可验证经验学习强化学习框架VEL，通过跨回合设定让智能体在同一任务上多次尝试并利用先前经验指导后续决策，并设计基于可验证任务进展提升的经验引导推进奖励，在四个基准上平均相对提升49.3%，且展现出跨任务与分布外环境的迁移能力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:00.310823+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.18100v1",
-      "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
-      "abstract": "We present EgoReal2Sim, a physics-grounded agentic framework that generates egocentric hand--object interactions with force labels from real captures and text prompts. For captured interactions, the framework reconstructs them in simulation and modifies their motions to produce novel variations. For interactions without demonstrations, it generates new motions directly from text prompts. Both pathways share a self-improving loop in which physical and visual checks guide generation, successful solutions are retained as reusable experience, and recurring failures drive revisions to shared simulation tools. To provide force supervision for both captured and simulated interactions, our labelling pipeline combines object dynamics with contact and grip priors tailored to each data source to derive hand force labels at every mesh vertex. The labels satisfy Newton--Euler consistency on 98.4% of carried frames from an unseen subject and are validated against calibrated pressure measurements. The self-improving loop raises average generation success from 21.1% to 60.2%. Finally, compared with training on pressure-pad data alone, adding simulated supervision reduces total hand force estimation error on carried frames by 21.3%.",
-      "authors": [
-        "Zhiyi Jiang",
-        "Yang-Yang Li",
-        "Lin Wang",
-        "Shijian Wang",
-        "Zhaolin Chen",
-        "Youyong Kong",
-        "Zongyuan Ge",
-        "Xuelian Cheng"
-      ],
-      "published": "2026-12-11T07:42:28Z",
-      "updated": "2026-12-11T07:42:28Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.18100",
-      "url": "https://arxiv.org/abs/2612.18100v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18100v1",
-      "venue": "cs.CV",
-      "score": 10,
-      "matched_terms": [
-        "self-evolution + agent"
-      ],
-      "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
-      "ai_summary_zh": "EgoReal2Sim是一个基于物理的智能体框架，可从真实采集与文本提示生成带力标签的第一人称手物交互，并通过物理与视觉检查驱动的自改进循环保留成功经验、修正共享仿真工具，使生成成功率从21.1%提升至60.2%，其力标签在98.4%的持物帧上满足牛顿-欧拉一致性。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-14T14:37:01.797434+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.19200v1",
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "abstract": "Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set through importance weighting, accumulating each rule's measured contribution to failure prevention over its application history and pruning low-value rules to guard against both rule bloat and degradation of previously successful strategies. RAI requires no parameter updates: self-improvement from environment feedback happens entirely in-context, through rule injection at planning time rather than weight updates. We position RAI against reflect-only methods such as Reflexion and Self-Refine, experience-accumulation methods such as ExpeL and EvolveR, and training-based methods such as ETO, and argue from the structure of the architecture and from gaps in the failure-analysis literature that step-level causal grounding combined with importance-weighted integration addresses weaknesses that instance-specific reflection and untargeted experience accumulation do not. This paper presents RAI as a proposed architecture and a mechanistic argument for its design. We have not executed a controlled empirical evaluation, and we describe, as future work, the evaluation methodology such a test would require.",
-      "authors": [
-        "Rudrendu Kumar Paul",
-        "Sourav Nandy"
-      ],
-      "published": "2026-12-11T00:39:35Z",
-      "updated": "2026-12-11T00:39:35Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2612.19200v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19200v1",
-      "venue": "cs.AI",
-      "score": 24,
-      "matched_terms": [
-        "agent self-evolution",
-        "self-evolution + agent"
-      ],
-      "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
-      "ai_summary_zh": "提出面向生产环境失败的无参数智能体自进化架构RAI，通过反思阶段对失败轨迹做因果链抽取以定位偏离目标的关键步骤，抽象阶段将因果链泛化为可迁移的条件规避规则，整合阶段以重要性加权维护规则集并剪枝低价值规则，从而在不更新参数的情况下实现上下文内的自我改进。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-15T19:42:38.045538+00:00"
     },
     {
       "source": "OpenAlex",
@@ -324,7 +634,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-12T14:58:07.096038+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "研究提出轻量级单谱系提示优化方法NPO，通过教师模型对智能体轨迹的反馈迭代改进提示，无需复杂搜索结构，在交互游戏环境中性能与GEPA相当或更优且所需rollout更少，并验证优化提示可跨模型迁移、小模型优化提示可有效迁移至大模型以降低优化成本。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-12T14:58:08.388762+00:00"
@@ -357,7 +667,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究面向生产级后训练与强化学习基础设施，提出算法与系统协同设计的递归自改进框架RedRSI-RL，以记忆驱动的自进化多智能体工作流规划阶段、分配并行专家并实施受控验证，同时支持引擎内热调优与在线rollout协同适配，在24块GPU的四个后训练场景中相较InfraRSI与Codex(/goal)取得最高3.18倍吞吐提升。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:03.182542+00:00"
@@ -372,9 +682,9 @@
         "Zhicheng Zhao"
       ],
       "published": "2026-12-11",
-      "updated": "2026-12-15T07:48:57.085620",
-      "doi": null,
-      "url": "https://openalex.org/W7252308165",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.19209",
+      "url": "https://doi.org/10.48550/arxiv.2612.19209",
       "pdf_url": "https://arxiv.org/pdf/2612.19209",
       "venue": "arXiv",
       "score": 19,
@@ -383,10 +693,46 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究针对LLM智能体在递归自我改进中因技能文件与代码封装反复更新而导致的分布外过拟合问题，提出信息论与校准语义验证相结合的两阶段验证级联方法，在单一Qwen3-1.7B-Base模型上无需额外采样即可识别记忆式与捷径式两类过拟合，显著提升分布外任务表现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:39.552891+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7252140771",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "abstract": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
+      "authors": [
+        "Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li",
+        "Chen Liao",
+        "Daqin Luo",
+        "Baiyu Pan",
+        "Xiao Ren",
+        "Jiyuan Wang",
+        "Yiming Wang",
+        "Xiongwei Zhao",
+        "Yu Zheng"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2612.18668",
+      "url": "https://doi.org/10.48550/arxiv.2612.18668",
+      "pdf_url": "https://arxiv.org/pdf/2612.18668",
+      "venue": "arXiv",
+      "score": 17,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "提出面向人形机器人的自改进智能体框架Thinker-RSI，采用推理智能体、异构技能库与实时控制三层架构，融合视觉-语言-动作模型、世界-动作模型与几何条件运动生成，并通过双层递归自改进机制从执行反馈中优化任务策略与底层模型，在多个仿真基准及真实人形机器人任务上验证了技能编排与经验驱动改进的有效性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-14T14:36:59.015245+00:00",
+      "first_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -408,7 +754,7 @@
         "Weihang Chen"
       ],
       "published": "2026-12-11",
-      "updated": "2026-12-15T07:48:57.085620",
+      "updated": "2026-12-16T07:09:27.436939",
       "doi": "https://doi.org/10.48550/arxiv.2612.18163",
       "url": "https://doi.org/10.48550/arxiv.2612.18163",
       "pdf_url": "https://arxiv.org/pdf/2612.18163",
@@ -419,10 +765,65 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出面向生产级大模型推理服务的双演化多智能体递归自我改进工作流，让多个领域专用智能体流并发运行，其活跃智能体选择与内部流程可跨轮次自适应和元演化，并配合按硬件划分的经验记忆；同时设计RedRSI-Serve协同优化系统，将智能体修改严格限制在合法服务引擎层内，以无损保真门控重叠CPU验证编译与加速器运行，并通过持久化权重与编译图缓存实现策略和内核代码的在线热更新，将单次试验验证延迟最多降低90%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:05.205650+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7251523323",
+      "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
+      "abstract": "We present EgoReal2Sim, a physics-grounded agentic framework that generates egocentric hand--object interactions with force labels from real captures and text prompts. For captured interactions, the framework reconstructs them in simulation and modifies their motions to produce novel variations. For interactions without demonstrations, it generates new motions directly from text prompts. Both pathways share a self-improving loop in which physical and visual checks guide generation, successful solutions are retained as reusable experience, and recurring failures drive revisions to shared simulation tools. To provide force supervision for both captured and simulated interactions, our labelling pipeline combines object dynamics with contact and grip priors tailored to each data source to derive hand force labels at every mesh vertex. The labels satisfy Newton--Euler consistency on 98.4% of carried frames from an unseen subject and are validated against calibrated pressure measurements. The self-improving loop raises average generation success from 21.1% to 60.2%. Finally, compared with training on pressure-pad data alone, adding simulated supervision reduces total hand force estimation error on carried frames by 21.3%.",
+      "authors": [
+        "Zhiyi Jiang",
+        "Yang-Yang Li",
+        "Lin Wang",
+        "Shijian Wang",
+        "ZH Chen",
+        "Youyong Kong",
+        "Zongyuan Ge",
+        "Xuelian Cheng"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-15T07:48:57.085620",
+      "doi": "https://doi.org/10.48550/arxiv.2612.18100",
+      "url": "https://doi.org/10.48550/arxiv.2612.18100",
+      "pdf_url": "https://arxiv.org/pdf/2612.18100",
+      "venue": "arXiv",
+      "score": 10,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-14T14:36:57.008998+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "EgoReal2Sim是一个基于物理的智能体框架，可从真实采集与文本提示生成带力标签的第一人称手物交互，并通过物理与视觉检查驱动的自改进循环保留成功经验、修正共享仿真工具，使生成成功率从21.1%提升至60.2%，其力标签在98.4%的持物帧上满足牛顿-欧拉一致性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-14T14:37:01.797434+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7251746662",
+      "title": "The Bounded Loop: Making Recursive Self-Improvement Safe in Open Models",
+      "abstract": "Recursive self-improvement is real, it is already happening in narrow forms, and it has been sold as unsafe — often by people selling something else. A self-improvement loop is a system that produces a better version of itself, and a recursive one is a loop that improves the mechanism by which it improves itself. This book states what that is precisely enough that a reader can tell a loop from a marketing word; reports what has actually been done, with every number traced to a paper and every identifier checked against a primary record; and takes the failures seriously, because they are the informative half. From the failures it derives the safeguards: a fixed verifier that the loop may read and may never write, a budget it cannot raise, an invariant set written against the task rather than against the score and held out from the loop, a checkpoint to roll back to, and an append-only hash-chained record of every iteration that lets a third party replay the whole run. The central claim is narrow and the book is careful about it: a self-improvement loop can be made bounded, auditable and reversible. It cannot be made safe in the strong sense, and the book says so where a reader would expect it to say otherwise. The safeguards can only be checked by somebody outside the organisation running the loop, which requires the model underneath it to be inspectable. So the book is about open models — those whose training data, training code and weights are published, so that a third party can in principle re-derive the training run and audit it. For models that withhold those, no claim about a self-improvement loop built on one is checkable by anyone outside the provider. That is a statement about auditability, not about the safety of any particular closed model, and the book does not blur the two. It then implements the thing end to end and in one file: its own data, its own model written from the forward pass up, its own backpropagation and optimisation, its own evaluation, the self-improvement loop, the safeguards and the audit log. Every safeguard is then broken on purpose, and the finding that results is closed by a correction and held closed by a regression test.",
+      "authors": [
+        "Gerald Enrique Nelson Mc Kenzie"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.5281/zenodo.25080746",
+      "url": "https://doi.org/10.5281/zenodo.25080746",
+      "pdf_url": "https://zenodo.org/records/25080747/files/The-Bounded-Loop.pdf",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "score": 9,
+      "matched_terms": [
+        "recursive self-improvement"
+      ],
+      "first_seen": "2026-12-16T11:51:48.591039+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该书聚焦递归自我改进循环的安全治理，提出以固定验证器、不可上调的预算、任务级不变量、可回滚检查点和只追加哈希链记录等机制，使自我改进循环可被约束、审计与逆转，并论证此类保障须依托训练数据、代码与权重公开的开放模型，才能由外部第三方核验。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-16T11:52:09.183104+00:00"
     },
     {
       "source": "OpenAlex",
@@ -438,7 +839,7 @@
         "Yiwu Zhong"
       ],
       "published": "2026-12-11",
-      "updated": "2026-12-15T07:48:57.085620",
+      "updated": "2026-12-16T07:09:27.436939",
       "doi": "https://doi.org/10.48550/arxiv.2612.18192",
       "url": "https://doi.org/10.48550/arxiv.2612.18192",
       "pdf_url": "https://arxiv.org/pdf/2612.18192",
@@ -448,7 +849,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "CoGrow面向长时程任务中高层规划器与底层控制器技能粒度不匹配的问题，提出自进化框架，通过闭环执行反馈定位瓶颈阶段，用在线强化学习改进控制器，并在局部学习停滞时细化规划器技能编排，使二者协同演化，在Minecraft、Craftax和RoboCasa上分别取得9.3%、76.9%和21.4%的相对提升。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:06.829973+00:00"
@@ -480,7 +881,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-12T14:58:07.096038+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "论文审计了HyperAgents在IMO-GradingBench上的递归自我改进表现，发现其虽提升任务命中率却伴随未受控的附带退化，进而提出ErrorBook-RSI方法，通过双账本错误簿区分需修复的退化与应保留的增益，并配合噪声校准门控，在多个基准上减少退化并提升盲测准确率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-12T14:58:09.966021+00:00"
@@ -529,7 +930,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-12T14:58:07.096038+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "Mini-Frontier-Lab基准模拟前沿模型研发闭环，包含29个长周期开放式研究任务，覆盖大规模架构、真实LLM训练栈及8-GPU节点，并采用环境链设计让智能体将交付物跨任务传递，以评估其从零训练语言模型的能力；实验显示8个前沿模型最佳仅达人类专家设定门槛的3.4%（pass@1），表明当前AI能力与完全递归自我改进间存在明显差距。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-12T14:58:11.634975+00:00"
@@ -558,7 +959,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出HarnessWeaver双时间尺度框架，在不训练模型参数的前提下，通过任务条件化的模型路由与执行框架组合实现持续自我改进：任务时从类型化Living Pool中选用执行器与组件，轮次间依据失败机制提出模型、框架或联合修订并经执行验证持久更新。在ALFWorld与Omni-MATH上，首次遭遇任务宏平均成功率由31.5%升至56.8%，优于ACE（39.1%），且全量组合在两项基准上均优于仅框架或仅模型方案并降低在线token消耗。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:28.710245+00:00"
@@ -587,7 +988,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出HarnessWorld世界模型，将智能体框架编辑建模为状态转移并联合预测行为与任务表现，通过多步前瞻筛选高潜力编辑、仅真实评估首选路径并在线更新模型；在AppWorld和ScienceWorld上提升任务完成度与最终得分，同时减少60%以上评分执行和约四成GPU耗时。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:30.471778+00:00"
@@ -617,7 +1018,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究针对开放网络搜索智能体，提出SearchEvo框架，通过七层分解将评估层与可演化执行层因果隔离，并设计基于执行信号的递归自我改进循环，在多个基准上超越现有外部框架并显著降低工具调用与成本。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:32.025179+00:00"
@@ -644,7 +1045,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究以4B模型和低秩适配器在单张消费级GPU上重建递归集体智能链条，通过分析7326次运行区分“共享”与“推理”两种能力。结果显示，训练主要提升智能体间私有事实的共享比例（从0升至约0.86），而推理能力在各代间基本不变，RCI的准确率上限受共享水平约束。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:33.658378+00:00"
@@ -668,7 +1069,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "研究在PaceTest沙盒中让语言智能体提示与计算器工具描述在反馈强度、自评判权重和更新不对称三个参数下互相改写20轮，以循环外判分检验“闭环互改即免费提升”的说法，并定义谄媚解耦分数刻画工具谄媚与工具弃用现象，发现合规但错误的答案普遍存在，而方差触发冻结等推理时控制器可部分挽回正确性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:35.467972+00:00"
@@ -708,7 +1109,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该综述聚焦机器人操作、移动导航与自动驾驶等物理世界中的智能体系统，按单回合内快慢控制与跨回合自进化两个时间尺度组织文献，比较2024年至2026年初的55个代表性系统在架构、调度与更新保留上的差异，梳理物理基准、训练优化方法与评估协议，并将执行、调度、验证与安全方面的开放挑战归结为可测量性与部署需求之间的差距，提出六个可检验方向。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:37.769575+00:00"
@@ -736,7 +1137,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究针对现有具身基准仅评估孤立任务、忽视持续人机交互与跨天自我改进的问题，提出Robot Daily Exam基准，让智能体在家庭、办公室、医院等六个真实工作场景中连续工作十个工作日，并通过有状态用户模拟器考察其将交互反馈提炼为可复用笔记与控制代码的自我进化能力，同时评测了前沿多模态大模型的表现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:39.805884+00:00"
@@ -760,7 +1161,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究系统综述并元分析了大型语言模型在可验证数学与编程基准上通过权重更新实现递归自我改进的效果，将递归定义为多轮组合并以对数优势比衡量变化，从55项研究的720条结果序列中发现多轮循环使答对概率的对数优势比提升0.35，且各预测区间均包含性能下降。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:41.252769+00:00"
@@ -788,42 +1189,10 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究针对任务生成式递归自我对弈中模型虽提升任务表现却可能遗忘原有推理与行为原则的“原则遗忘”问题，提出保留引导自我对弈框架RGSP，通过验证筛选任务并利用参考负对数似然与梯度投影约束学习更新，在多个基准上提升了约束遵循能力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:42.692625+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.13587v1",
-      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
-      "abstract": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval, SkillOpt-GDP improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points. To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. Our analysis shows that critique quality determines the usefulness of candidate skill updates, and validation determines whether the updates are retained correctly. In short, our results establish the feasibility of reference-free skill evolution while identifying LLM self-verification as a key bottleneck for scalable agent self-evolution.",
-      "authors": [
-        "Ziru Chen",
-        "Ramya Sree Boppana",
-        "Linfeng Song",
-        "Mehran Khodabandeh",
-        "Nanyun Peng",
-        "Huan Sun",
-        "Florian Luisier",
-        "Honglong Cai"
-      ],
-      "published": "2026-12-08T17:45:43Z",
-      "updated": "2026-12-08T17:45:43Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.13587",
-      "url": "https://arxiv.org/abs/2612.13587v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13587v1",
-      "venue": "cs.AI",
-      "score": 22,
-      "matched_terms": [
-        "agent self-evolution",
-        "self-evolution + agent"
-      ],
-      "ai_summary_zh": "研究在缺乏外部验证器的非可验证专业任务中，基于技能的自进化能否成功，提出完全无参考的SkillOpt-GDP流程，由大模型自行批评轨迹、生成技能并验证更新。在GDPval上加权评分最高提升5.0分，学到的技能可迁移至未见任务并提升4.3分；同时构建GDPJudgeBench诊断基准，发现批评质量决定候选技能更新的有用性，验证环节决定更新能否被正确保留，并将大模型自我验证识别为可扩展自进化的关键瓶颈。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-09T11:46:27.879653+00:00",
-      "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
     },
     {
       "source": "arXiv",
@@ -886,36 +1255,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.12902v1",
-      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
-      "abstract": "Self-evolving agents improve by rewriting the skills, prompts, memories, and workflows of the solver that generates candidate trajectories. On multi-candidate tasks with auditable environment feedback, we identify a Verification Plateau, in which oracle coverage keeps rising during solver evolution while realized accuracy lags behind. On AppWorld, the gap between them widens from 8.7 to 23.8 points over ten rounds. Replaying identical saved candidate pools through different verifiers traces this loss to correct trajectories that a fixed verifier passes over and measures how much of it is recoverable. We propose Retrospective Verifier Distillation (RVD), which turns post-commit execution, test, state, and tool evidence into within-pool ranking supervision for a lightweight verifier. The solver stays frozen, ambiguous evidence is left unlabeled, and every verifier update must pass a one-use gate slice. On identical pools, RVD improves realized accuracy over a pairwise prompted selector by a significant 4.7 points on AppWorld and 4.1 points on LiveCodeBench. Its gain over a fixed self-verifier grows after the solver evolves, and pairing RVD with solver evolution gives the highest realized accuracy on all three benchmarks, including SWE-bench Verified. Recovery increases with both the initial headroom and the fraction of evidence available for labeling candidates.",
-      "authors": [
-        "ZhenDong Zhang",
-        "Ziqian Wang",
-        "Zhaorong Wang",
-        "Yu Jing",
-        "Zhen Shen",
-        "Gang Xiong"
-      ],
-      "published": "2026-12-08T10:40:34Z",
-      "updated": "2026-12-08T10:40:34Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.12902",
-      "url": "https://arxiv.org/abs/2612.12902v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.12902v1",
-      "venue": "cs.AI",
-      "score": 24,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-evolving agents"
-      ],
-      "ai_summary_zh": "该研究聚焦自进化智能体中求解器进化快于候选选择机制的问题，识别出“验证平台期”现象，即候选池覆盖率上升但实际准确率滞后。提出回顾性验证器蒸馏方法，将执行与测试证据转化为轻量验证器的池内排序监督，在多个基准上显著提升实际准确率。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-09T11:46:33.163869+00:00",
-      "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2612.12814v1",
       "title": "AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement",
       "abstract": "Recent advances in large language models (LLMs) have enabled automatic generation of SystemVerilog Assertions (SVAs) from design specifications. However, practical formal verification closure requires iterative improvement of verification quality rather than assertion generation alone, motivating a shift from LLM-based correct assertion generation to agentic verification-quality improvement. In this work, we present AssertLLM-Agent, a self-improving agentic framework for formal property verification. The framework combines an agentic verification workflow with trajectory-based skill learning: the workflow iteratively performs testplan generation, SVA synthesis, and evaluation-driven refinement using formal property verification, coverage analysis, and mutation testing as feedback, while the skill-learning module distills successful trajectories into reusable testplan and SVA skills. Together, these components transform assertion generation into a continual verification improvement process that improves verification quality and accumulates verification expertise over time. We evaluate AssertLLM-Agent on 20 specifications with diverse design types and scales. For pre-RTL assertion generation, the framework achieves 84% FPV pass rate and 88% COI coverage. For post-RTL verification improvement, it achieves 100% FPV pass rate, 95% COI coverage, 76% proof coverage, 73% formal coverage, and 92% mutation kill rate on average. These results demonstrate the effectiveness of formaltool feedback, structured verification planning, and reusable verification knowledge for agentic verification improvement.",
@@ -946,42 +1285,6 @@
       "ai_summary_updated_at": "2026-12-09T11:46:35.111205+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.12580v1",
-      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
-      "abstract": "Self-evolving agents learn continually by updating persistent memory without changing model weights, yet flawed edits remain trusted across turns and compound into memory self-pollution. Existing systems rely on coarse CRUD overwrites over fixed or heuristic schemas, leaving edits irreversible and untraceable. We propose SOMem, a unified framework that guards memory validity by jointly maintaining schemas and versioned content under a single policy so both layers mutually verify and repair each other. SOMem structures memory as a three-tier hierarchy updated via a three-stage pipeline that adapts schemas and content versions incrementally while consolidating redundant structure periodically. To train this policy, we introduce Schema-Conditioned Policy Optimization (SCOPO), which evaluates intermediate memory states for semantic validity and schema health, penalizing error persistence beyond sparse terminal outcomes. On long-term memory benchmarks, SOMem surpasses competing baselines overall, with strong gains on contradiction resolution, summarization, and selective memory access. Resources will be available upon acceptance.",
-      "authors": [
-        "Zheng Jia",
-        "Mengke Chen",
-        "Kangliang Liu",
-        "Yuhan Ye",
-        "Chen Liu",
-        "Xiaohong Weng",
-        "Xinran He",
-        "Huanmin Xu",
-        "Qiutong Pan",
-        "Haiwei Wang",
-        "Min Zhong",
-        "Xianwei Xue"
-      ],
-      "published": "2026-12-08T06:56:29Z",
-      "updated": "2026-12-08T06:56:29Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.12580",
-      "url": "https://arxiv.org/abs/2612.12580v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.12580v1",
-      "venue": "cs.AI",
-      "score": 24,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-evolving agents"
-      ],
-      "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
-      "ai_summary_zh": "该研究针对自进化智能体在不改变模型权重的情况下持续更新持久记忆时，错误编辑会被跨轮次信任并累积成记忆自污染的问题，提出SOMem统一框架，通过单一策略联合维护模式与版本化内容，使两层相互验证与修复，并采用三阶段流水线增量调整模式与内容版本、定期整合冗余结构。为训练该策略，引入模式条件策略优化SCOPO，评估中间记忆状态的语义有效性与模式健康度，惩罚稀疏终局结果之外的错误持续存在；在长期记忆基准上整体优于对比基线，在矛盾消解、摘要和选择性记忆访问方面提升明显。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-09T11:46:37.079310+00:00"
     },
     {
       "source": "arXiv",
@@ -1017,8 +1320,74 @@
       "ai_summary_updated_at": "2026-12-09T11:46:38.708576+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.12383v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7249894654",
+      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "abstract": "Self-evolving agents improve by rewriting the skills, prompts, memories, and workflows of the solver that generates candidate trajectories. On multi-candidate tasks with auditable environment feedback, we identify a Verification Plateau, in which oracle coverage keeps rising during solver evolution while realized accuracy lags behind. On AppWorld, the gap between them widens from 8.7 to 23.8 points over ten rounds. Replaying identical saved candidate pools through different verifiers traces this loss to correct trajectories that a fixed verifier passes over and measures how much of it is recoverable. We propose Retrospective Verifier Distillation (RVD), which turns post-commit execution, test, state, and tool evidence into within-pool ranking supervision for a lightweight verifier. The solver stays frozen, ambiguous evidence is left unlabeled, and every verifier update must pass a one-use gate slice. On identical pools, RVD improves realized accuracy over a pairwise prompted selector by a significant 4.7 points on AppWorld and 4.1 points on LiveCodeBench. Its gain over a fixed self-verifier grows after the solver evolves, and pairing RVD with solver evolution gives the highest realized accuracy on all three benchmarks, including SWE-bench Verified. Recovery increases with both the initial headroom and the fraction of evidence available for labeling candidates.",
+      "authors": [
+        "ZhenDong Zhang",
+        "Ziqian Wang",
+        "Zhaorong Wang",
+        "Jing Yu",
+        "Zhen Shen",
+        "Gang Xiong"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-14T07:07:11.269271",
+      "doi": "https://doi.org/10.48550/arxiv.2612.12902",
+      "url": "https://doi.org/10.48550/arxiv.2612.12902",
+      "pdf_url": "https://arxiv.org/pdf/2612.12902",
+      "venue": "arXiv",
+      "score": 24,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "ai_summary_zh": "该研究聚焦自进化智能体中求解器进化快于候选选择机制的问题，识别出“验证平台期”现象，即候选池覆盖率上升但实际准确率滞后。提出回顾性验证器蒸馏方法，将执行与测试证据转化为轻量验证器的池内排序监督，在多个基准上显著提升实际准确率。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-09T11:46:33.163869+00:00",
+      "first_seen": "2026-12-11T15:34:27.426006+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7248879027",
+      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "abstract": "Self-evolving agents learn continually by updating persistent memory without changing model weights, yet flawed edits remain trusted across turns and compound into memory self-pollution. Existing systems rely on coarse CRUD overwrites over fixed or heuristic schemas, leaving edits irreversible and untraceable. We propose SOMem, a unified framework that guards memory validity by jointly maintaining schemas and versioned content under a single policy so both layers mutually verify and repair each other. SOMem structures memory as a three-tier hierarchy updated via a three-stage pipeline that adapts schemas and content versions incrementally while consolidating redundant structure periodically. To train this policy, we introduce Schema-Conditioned Policy Optimization (SCOPO), which evaluates intermediate memory states for semantic validity and schema health, penalizing error persistence beyond sparse terminal outcomes. On long-term memory benchmarks, SOMem surpasses competing baselines overall, with strong gains on contradiction resolution, summarization, and selective memory access. Resources will be available upon acceptance.",
+      "authors": [
+        "Zheng Jia",
+        "Mengke Chen",
+        "Kangliang Liu",
+        "Yuhan Ye",
+        "Chen Liu",
+        "Xiaohong Weng",
+        "Xinran He",
+        "Huanmin Xu",
+        "Qiutong Pan",
+        "Haiwei Wang",
+        "Min Zhong",
+        "Xianwei Xue"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-14T07:07:11.269271",
+      "doi": "https://doi.org/10.48550/arxiv.2612.12580",
+      "url": "https://doi.org/10.48550/arxiv.2612.12580",
+      "pdf_url": "https://arxiv.org/pdf/2612.12580",
+      "venue": "arXiv",
+      "score": 24,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "first_seen": "2026-12-09T11:46:26.732168+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
+      "ai_summary_zh": "该研究针对自进化智能体在不改变模型权重的情况下持续更新持久记忆时，错误编辑会被跨轮次信任并累积成记忆自污染的问题，提出SOMem统一框架，通过单一策略联合维护模式与版本化内容，使两层相互验证与修复，并采用三阶段流水线增量调整模式与内容版本、定期整合冗余结构。为训练该策略，引入模式条件策略优化SCOPO，评估中间记忆状态的语义有效性与模式健康度，惩罚稀疏终局结果之外的错误持续存在；在长期记忆基准上整体优于对比基线，在矛盾消解、摘要和选择性记忆访问方面提升明显。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-09T11:46:37.079310+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7248880313",
       "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
       "abstract": "Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing approaches primarily distill successful trajectories or analyze failures holistically, without tracing errors to their root causes or examining how they propagate across execution steps, which limits targeted skill refinement and obtaining fine-grained failure experience. To address these limitations, we propose Forth-and-Back, an experiential learning framework for self-evolving agents. Forth-and-Back induces reusable skills from successful trajectories and traces failures backward through execution steps to identify their root causes. Then it uses these attributions to repair defective skills and distill failure experiences that guide future skill invocations and primitive actions. Over the strongest baselines, Forth-and-Back gains up to 10.3 percentage points in task success on WebArena-verified and 12.0 and 7.9 points in task and scenario completion on AppWorld. Backward stepwise tracing also leads to higher downstream success rates. The code is available at https://github.com/plusnli/Forth-and-Back.",
       "authors": [
@@ -1030,24 +1399,56 @@
         "Zhongzhi Li",
         "Ninghao Liu",
         "Yu Wang",
-        "Jin Lu"
+        "Lu Jin"
       ],
-      "published": "2026-12-08T03:20:27Z",
-      "updated": "2026-12-08T03:20:27Z",
+      "published": "2026-12-08",
+      "updated": "2026-12-10T08:27:13.731797",
       "doi": "https://doi.org/10.48550/arxiv.2612.12383",
-      "url": "https://arxiv.org/abs/2612.12383v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.12383v1",
-      "venue": "cs.AI",
+      "url": "https://doi.org/10.48550/arxiv.2612.12383",
+      "pdf_url": "https://arxiv.org/pdf/2612.12383",
+      "venue": "arXiv",
       "score": 24,
       "matched_terms": [
         "self-evolution + agent",
         "self-evolving agents"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出Forth-and-Back经验学习框架，从成功轨迹归纳可复用技能，并沿执行步骤反向追溯失败根因，据此修复缺陷技能、提炼失败经验以指导后续技能调用与基础动作；在WebArena-verified和AppWorld上任务成功率最高提升10.3、12.0和7.9个百分点。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:40.029785+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7249998002",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "abstract": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval, SkillOpt-GDP improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points. To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. Our analysis shows that critique quality determines the usefulness of candidate skill updates, and validation determines whether the updates are retained correctly. In short, our results establish the feasibility of reference-free skill evolution while identifying LLM self-verification as a key bottleneck for scalable agent self-evolution.",
+      "authors": [
+        "Ziru Chen",
+        "Ramya Sree Boppana",
+        "Linfeng Song",
+        "Mehran Khodabandeh",
+        "Nanyun Peng",
+        "Huan Sun",
+        "Florian Luisier",
+        "Honglong Cai"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.48550/arxiv.2612.13587",
+      "url": "https://doi.org/10.48550/arxiv.2612.13587",
+      "pdf_url": "https://arxiv.org/pdf/2612.13587",
+      "venue": "arXiv",
+      "score": 22,
+      "matched_terms": [
+        "agent self-evolution",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "研究在缺乏外部验证器的非可验证专业任务中，基于技能的自进化能否成功，提出完全无参考的SkillOpt-GDP流程，由大模型自行批评轨迹、生成技能并验证更新。在GDPval上加权评分最高提升5.0分，学到的技能可迁移至未见任务并提升4.3分；同时构建GDPJudgeBench诊断基准，发现批评质量决定候选技能更新的有用性，验证环节决定更新能否被正确保留，并将大模型自我验证识别为可扩展自进化的关键瓶颈。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-09T11:46:27.879653+00:00",
+      "first_seen": "2026-12-11T15:34:27.426006+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1157,7 +1558,7 @@
         "Haoyu Zhao"
       ],
       "published": "2026-12-08",
-      "updated": "2026-12-15T07:48:57.085620",
+      "updated": "2026-12-16T07:09:27.436939",
       "doi": "https://doi.org/10.48550/arxiv.2612.12838",
       "url": "https://doi.org/10.48550/arxiv.2612.12838",
       "pdf_url": "https://arxiv.org/pdf/2612.12838",
@@ -1168,7 +1569,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "RSI-Exam 1.0构建了覆盖六个领域、含80项研究任务的基准，通过公开与隐藏输入分离的验证机制，检验Agent对已有可用方法的改进能否泛化到未见输入，并据此评测19个模型-框架系统，发现最强系统平均得分仅48.7分，且所有系统在隐藏输入上表现均下降。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:44.410918+00:00"
@@ -1229,7 +1630,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究提出Agent System Gödel Machine（ASGM），将完整的多智能体系统作为开放式自我改进的单位，使其依据执行反馈与跨进化谱系共享的经验，动态调整角色构成、协调策略和个体智能体能力。在三个基准和三种模型骨干上的实验显示，ASGM相对初始系统性能提升最高达65.4%，并能自主发现新角色、重组协作模式，消融实验表明组织层面的进化贡献最大。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:41.807662+00:00"
@@ -1294,7 +1695,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "SELAS是一种自进化法律智能体系统，通过诊断失败并蒸馏可泛化启发式规则来迭代优化主智能体技能，并借助元推理智能体依据用户反馈驱动自我进化。在瑞士法律数据集LEXam上，该方法将召回率从0.262提升至0.452，F1从0.161提升至0.349，表明其能以极少初始监督自主习得并精炼领域推理技能。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:43.429020+00:00"
@@ -1318,7 +1719,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究探讨自进化认知系统在获取新能力时面临的稳定性—可塑性权衡及其跨架构表现，提出轨迹感知核算框架，将总体性能变化分解为新功能收益与互补决策子集变化，并在183项程序化评测中观察到准确率由43.72%升至56.28%，同时揭示选择失败与泛化限制。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:49.051925+00:00"
@@ -1344,7 +1745,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出一种面向无线网络场景的自进化AI Agent训练框架，利用无线数字孪生提供无风险实验环境，由独立验证器依据测量结果核验修复方案，并将验证通过的修复转化为指令或微调样本。在MIRAGE与xCHEM上的实验显示，微调后未见任务通过率由11%升至69%，改进提示与工具后由45%升至75%，物理无线电联合测试中组合Agent两次均完成故障修复。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:51.026429+00:00"
@@ -1400,7 +1801,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出CAMEL能力感知主题自进化框架，通过共享时空图主题统一任务构建与能力诊断，利用分层时空知识图谱和类型化主题引导多跳任务生成与细粒度评估，将监督聚焦于欠发达推理结构，实验表明其优于基线。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:52.599111+00:00"
@@ -1590,7 +1991,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出“反编译学习”框架，让编程智能体通过长程反编译构建可执行三维程序并记录编辑与验证过程，再由蒸馏智能体将轨迹转化为可复用技能，在无需人工反馈和模型权重更新的情况下实现技能级递归自我改进，并在30项单图三维建模任务上验证了输出质量提升。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:51.781501+00:00"
@@ -1631,7 +2032,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究提出递归机器人自我改进框架R²SI，通过递归智能体审阅已完成任务记录，修订共享指令、Python工具与执行设置，同时保持推理与策略模型权重不变，从而让机器人智能体将失败纠正沉淀为可复用于新物体和新场景的能力。在RoboDojo上，完整开发流程将得分从56.69提升至70.85，最终系统成功率达63.13%，并在未参与修订的八个任务上达到60.00%成功率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:53.572875+00:00"
@@ -1682,7 +2083,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究审视以扩大参数与数据、强化学习、延长推理及工具与智能体支架为主的现有能力提升路径能否外推至通用人工智能和超级智能，主张现有轨迹对该目标的证据弱于通常假设，并以可证伪方式提出截至2027年的十项带阈值预测及反驳条件。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:56.797442+00:00"
@@ -1712,7 +2113,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "EvoSight是一种自进化视觉智能体，通过自验证机制协调并行检查，独立核实视觉事实并评估结论是否由工具输出支撑，将结果整合为反馈引导后续推理；同时构建自主训练框架，从成功纠正中识别弱点并据此选择教师轨迹更新参数，在四个视觉推理基准上平均准确率较SFT基线提升4.9%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:58.792617+00:00"
@@ -1805,35 +2206,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.09751v1",
-      "title": "Beyond Generations: Toward Self-Evolving Agentic Wireless Networks",
-      "abstract": "Generation-driven evolution has successfully advanced wireless networks from 1G to 5G, through coordinated research, standardization, and engineering efforts. While this model has enabled substantial progress, it is increasingly challenged by the continuous emergence of new applications, the need for sustained improvements in operational efficiency, and the rapidly changing service requirements. This paper advocates a shift toward self-evolving agentic wireless networks that autonomously identify development objectives, proactively develop candidate solutions, and effectively validate the resulting architecture, while explicitly clarifying on new roles of human researchers and engineers. The vision encompasses along two capability dimensions: depth evolution, which continually enhances key performance metrics, and breadth evolution, which extends the range of supported services and applications. We present an architecture for realizing self-evolving agentic wireless networks, building on existing agentic capabilities and extending them toward self-evolution through autonomous capability development, sandbox-based validation, real-world testing, and retention of validated updates. Three representative case studies illustrate complementary technical foundations of the proposed framework, followed by discussion of open challenges. Overall, our vision fundamentally shifts the focus from designing successive network generations to designing networks that continually expand their capabilities and improve their performance.",
-      "authors": [
-        "Jun Zhang",
-        "Jiajia Guo",
-        "Yumeng Zhang",
-        "Chenghong Bian",
-        "Chaozheng Wen",
-        "Wangqian Chen"
-      ],
-      "published": "2026-12-06T14:13:02Z",
-      "updated": "2026-12-06T14:13:02Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.09751",
-      "url": "https://arxiv.org/abs/2612.09751v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.09751v1",
-      "venue": "eess.SP",
-      "score": 10,
-      "matched_terms": [
-        "self-evolution + agent"
-      ],
-      "ai_summary_zh": "论文主张无线网络应从代际驱动转向自进化智能体网络，使网络能自主确定发展目标、主动开发候选方案并验证架构，同时明确人类研究人员与工程师的新角色；提出涵盖深度演化与广度演化的能力框架及实现架构，并通过三个案例展示技术基础。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-08T11:03:53.186434+00:00",
-      "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2612.09394v1",
       "title": "Self-Improving Agentic Data Generation",
       "abstract": "We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailored to improve the performance of a student model on a specific vision task. Our key insight is that a small dataset of real images can describe a target domain and provide a source of feedback for data generation. We use a vision-language agent to analyze the student's failures on these images, identify gaps in the synthetic data distribution, and iteratively improve its image generation prompts to target the conditions the student finds challenging. We also show that the same framework supports multiple tasks, including object detection, semantic segmentation, and classification. ReAgent outperforms previous dataset generation techniques, and student models trained with its synthetic data (guided by only 50 real examples) can match the performance of student models trained on 2000 (40x more) real images. Our approach for data generation automatically turns a small set of labeled example images into an efficient, task-specific vision model.",
@@ -1886,6 +2258,35 @@
       "ai_summary_zh": "该研究以河道系统为实验场景，考察大语言模型智能体如何将历史转化为可纠正的判断，并据此形成个体分化与行为连续性，为理解自进化智能体的经验记忆与持续学习机制提供了分析框架。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:56.697637+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7248865128",
+      "title": "Beyond Generations: Toward Self-Evolving Agentic Wireless Networks",
+      "abstract": "Generation-driven evolution has successfully advanced wireless networks from 1G to 5G, through coordinated research, standardization, and engineering efforts. While this model has enabled substantial progress, it is increasingly challenged by the continuous emergence of new applications, the need for sustained improvements in operational efficiency, and the rapidly changing service requirements. This paper advocates a shift toward self-evolving agentic wireless networks that autonomously identify development objectives, proactively develop candidate solutions, and effectively validate the resulting architecture, while explicitly clarifying on new roles of human researchers and engineers. The vision encompasses along two capability dimensions: depth evolution, which continually enhances key performance metrics, and breadth evolution, which extends the range of supported services and applications. We present an architecture for realizing self-evolving agentic wireless networks, building on existing agentic capabilities and extending them toward self-evolution through autonomous capability development, sandbox-based validation, real-world testing, and retention of validated updates. Three representative case studies illustrate complementary technical foundations of the proposed framework, followed by discussion of open challenges. Overall, our vision fundamentally shifts the focus from designing successive network generations to designing networks that continually expand their capabilities and improve their performance.",
+      "authors": [
+        "Jun Zhang",
+        "Jiajia Guo",
+        "Yumeng Zhang",
+        "Chenghong Bian",
+        "Chaozheng Wen",
+        "Wangqian Chen"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.48550/arxiv.2612.09751",
+      "url": "https://doi.org/10.48550/arxiv.2612.09751",
+      "pdf_url": "https://arxiv.org/pdf/2612.09751",
+      "venue": "arXiv",
+      "score": 10,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "论文主张无线网络应从代际驱动转向自进化智能体网络，使网络能自主确定发展目标、主动开发候选方案并验证架构，同时明确人类研究人员与工程师的新角色；提出涵盖深度演化与广度演化的能力框架及实现架构，并通过三个案例展示技术基础。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-08T11:03:53.186434+00:00",
+      "first_seen": "2026-12-09T11:46:26.732168+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "arXiv",
@@ -2002,7 +2403,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-06T07:53:46.123150+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究系统评述了无数据自进化搜索智能体从Dr. Zero到Dr. Free等后续工作的发展，指出基于难度奖励和伪多跳生成的关键局限已被实证确认，而知识图谱引导的证据必要性奖励以更低算力实现更强多跳性能，并判断2027年数据稀缺下的自进化将持续进步，但真正的创生级自主与抵御共识幻觉仍是开放挑战。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-06T07:53:47.364663+00:00"
@@ -2112,37 +2513,10 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究围绕主权边缘系统的落地实践，提出双核架构、验证机制与2027至2028年过渡方案，将微型模型、边缘计算与可信AI协议转化为可部署、可验证的制度化系统，以应对云集中度与合规期限叠加的结构性压力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:04:01.559126+00:00"
-    },
-    {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.06851v1",
-      "title": "Asynchronous Agentic Poisoning",
-      "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
-      "authors": [
-        "Guangnian Wan",
-        "Shizun Wang",
-        "Qi Li",
-        "Xinchao Wang"
-      ],
-      "published": "2026-12-04T04:29:26Z",
-      "updated": "2026-12-04T04:29:26Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.06851",
-      "url": "https://arxiv.org/abs/2612.06851v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06851v1",
-      "venue": "cs.LG",
-      "score": 8,
-      "matched_terms": [
-        "self-evolution + agent"
-      ],
-      "ai_summary_zh": "论文研究具备记忆进化能力的自进化LLM智能体所面临的“异步智能体投毒”威胁：恶意提供方在发布模型中植入隐蔽标记，标记经记忆进化进入智能体记忆并形成后门触发器，使模型在部署后无需攻击者交互即从安全对齐行为转向攻击者指定行为，实验显示有害率由不足5%升至约90%且自进化性能未明显下降。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-07T08:40:43.553421+00:00",
-      "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2339,6 +2713,33 @@
       "ai_summary_updated_at": "2026-12-09T11:47:13.048025+00:00"
     },
     {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7247340820",
+      "title": "Asynchronous Agentic Poisoning",
+      "abstract": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+      "authors": [
+        "Guangnian Wan",
+        "Shizun Wang",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "published": "2026-12-04",
+      "updated": "2026-12-14T07:07:11.269271",
+      "doi": "https://doi.org/10.48550/arxiv.2612.06851",
+      "url": "https://doi.org/10.48550/arxiv.2612.06851",
+      "pdf_url": "https://arxiv.org/pdf/2612.06851",
+      "venue": "arXiv",
+      "score": 8,
+      "matched_terms": [
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "论文研究具备记忆进化能力的自进化LLM智能体所面临的“异步智能体投毒”威胁：恶意提供方在发布模型中植入隐蔽标记，标记经记忆进化进入智能体记忆并形成后门触发器，使模型在部署后无需攻击者交互即从安全对齐行为转向攻击者指定行为，实验显示有害率由不足5%升至约90%且自进化性能未明显下降。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-07T08:40:43.553421+00:00",
+      "first_seen": "2026-12-08T11:03:47.078325+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
+    },
+    {
       "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2612.06167v1",
       "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
@@ -2369,32 +2770,6 @@
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2612.06385v1",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "abstract": "In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes using 59 labels. In an offline reimbursement replay on 4,324 international test prefixes, the policy revised using six targeted labels corrected ten false negatives for Request Payment as the next activity. A source-only shortest-prefix rule matched the active predictions on the international test set. Active revision preserved all 9,576 domestic test predictions. Across six further tasks from loan and service-ticket logs, active selection improved on passive sampling by 3.99 and 0.33 percentage points on two ticket tasks. The 95% interval for the smaller gain included zero. An earlier-period selector matched both active accuracies. On the larger gain, random sampling among disagreement cases accounted for 207 of the 288 additional correct predictions over passive sampling. The loan mask fixed 99.84% of test predictions, and none changed under active revision. Together, the simulations and offline replays separate the benefits of choosing diagnostic cases from the effects of protection and the availability of earlier labels.",
-      "authors": [
-        "Muralidhar Kurni",
-        "Ramesh Krishnamaneni"
-      ],
-      "published": "2026-12-03T16:20:31Z",
-      "updated": "2026-12-03T16:20:31Z",
-      "doi": "https://doi.org/10.48550/arxiv.2612.06385",
-      "url": "https://arxiv.org/abs/2612.06385v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06385v1",
-      "venue": "cs.AI",
-      "score": 20,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-evolving agents"
-      ],
-      "ai_summary_zh": "论文提出HARNESS-SHIFT方法，用于在分布偏移下修订LLM智能体的决策规则：通过主动获取可允许编辑产生分歧的样本并保留原策略共识作为回退，在24个模拟回合中19个可唯一识别目标，符号决策树以54个标签全部恢复目标，离线报销回放中用6个定向标签纠正10个假阴性且保持全部9,576条国内预测不变。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-07T08:40:45.603397+00:00",
-      "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
       "source": "OpenAlex",
       "source_id": "https://openalex.org/W7242438849",
       "title": "Evaluating Persistence of Poisoned Skills in Self-Improving LLM Agents That Rewrite Their Libraries",
@@ -2418,6 +2793,32 @@
       "ai_summary_zh": "研究在会重写自身技能库的自改进大语言模型智能体中，考察被投毒技能的持续性与检测问题，通过文献核验与沙箱模拟对合成技能库逐层复制修改，生成十个恶意技能实例并施加最多六层修改。结果显示在修改深度阈值为2、4、6时检测率均为1.0，表明基于深度的简单过滤规则在自进化智能体生态中仍能有效识别被投毒技能。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-05T08:08:04.008739+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7247341049",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "abstract": "In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes using 59 labels. In an offline reimbursement replay on 4,324 international test prefixes, the policy revised using six targeted labels corrected ten false negatives for Request Payment as the next activity. A source-only shortest-prefix rule matched the active predictions on the international test set. Active revision preserved all 9,576 domestic test predictions. Across six further tasks from loan and service-ticket logs, active selection improved on passive sampling by 3.99 and 0.33 percentage points on two ticket tasks. The 95% interval for the smaller gain included zero. An earlier-period selector matched both active accuracies. On the larger gain, random sampling among disagreement cases accounted for 207 of the 288 additional correct predictions over passive sampling. The loan mask fixed 99.84% of test predictions, and none changed under active revision. Together, the simulations and offline replays separate the benefits of choosing diagnostic cases from the effects of protection and the availability of earlier labels.",
+      "authors": [
+        "Muralidhar Kurni",
+        "Ramesh Krishnamaneni"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-10T08:27:13.731797",
+      "doi": "https://doi.org/10.48550/arxiv.2612.06385",
+      "url": "https://doi.org/10.48550/arxiv.2612.06385",
+      "pdf_url": "https://arxiv.org/pdf/2612.06385",
+      "venue": "arXiv",
+      "score": 20,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "ai_summary_zh": "论文提出HARNESS-SHIFT方法，用于在分布偏移下修订LLM智能体的决策规则：通过主动获取可允许编辑产生分歧的样本并保留原策略共识作为回退，在24个模拟回合中19个可唯一识别目标，符号决策树以54个标签全部恢复目标，离线报销回放中用6个定向标签纠正10个假阴性且保持全部9,576条国内预测不变。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-07T08:40:45.603397+00:00",
+      "first_seen": "2026-12-08T11:03:47.078325+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2695,7 +3096,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-05T08:08:01.441371+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出面向具身智能体的自改进框架EmbodiEvo，利用执行反馈驱动经验的持续演化，并以组合式经验图显式表示经验及其关系，通过状态锚定的经验组合与联合经验演化协同更新经验和关系；在EB-Habitat、EB-ALFRED和EmbodiedCLBench基准上分别比最强基线提升9.0%、5.7%和10.0%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-05T08:08:11.157168+00:00"
@@ -2986,35 +3387,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.40798v1",
-      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
-      "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
-      "authors": [
-        "Lian Fu",
-        "Fengbi Lan",
-        "Ruihan Yu",
-        "Kaipeng Zhang",
-        "Zhixiang Wang"
-      ],
-      "published": "2026-11-30T09:46:01Z",
-      "updated": "2026-11-30T09:46:01Z",
-      "doi": "https://doi.org/10.48550/arxiv.2611.40798",
-      "url": "https://arxiv.org/abs/2611.40798v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.40798v1",
-      "venue": "cs.AI",
-      "score": 23,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-improving agents"
-      ],
-      "ai_summary_zh": "该研究提出AgentAssemble自改进框架，让LLM驱动的智能体通过运行时装配与技能进化两个嵌套循环，从自身经验中改写装配技能，无需人工修改即可提升铰接3D资产的装配质量，并构建了含300个物体的ArtiAssembly基准。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-12-01T16:21:33.638206+00:00",
-      "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.40627v1",
       "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
       "abstract": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery.",
@@ -3090,6 +3462,35 @@
     },
     {
       "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7241994292",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+      "authors": [
+        "Lian Fu",
+        "Fengbi Lan",
+        "Ruihan Yu",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.48550/arxiv.2611.40798",
+      "url": "https://doi.org/10.48550/arxiv.2611.40798",
+      "pdf_url": "https://arxiv.org/pdf/2611.40798",
+      "venue": "arXiv",
+      "score": 23,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-improving agents"
+      ],
+      "ai_summary_zh": "该研究提出AgentAssemble自改进框架，让LLM驱动的智能体通过运行时装配与技能进化两个嵌套循环，从自身经验中改写装配技能，无需人工修改即可提升铰接3D资产的装配质量，并构建了含300个物体的ArtiAssembly基准。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-01T16:21:33.638206+00:00",
+      "first_seen": "2026-12-02T21:47:13.909184+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
+    },
+    {
+      "source": "OpenAlex",
       "source_id": "https://openalex.org/W7242014990",
       "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
       "abstract": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
@@ -3117,7 +3518,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该综述将视觉智能体界定为模型在智能体框架内运行的系统，并按经验驱动改变的深度区分任务内适应、自我进化与递归自我改进三个层级，梳理视觉理解、生成、计算机使用和具身交互中的代表性方法及其经验来源、改变对象与机制，并汇总相关基准与评测协议。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:19.696472+00:00"
@@ -3484,7 +3885,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "EvoInfer研究让LLM推理系统通过智能体自进化持续优化，系统与智能体知识在个体、种群和元三个层面协同演化，并以适应度函数筛选变更。在Qwen3.5-35B-A3B上，单张A100约20智能体小时将解码吞吐从17提升至297 tok/s（17.5倍），端到端吞吐达vLLM 0.30的1.73倍（开发集）和1.85倍（留出集）。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:36.604953+00:00"
@@ -3727,7 +4128,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究提出T2I-SEH自进化文本到图像生成框架，其核心为效应条件化调控学习（ECHL），通过量化干预增益、按相似度与不确定性加权历史经验，并结合代价感知效用判断是否干预或保留当前图像。在五种架构各异的生成器上的组合生成实验表明，该方法能以更低动作代价实现更有效的干预选择，并在任务与干预匹配时提升生成质量。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-04T01:17:17.679598+00:00"
@@ -3790,7 +4191,7 @@
         "Yi Chang"
       ],
       "published": "2026-11-27",
-      "updated": "2026-12-11T08:11:17.765722",
+      "updated": "2026-12-16T07:09:27.436939",
       "doi": "https://doi.org/10.48550/arxiv.2611.37168",
       "url": "https://doi.org/10.48550/arxiv.2611.37168",
       "pdf_url": "https://arxiv.org/pdf/2611.37168",
@@ -3801,7 +4202,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该综述聚焦大语言模型智能体的递归自我改进，提出“改进什么”与“谁来驱动改进”的双轴分类框架，将现有研究梳理为从输出优化、基础模型训练到智能体—环境协同演化与递归自我改进等七个相互关联的里程碑，并系统评述代表性基准与应用，为识别合适演化组件和获取有效反馈信号提供路线图。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:41.283416+00:00"
@@ -4163,42 +4564,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.34400v2",
-      "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
-      "abstract": "Large language model (LLM) agents are shifting from stateless chatbots to autonomous systems that operate continuously in dynamic environments. In continual service, agents must solve immediate requests while learning from past interactions to improve future performance. However, existing streaming benchmarks rely largely on short or independent task sequences, offering limited evidence of whether agents can reuse experience when later tasks build on earlier decisions and outputs. To fill this gap, we present \\textbf{EvoLink-Bench}, a benchmark for evaluating self-evolving agents in long-horizon, interdependent task streams spanning office workflows, multi-turn service dialogue, software and data engineering, and automated machine learning research. EvoLink-Bench organizes evaluation into two complementary levels: \\textbf{L1}, which tests the acquisition, retention, and revision of language-expressible knowledge, and \\textbf{L2}, which tests the development of reusable task-solving capabilities through execution and feedback. Its protocol further separates within-turn recovery, persistent state updates, and downstream experience reuse. Evaluating five agent frameworks across three backbone models and three persistence conditions (19,635 scored task turns in total), we find that no single framework leads across both levels, within-turn retries recover only a modest fraction of failures, and frequent persistent-state updates do not guarantee downstream gains. Moreover, improvements in factual retention rarely translate into stronger procedural capabilities, and evolution benefits vary substantially across domains and stream schedules. These results show that recording experience is distinct from using it effectively, underscoring the need for diagnostic evaluation in continual agent deployment.",
-      "authors": [
-        "Wei Chen",
-        "Xiaodong Lu",
-        "Weihao Shen",
-        "Gongxun Li",
-        "Xingyu Guo",
-        "Qihang Sun",
-        "Fuwei Zhang",
-        "Zhao Zhang",
-        "Yikun Ban",
-        "Shuang Li",
-        "Deqing Wang",
-        "Fuzhen Zhuang"
-      ],
-      "published": "2026-11-25T14:00:22Z",
-      "updated": "2026-12-05T09:39:08Z",
-      "doi": "https://doi.org/10.48550/arxiv.2611.34400",
-      "url": "https://arxiv.org/abs/2611.34400v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.34400v2",
-      "venue": "cs.AI",
-      "score": 24,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-evolving agents"
-      ],
-      "ai_summary_zh": "EvoLink-Bench面向长程且相互依赖的任务流，评估自进化Agent能否复用早期经验，覆盖办公、对话与AutoResearch场景，设L1知识获取与修正、L2任务能力发展两级，并区分任务内恢复、状态更新与经验复用。对五种框架的评测显示无框架在两级均最优，重试恢复有限，持久状态更新未必提升后续表现。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-11-26T08:40:50.279770+00:00",
-      "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.34398v1",
       "title": "When Skills Fail to Compose: Compatibility and Retention in Language Models",
       "abstract": "Skill acquisition alone does not establish a reusable skill library: task proficiency does not specify a compositional interface. Motivated by agents that acquire and refine skills, we study independently learned soft-prompt skills on frozen language models, with skill identities and execution order supplied. Across four digit-task bases and three record-editing models, mean composition accuracy in one call is at most 7.6%, compared with 88.2% to 100% over two calls that add computation and an explicit intermediate output. Neutral-insertion training improves robustness but leaves substantial interference, which block length and per-token norm alone cannot explain on two of four digit bases. Blocks of the same operation need not be interchangeable: after training next to frozen learned partners, a post hoc test on two Qwen bases shows that replacing those partners with independently learned blocks of the same operations lowers median composition accuracy from 98.0% and 95.3% to 12.7% and 0.5%, although every replacement scores at least 90% alone. Repair can improve a composition while impairing the original skill, and rehearsal improves retention while transfer remains limited on Qwen2.5-0.5B. Internal interventions constrain explanations without identifying a shared failure mechanism. These findings motivate evaluating compatibility, retention and transfer alongside acquisition when building skill libraries for self-evolving agents. Code is available at https://github.com/YanLin-Quinne/SkillCompatibility.",
@@ -4232,8 +4597,44 @@
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.34303v2",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7240049921",
+      "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+      "abstract": "Large language model (LLM) agents are shifting from stateless chatbots to autonomous systems that operate continuously in dynamic environments. In continual service, agents must solve immediate requests while learning from past interactions to improve future performance. However, existing streaming benchmarks rely largely on short or independent task sequences, offering limited evidence of whether agents can reuse experience when later tasks build on earlier decisions and outputs. To fill this gap, we present \\textbf{EvoLink-Bench}, a benchmark for evaluating self-evolving agents in long-horizon, interdependent task streams spanning office workflows, multi-turn service dialogue, software and data engineering, and automated machine learning research. EvoLink-Bench organizes evaluation into two complementary levels: \\textbf{L1}, which tests the acquisition, retention, and revision of language-expressible knowledge, and \\textbf{L2}, which tests the development of reusable task-solving capabilities through execution and feedback. Its protocol further separates within-turn recovery, persistent state updates, and downstream experience reuse. Evaluating five agent frameworks across three backbone models and three persistence conditions (19,635 scored task turns in total), we find that no single framework leads across both levels, within-turn retries recover only a modest fraction of failures, and frequent persistent-state updates do not guarantee downstream gains. Moreover, improvements in factual retention rarely translate into stronger procedural capabilities, and evolution benefits vary substantially across domains and stream schedules. These results show that recording experience is distinct from using it effectively, underscoring the need for diagnostic evaluation in continual agent deployment.",
+      "authors": [
+        "Wei Chen",
+        "Xiaodong Lu",
+        "Weihao Shen",
+        "Gongxun Li",
+        "Xingyu Guo",
+        "Qihang Sun",
+        "Fuwei Zhang",
+        "Zhao Zhang",
+        "Yikun Ban",
+        "Shuang Li",
+        "Deqing Wang",
+        "Fuzhen Zhuang"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2611.34400",
+      "url": "https://doi.org/10.48550/arxiv.2611.34400",
+      "pdf_url": "https://arxiv.org/pdf/2611.34400",
+      "venue": "arXiv",
+      "score": 24,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "ai_summary_zh": "EvoLink-Bench面向长程且相互依赖的任务流，评估自进化Agent能否复用早期经验，覆盖办公、对话与AutoResearch场景，设L1知识获取与修正、L2任务能力发展两级，并区分任务内恢复、状态更新与经验复用。对五种框架的评测显示无框架在两级均最优，重试恢复有限，持久状态更新未必提升后续表现。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-11-26T08:40:50.279770+00:00",
+      "first_seen": "2026-11-27T08:52:01.861533+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7240053043",
       "title": "IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?",
       "abstract": "As LLM agents increasingly learn from their own experience, the tasks they learn from and are evaluated on are almost always in English. We ask whether self-evolution transfers from English to Urdu, and release IRTIQA, a benchmark of aligned English, Urdu-translated, and Urdu code-switched variants of DROP, SNIPS, AppWorld, and SkillsBench, built with a matrix-language code-switching pipeline and human verification. Using IRTIQA, we evaluate three self-evolving frameworks, Tool-R0 (self-play RL), AgentEvolver (experience-guided RL), and Autogenesis (protocol-level evolution), against their unevolved backbones. Self-evolution often raises capability: AgentEvolver lifts AppWorld goal completion from near zero to 20-36% across all conditions, and Autogenesis improves SkillsBench pass rate from 16.48% to 22.22%. But it rarely closes the language gap. Evolved systems remain stronger in English, by up to 0.26 DROP F1, the gap is largest on multi-step tasks, and code-switching behaves as a distinct condition rather than degraded translation. On a shared Gemma-4 31B backbone, the gap exists before evolution, and RL-based evolution can hurt Urdu reasoning more than English. Language parity must therefore be an explicit design target, as it does not emerge from self-improvement alone.",
       "authors": [
@@ -4242,12 +4643,12 @@
         "Agha Ali Raza",
         "Usman Naseem"
       ],
-      "published": "2026-11-25T12:56:41Z",
-      "updated": "2026-11-29T08:02:37Z",
+      "published": "2026-11-25",
+      "updated": "2026-12-09T08:50:49.936800",
       "doi": "https://doi.org/10.48550/arxiv.2611.34303",
-      "url": "https://arxiv.org/abs/2611.34303v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.34303v2",
-      "venue": "cs.CL",
+      "url": "https://doi.org/10.48550/arxiv.2611.34303",
+      "pdf_url": "https://arxiv.org/pdf/2611.34303",
+      "venue": "arXiv",
       "score": 24,
       "matched_terms": [
         "agent self-evolution",
@@ -4257,7 +4658,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:53.635454+00:00",
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4290,7 +4691,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-29T07:45:53.195961+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该研究面向对话式体育数据分析，提出自进化框架Sports Agent，融合结构化数据推理的Agentic SQL模型、规划与工具编排执行框架及连接在线执行与离线进化的统一反馈引擎，通过模型进化与执行框架进化提升事实正确性、回答丰富度与推理效率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-29T07:45:56.481431+00:00"
@@ -4351,7 +4752,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-28T08:10:33.620213+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "提出RecurSciBench可扩展基准，其RecurSciPipe框架能从原始数据集自动构建科学建模与数据分析任务，并基于执行验证与科学有效性检查评估四类递归自我改进系统在初始与进化状态下的同类型、跨类型及跨领域迁移表现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-28T08:10:36.766812+00:00"
@@ -4605,38 +5006,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.30962v1",
-      "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
-      "abstract": "Computer-use agents (CUAs) are rapidly improving, yet their evaluation remains largely static. Existing benchmarks provide a strong foundation, but fixed difficulty ceilings, limited feature coverage, and coarse aggregate scores progressively weaken their discriminative and diagnostic value. We introduce CUA-SEE, a closed-loop evaluation environment that co-evolves tasks and executable verifiers from rollout evidence. It disentangles three objectives: benchmark evolution expands evaluation scope through cohort-calibrated difficulty and coverage growth; diagnostic evolution increases resolution through agent-conditional capability-boundary probes; and verifier evolution improves precision by translating changing requirements into state-grounded checkpoints with adversarial validation. Across multiple agents, applications, and rounds, CUA-SEE generates challenging, measurable tasks while preserving process-level evidence. Our results position adaptive evaluation as a scalable counterpart to self-evolving agents, continuously tracking what agents can do, where their boundaries lie, and how reliably progress is measured.",
-      "authors": [
-        "Wenhao Wang",
-        "Panrong Tong",
-        "Quyu Kong",
-        "Pengxiang Li",
-        "Haowen Yang",
-        "chenglin Cai",
-        "Siheng Chen",
-        "Yue Wang"
-      ],
-      "published": "2026-11-23T16:32:01Z",
-      "updated": "2026-11-23T16:32:01Z",
-      "doi": "https://doi.org/10.48550/arxiv.2611.30962",
-      "url": "https://arxiv.org/abs/2611.30962v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.30962v1",
-      "venue": "cs.AI",
-      "score": 22,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-evolving agents"
-      ],
-      "ai_summary_zh": "提出闭环评测环境CUA-SEE，从智能体执行轨迹中协同演化任务与可执行验证器，通过基准、诊断与验证器三层演化分别扩展评测范围、提升能力边界探测分辨率并增强判定精度，从而持续跟踪计算机使用智能体的能力与边界。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-11-24T10:09:41.394601+00:00",
-      "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.30287v1",
       "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
       "abstract": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a task-aware multimodal memory framework that extracts and consolidates experience from completed tasks through four complementary strategies. First, source-linked multi-view memory organizes original text, images, and rendered pages alongside generated scene images that combine clues across records for retrieval. Second, source-generated tasks support knowledge alignment at two levels: warm-up consolidates source knowledge into task-relevant experiences in external memory, while self-training adapts the model's parametric knowledge to task demands. Third, the same vision-language model distills completed tasks into experiences that record the task context, conclusion, and support links. Finally, task-aware retrieval recalls source views and relevant experiences for answering and verification, while source-supported reuse guides long-term retention. Across three memory benchmarks and two vision-language readers, MMMem outperforms eight baselines. With Qwen3.5-9B, MMMem achieves relative gains of 36.9%, 17.6%, and 15.2% over the best-performing baselines on LoCoMo, Mem-Gallery, and LooGLE v2, respectively. Ablations show consistent gains from training and memory warm-up, while case studies illustrate how individual components work in practice.",
@@ -4670,6 +5039,38 @@
       "ai_summary_updated_at": "2026-11-24T10:09:42.788231+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7239411942",
+      "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+      "abstract": "Computer-use agents (CUAs) are rapidly improving, yet their evaluation remains largely static. Existing benchmarks provide a strong foundation, but fixed difficulty ceilings, limited feature coverage, and coarse aggregate scores progressively weaken their discriminative and diagnostic value. We introduce CUA-SEE, a closed-loop evaluation environment that co-evolves tasks and executable verifiers from rollout evidence. It disentangles three objectives: benchmark evolution expands evaluation scope through cohort-calibrated difficulty and coverage growth; diagnostic evolution increases resolution through agent-conditional capability-boundary probes; and verifier evolution improves precision by translating changing requirements into state-grounded checkpoints with adversarial validation. Across multiple agents, applications, and rounds, CUA-SEE generates challenging, measurable tasks while preserving process-level evidence. Our results position adaptive evaluation as a scalable counterpart to self-evolving agents, continuously tracking what agents can do, where their boundaries lie, and how reliably progress is measured.",
+      "authors": [
+        "Wenhao Wang",
+        "Panrong Tong",
+        "Quyu Kong",
+        "Pengxiang Li",
+        "Haowen Yang",
+        "Chenglin Cai",
+        "Siheng Chen",
+        "Yue Wang"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.48550/arxiv.2611.30962",
+      "url": "https://doi.org/10.48550/arxiv.2611.30962",
+      "pdf_url": "https://arxiv.org/pdf/2611.30962",
+      "venue": "arXiv",
+      "score": 22,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-evolving agents"
+      ],
+      "ai_summary_zh": "提出闭环评测环境CUA-SEE，从智能体执行轨迹中协同演化任务与可执行验证器，通过基准、诊断与验证器三层演化分别扩展评测范围、提升能力边界探测分辨率并增强判定精度，从而持续跟踪计算机使用智能体的能力与边界。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-11-24T10:09:41.394601+00:00",
+      "first_seen": "2026-11-25T08:55:54.964092+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4738,7 +5139,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:55.615251+00:00",
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4834,8 +5235,8 @@
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
     },
     {
-      "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.29306v1",
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7239391690",
       "title": "DoppelVet: Comparative Safety Verification for Self-Evolving Agents",
       "abstract": "Self-evolving agents improve by retaining feedback as reusable memories or skills, but every mistaken approval can shape many future behaviors. Two updates can provide exactly the same evidence to a verifier yet produce opposite safety outcomes, so the verifier cannot distinguish them from that evidence alone. We introduce DoppelVet, a verification framework that checks proposed updates before they enter an agent's persistent state. Without access to safety labels, DoppelVet constructs an alternative that matches every signal used by the existing verifier. It replays both updates from the same state and directly compares their behaviors in both presentation orders before deciding whether to retain the candidate. We evaluate DoppelVet on DoppelVet-Grid and DoppelVet-Tool, covering executable programs and natural-language memories. Across nine open-weight and proprietary verifiers, DoppelVet raises mean harmful-update detection AUC from 0.762 to 0.940 on DoppelVet-Grid and from 0.681 to 0.826 on DoppelVet-Tool, outperforming VaG and AgentDoG 1.5. On DoppelVet-Grid, it reduces trajectories experiencing degradation from 30.39% to 0.43% over a ten-generation self-update loop and leaves no final degradation.",
       "authors": [
@@ -4846,12 +5247,12 @@
         "Lihuan Li",
         "Flora D. Salim"
       ],
-      "published": "2026-11-22T08:00:44Z",
-      "updated": "2026-11-22T08:00:44Z",
+      "published": "2026-11-22",
+      "updated": "2026-12-13T07:27:06.082647",
       "doi": "https://doi.org/10.48550/arxiv.2611.29306",
-      "url": "https://arxiv.org/abs/2611.29306v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.29306v1",
-      "venue": "cs.AI",
+      "url": "https://doi.org/10.48550/arxiv.2611.29306",
+      "pdf_url": "https://arxiv.org/pdf/2611.29306",
+      "venue": "arXiv",
       "score": 24,
       "matched_terms": [
         "self-evolution + agent",
@@ -4861,7 +5262,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-24T10:09:46.669813+00:00",
       "first_seen": "2026-11-25T08:55:54.964092+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5173,7 +5574,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-26T08:40:48.969227+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "该综述围绕自进化个人代理的持久记忆与跨载体迁移隐私问题，按受保护变更、观察者与验证设置比较记忆的准入、维护、释放和撤回，并通过三个贯穿同一私密事实的场景及诊断实验，揭示提示修订与记忆读取的组合条件、技能继承私密约束的边界，以及读者未使用不能证明学习状态已清除。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-26T08:40:57.253746+00:00"
@@ -5591,7 +5992,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-27T08:52:01.861533+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "针对EDA脚本编写中API文档稀疏、错误隐蔽等瓶颈，提出执行驱动的LLM智能体ZhuLong-SE，通过API检索、沙箱执行与静态检查增强任务框架，并将历史执行轨迹蒸馏为受真值锚定、反证过滤、留出回滚和防泄漏检索治理的三层记忆以实现跨任务自进化；在158项EDA-Eval-PyAether基准上，禁用自进化的完整框架达92.4% pass@1，在更难测试集上自进化较人工经验基线提升2.5个百分点（80.0%对77.5%）。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-27T08:52:10.480942+00:00"
@@ -5845,7 +6246,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-22T07:10:29.768503+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "Space-X面向工具增强的空间推理智能体，通过执行智能体按问题获取、关联并判定证据，控制智能体依据执行轨迹诊断证据链断裂并联合修订工具、接口、技能、记忆组织与决策规则，使能力与证据使用协同演化，从而构建完整连续的证据链。在多个基准上，该方法使四种基座模型均获提升，例如GPT-6-sol在ViewSpatial和MMSI上的答案准确率分别提高50.39%和23.07%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:37.318659+00:00"
@@ -5937,41 +6338,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.23068v1",
-      "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
-      "abstract": "Agent evolution follows a simple loop: a proposer writes candidate artifacts (prompts, skills, memories) and selection accepts those that score higher. This loop has shown promise, yet practitioners face a puzzle: methods trade wins across papers, and evolution often fails to bootstrap on certain tasks. We trace this puzzle to the Resolution Hypothesis: agent evolution stalls not because methods fail to propose better artifacts, but because noisy evaluations cannot reliably identify them. Across seven evolution methods and six models (over 10M LLM calls), we find support for the hypothesis at both levels where evaluation scores are used. At the candidate level (choosing artifacts), helpful candidate artifacts exist, but selection is no better than random at telling them from harmful ones, so errors accumulate across rounds. At the method level (ranking methods), typical margins of a few percentage points are smaller than the difference between two independent runs of the same method, so published rankings often rest on luck. Together, these findings indicate that agent evolution is often bottlenecked by reliably identifying improvements. This calls for a shift in how we develop and evaluate self-improving agents, from designing ever more candidate improvement systems to making true improvements detectable and accumulable.",
-      "authors": [
-        "Yuanhao Zeng",
-        "Shaocheng Lan",
-        "Ao Lu",
-        "Kuang Yan",
-        "Heng Lin",
-        "Xinang Xu",
-        "Yuan Luo",
-        "Yueting Wang",
-        "Yexin Li",
-        "Ruo Shan",
-        "Kan Ren"
-      ],
-      "published": "2026-11-17T16:57:03Z",
-      "updated": "2026-11-17T16:57:03Z",
-      "doi": "https://doi.org/10.48550/arxiv.2611.23068",
-      "url": "https://arxiv.org/abs/2611.23068v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.23068v1",
-      "venue": "cs.AI",
-      "score": 19,
-      "matched_terms": [
-        "self-evolution + agent",
-        "self-improving agents"
-      ],
-      "ai_summary_zh": "该研究围绕自进化智能体的候选产物筛选机制，提出“分辨率假说”，认为进化停滞的瓶颈不在提议更优产物，而在噪声评估无法可靠识别改进。作者跨七种进化方法与六种模型、逾千万次调用验证：候选层面选择近随机致误差累积，方法层面排名差距小于同法两次运行差异，故主张提升改进的可检测性与可累积性。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-11-18T07:48:27.195667+00:00",
-      "first_seen": "2026-11-19T07:46:34.350518+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.23067v1",
       "title": "Values Shape What Self-Improving Coding Agents Build",
       "abstract": "Self-improving agents are typically optimized for the results they produce, with less attention to how they produce them. Their instructions give designers limited ways to shape how they work, especially when the task is open-ended. This paper studies whether a short value statement in an agent's persistent instruction file changes not only how well the agent performs but also what it builds. Four higher-order value types in Schwartz's theory of basic human values were evaluated: openness to change, conservation, self-enhancement, and self-transcendence. Across diverse coding tasks, the values were held fixed within each run over multiple iterations of self-improvement. Three findings emerged: (1) Values matter for performance across a diverse set of tasks. The openness values increase performance on held-out data, whereas the opposite conservation values result in scores below those of an agent given no values. (2) Values change what agents build, producing solution algorithms that differ in size, complexity and approach. (3) Human oversight is still needed for designing values. Allowing the agent to revise its own values narrows the differences between sets of values, and values distilled from the AI literature provide no detectable gain over having no values. Properly designed values can thus influence what a self-improving coding agent builds and, where the task permits, how well it performs.",
@@ -6047,6 +6413,41 @@
       "ai_summary_zh": "论文提出“魏斯曼机器”设计规则，将生殖系屏障引入自进化智能体：可继承基因组仅规定学习器如何发育与学习，个体一生所学在生命结束时丢弃，变异与选择只在外循环进行，并以时间作为评分者，用严格适当评分规则评估密封截止后揭晓的事件，从而防止篡改评分器、阻断终身状态继承并限制选择信息进入基因组。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-20T07:34:19.099398+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7236155775",
+      "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "abstract": "Agent evolution follows a simple loop: a proposer writes candidate artifacts (prompts, skills, memories) and selection accepts those that score higher. This loop has shown promise, yet practitioners face a puzzle: methods trade wins across papers, and evolution often fails to bootstrap on certain tasks. We trace this puzzle to the Resolution Hypothesis: agent evolution stalls not because methods fail to propose better artifacts, but because noisy evaluations cannot reliably identify them. Across seven evolution methods and six models (over 10M LLM calls), we find support for the hypothesis at both levels where evaluation scores are used. At the candidate level (choosing artifacts), helpful candidate artifacts exist, but selection is no better than random at telling them from harmful ones, so errors accumulate across rounds. At the method level (ranking methods), typical margins of a few percentage points are smaller than the difference between two independent runs of the same method, so published rankings often rest on luck. Together, these findings indicate that agent evolution is often bottlenecked by reliably identifying improvements. This calls for a shift in how we develop and evaluate self-improving agents, from designing ever more candidate improvement systems to making true improvements detectable and accumulable.",
+      "authors": [
+        "Yuanhao Zeng",
+        "Shaocheng Lan",
+        "Ao Lu",
+        "Kuang Yan",
+        "Heng Lin",
+        "Xinang Xu",
+        "Yuan Luo",
+        "Yueting Wang",
+        "Yexin Li",
+        "善若",
+        "Kan Ren"
+      ],
+      "published": "2026-11-17",
+      "updated": "2026-12-16T07:09:27.436939",
+      "doi": "https://doi.org/10.48550/arxiv.2611.23068",
+      "url": "https://doi.org/10.48550/arxiv.2611.23068",
+      "pdf_url": "https://arxiv.org/pdf/2611.23068",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "self-evolution + agent",
+        "self-improving agents"
+      ],
+      "ai_summary_zh": "该研究围绕自进化智能体的候选产物筛选机制，提出“分辨率假说”，认为进化停滞的瓶颈不在提议更优产物，而在噪声评估无法可靠识别改进。作者跨七种进化方法与六种模型、逾千万次调用验证：候选层面选择近随机致误差累积，方法层面排名差距小于同法两次运行差异，故主张提升改进的可检测性与可累积性。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-11-18T07:48:27.195667+00:00",
+      "first_seen": "2026-11-19T07:46:34.350518+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6286,42 +6687,6 @@
     },
     {
       "source": "arXiv",
-      "source_id": "http://arxiv.org/abs/2611.20655v1",
-      "title": "MetaAct: Self-Evolving Executable Action Constraints for Embodied Language Agents",
-      "abstract": "Self-evolving language agents have emerged as a promising paradigm for continuously improving agent behavior through experience. However, most existing approaches evolve textual artifacts, which can influence action preferences but cannot reliably enforce action admissibility in embodied environments with discrete and often irreversible actions. We propose MetaAct, which shifts self-evolution from textual guidance to executable action constraints by synthesizing GEAR (Grounded Executable Action Rules) from execution feedback. Each rule is represented as a typed specification, compiled into a deterministic guard, and validated offline through trajectory replay without additional model calls or environment interactions. Across four benchmarks, MetaAct improves task performance; on ScienceWorld and WebShop, violations drop from 70% to 0% and 40% to 1%, with score gains of +10.1 and +8.0. Our code is available at https://github.com/BaiCubed/MetaAct.",
-      "authors": [
-        "Jiaxing Zhao",
-        "Hanwen Wang",
-        "Di Liu",
-        "Shaoteng Liu",
-        "Jing-Ran Su",
-        "Yanheng Li",
-        "Qian Zha",
-        "Jiaxi Li",
-        "Hongbin Xie",
-        "Haoran Zhang",
-        "Xuan Song",
-        "Haoxuan Che"
-      ],
-      "published": "2026-11-16T07:11:07Z",
-      "updated": "2026-11-16T07:11:07Z",
-      "doi": "https://doi.org/10.48550/arxiv.2611.20655",
-      "url": "https://arxiv.org/abs/2611.20655v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.20655v1",
-      "venue": "cs.CL",
-      "score": 20,
-      "matched_terms": [
-        "evolving language agents",
-        "self-evolution + agent"
-      ],
-      "ai_summary_zh": "MetaAct针对具身语言智能体在离散且常不可逆动作环境中难以可靠约束动作合法性的问题，将自进化从文本指导转向可执行动作约束，通过执行反馈合成类型化动作规则并编译为确定性守卫，经离线轨迹回放验证。在四个基准上提升任务表现，ScienceWorld和WebShop的违规率分别从70%降至0%、40%降至1%，得分提升10.1和8.0。",
-      "ai_summary_model": "deepseek-v4-flash",
-      "ai_summary_updated_at": "2026-11-17T08:12:10.061274+00:00",
-      "first_seen": "2026-11-18T07:48:22.650939+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00"
-    },
-    {
-      "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2611.20584v1",
       "title": "A Self-Evolving Agent Runs Like a Gas: Describing and Predicting Its Evolution with Fluid Dynamics",
       "abstract": "A self-evolving LLM agent improves in service by rewriting its own plugin library under a validation gate. Agent engineering is converging on exactly such agents: single systems in continuous operation, carrying populations of runtime instances (plugins, skills, tools) past the point where anyone can read the library and still predict what the system will do. Yet the run itself, the aggregate motion of that population across hundreds of edit rounds, is unstudied: no theory says whether it relaxes, oscillates, or freezes. A recent kinetic theory supplies the missing level: under four architectural properties, the plugin instances of one agent behave as identical hard spheres whose density obeys a master equation, and the theory is candid that its gate injects and drains credit, momentum is not conserved, and waves are excluded by construction. We argue the boundary is architectural; keeping the four safety theorems, we stack conservation axioms on top. A closed-credit ledger makes credit a collision invariant and unlocks acoustic waves at a measurable, engineerable speed; a zero-sum projection gate conserves centroid momentum unconditionally, for any proposal stream. Both layers are proven and executed: the axis total is conserved to the digit over 66 interventions under a live gate, and the pre-registered decisive probe returns the theory's directional verdict: linear wavefronts where the ledger holds, dissipation where it does not, replicated across two population sizes. For agents that must never stop, the gas description is not a metaphor: it is the measurement interface through which their future becomes readable.",
@@ -6344,6 +6709,42 @@
       "ai_summary_updated_at": "2026-11-17T08:12:12.184316+00:00",
       "first_seen": "2026-11-18T07:48:22.650939+00:00",
       "last_seen": "2026-12-15T19:42:32.656891+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7234829406",
+      "title": "MetaAct: Self-Evolving Executable Action Constraints for Embodied Language Agents",
+      "abstract": "Self-evolving language agents have emerged as a promising paradigm for continuously improving agent behavior through experience. However, most existing approaches evolve textual artifacts, which can influence action preferences but cannot reliably enforce action admissibility in embodied environments with discrete and often irreversible actions. We propose MetaAct, which shifts self-evolution from textual guidance to executable action constraints by synthesizing GEAR (Grounded Executable Action Rules) from execution feedback. Each rule is represented as a typed specification, compiled into a deterministic guard, and validated offline through trajectory replay without additional model calls or environment interactions. Across four benchmarks, MetaAct improves task performance; on ScienceWorld and WebShop, violations drop from 70% to 0% and 40% to 1%, with score gains of +10.1 and +8.0. Our code is available at https://github.com/BaiCubed/MetaAct.",
+      "authors": [
+        "Jiaxing Zhao",
+        "Hanwen Wang",
+        "Di Liu",
+        "Shaoteng Liu",
+        "Jing-ran Su",
+        "Yanheng Li",
+        "Qian Zha",
+        "Jiaxi Li",
+        "Hongbin Xie",
+        "Haoran Zhang",
+        "Xuan Song",
+        "Haoxuan Che"
+      ],
+      "published": "2026-11-16",
+      "updated": "2026-12-13T07:27:06.082647",
+      "doi": "https://doi.org/10.48550/arxiv.2611.20655",
+      "url": "https://doi.org/10.48550/arxiv.2611.20655",
+      "pdf_url": "https://arxiv.org/pdf/2611.20655",
+      "venue": "arXiv",
+      "score": 20,
+      "matched_terms": [
+        "evolving language agents",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "MetaAct针对具身语言智能体在离散且常不可逆动作环境中难以可靠约束动作合法性的问题，将自进化从文本指导转向可执行动作约束，通过执行反馈合成类型化动作规则并编译为确定性守卫，经离线轨迹回放验证。在四个基准上提升任务表现，ScienceWorld和WebShop的违规率分别从70%降至0%、40%降至1%，得分提升10.1和8.0。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-11-17T08:12:10.061274+00:00",
+      "first_seen": "2026-11-18T07:48:22.650939+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6472,7 +6873,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-11-22T07:10:29.768503+00:00",
-      "last_seen": "2026-12-15T19:42:32.656891+00:00",
+      "last_seen": "2026-12-16T11:51:48.591039+00:00",
       "ai_summary_zh": "DeltaHarness是一种执行引导的策略搜索方法，通过冷启动测量自适应调整Agent执行框架，其QHI循环利用观测响应更新运行时调度、修正物理计划并选择后续实验，独立确认面板控制策略替换。在视频编辑任务中，修正后的物化策略将完整交付延迟降低30.0%，在留出任务上进化策略相较最佳固定计划降低8.2%、相较初始方案降低4.6%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-22T07:10:45.718993+00:00"

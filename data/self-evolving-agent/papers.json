@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T06:22:11.851457+00:00",
+  "generated_at": "2026-12-27T06:08:49.983594+00:00",
   "query_window_days": 30,
-  "count": 903,
+  "count": 906,
   "warnings": [],
   "papers": [
     {
@@ -19,7 +19,7 @@
       ],
       "published": "2026-12-24T17:11:27Z",
       "updated": "2026-12-24T17:11:27Z",
-      "doi": "",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41273",
       "url": "https://arxiv.org/abs/2612.41273v1",
       "pdf_url": "https://arxiv.org/pdf/2612.41273v1",
       "venue": "cs.CV",
@@ -31,7 +31,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-25T06:40:21.004369+00:00",
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -42,10 +42,10 @@
         "Jeffrey Reynolds"
       ],
       "published": "2026-12-24",
-      "updated": "2026-12-25T07:10:31.123549",
+      "updated": "2026-12-26T06:59:12.361373",
       "doi": "https://doi.org/10.83249/zxvs-fn32",
       "url": "https://doi.org/10.83249/zxvs-fn32",
-      "pdf_url": "https://doi.org/10.83249/zxvs-fn32",
+      "pdf_url": "https://www.alphaxiv.org/abs/2612.atlas-eight-obstacles.pdf",
       "venue": "alphaXiv",
       "score": 30,
       "matched_terms": [
@@ -54,7 +54,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "ATLAS是一个自2026年6月起在单个家庭中部署运行的个人AI系统，旨在改进自身代码并训练本地模型。论文基于定性观察，梳理了脱离基准测试框架后递归自我改进面临的八类障碍，包括已批准改动未落地、组件未连通、改进器自评、安全与自主冲突、适应度信号过弱、部件静默失效、训练数据稀缺及本地模型缺乏认证角色，并给出对应设计应对与未解问题。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:48.647678+00:00"
@@ -71,9 +71,9 @@
         "Marco Pavone"
       ],
       "published": "2026-12-24",
-      "updated": "2026-12-25T07:10:31.123549",
-      "doi": null,
-      "url": "https://openalex.org/W7254366612",
+      "updated": "2026-12-26T06:59:12.361373",
+      "doi": "https://doi.org/10.48550/arxiv.2612.40340",
+      "url": "https://doi.org/10.48550/arxiv.2612.40340",
       "pdf_url": "https://arxiv.org/pdf/2612.40340",
       "venue": "arXiv",
       "score": 19,
@@ -82,7 +82,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究将航天器交会轨迹设计中领域专长的自动获取建模为智能体系统的递归自我改进，提出通过校验生成轨迹是否满足任务要求、并将失败提炼为可复用规则来指导后续设计的框架；在涵盖几何、运行与机动约束的交会请求上，更复杂需求请求的求解数量最高提升87.5%，同时基本保持标准需求请求的性能。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:50.378630+00:00"
@@ -107,10 +107,165 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究提出名为Ruyi的反应堆控制智能体，基于递归自我改进机制构建，属于自进化Agent方向，旨在探索智能体通过递归式自我改进实现能力演化的方法，但论文未提供英文摘要，具体实现与效果尚不明确。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:51.777145+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7254677642",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu",
+        "Qiyi Xie",
+        "Chenxi Yang",
+        "Luke del Balzo",
+        "Zhaolin Chen",
+        "Xiaofeng Yang"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-26T06:59:12.361373",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41292",
+      "url": "https://doi.org/10.48550/arxiv.2612.41292",
+      "pdf_url": "https://arxiv.org/pdf/2612.41292",
+      "venue": "arXiv",
+      "score": 19,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-27T06:08:45.703786+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
+      "ai_summary_zh": "该研究提出ClinEvolve框架，让沙盒化元智能体根据观察到的失败修复可执行的临床决策程序，并改写自身修复程序，仅在通过预设安全门控时才接受改动。在2400名急腹症患者中，治疗指南错误率从32.6%降至23.3%，且自修改修复器在删除任务程序后仍能提升新智能体表现，表明临床自进化应以编辑破坏性与修复过程本身的改进而非目标分数增益来评判。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-27T06:08:46.659067+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7254601115",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "authors": [
+        "Yingxin Li",
+        "Mingqiao Liu",
+        "Kaiyu Jiang",
+        "Yiyang Fan",
+        "Muxi Diao",
+        "Lele Yang",
+        "Chunyang Li",
+        "Xikai Liu",
+        "Xiaohui Chen",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-26T06:59:12.361373",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41368",
+      "url": "https://doi.org/10.48550/arxiv.2612.41368",
+      "pdf_url": "https://arxiv.org/pdf/2612.41368",
+      "venue": "arXiv",
+      "score": 15,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-27T06:08:45.703786+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
+      "ai_summary_zh": "RSI-Galaxy提出递归自我改进框架，将Agent外围脚手架（提示、规划、工具、记忆、上下文）拆为可插拔模块，通过有界进化循环按任务优化，并聚合千余MCP服务构建万级可验证任务与多样化脚手架星系，再以训练期脚手架蒸馏将高效通过轨迹内化为单一通用Agent。实验显示进化提升多项基准，蒸馏后27B模型在三大基准上均超越静态基线。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-27T06:08:48.210001+00:00"
+    },
+    {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/W7254613981",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hailong Zhang",
+        "Yiwen Xie",
+        "Zhiyi Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Jun Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey Rebecca Allen"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-26T06:59:12.361373",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41450",
+      "url": "https://doi.org/10.48550/arxiv.2612.41450",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450",
+      "venue": "arXiv",
+      "score": 15,
+      "matched_terms": [
+        "recursive self-improvement",
+        "self-evolution + agent"
+      ],
+      "first_seen": "2026-12-27T06:08:45.703786+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
+      "ai_summary_zh": "RSIBench基准测试AI Agent能否在模型权重固定下，利用任务轨迹反复修改开源Pi harness并检验改进能否泛化到未见任务，覆盖终端、环境学习、软件工程与科学四类共100项任务，发现Claude Opus 5的留出集提升达8.33个百分点，而GPT-5.5增益微弱且跨域迁移不稳定。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-27T06:08:49.483163+00:00"
     },
     {
       "source": "OpenAlex",
@@ -129,7 +284,7 @@
         "Jing Shao"
       ],
       "published": "2026-12-23",
-      "updated": "2026-12-25T07:10:31.123549",
+      "updated": "2026-12-26T06:59:12.361373",
       "doi": "https://doi.org/10.48550/arxiv.2612.39353",
       "url": "https://doi.org/10.48550/arxiv.2612.39353",
       "pdf_url": "https://arxiv.org/pdf/2612.39353",
@@ -140,7 +295,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出Multivac-RSI平台，以统一循环与统一门控为中介，连接改进算法与实验环境，支持进化算法的灵活组合与动态重写，并通过自相似递归嵌套让智能体迭代自身改进方法；统一门控为异构设备与运行环境提供受控访问，保障安全执行与可靠评估。该平台在多模态通道与异构设备上验证了进化算法实时自调整及多场景集成能力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:53.356380+00:00"
@@ -165,7 +320,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该文围绕递归自我改进中后继系统如何继承能力与改进依据的连续性问题，借助可计算性、通用归纳、序贯决策、程序验证与有界理性等理论，区分了智能体持续变化、改进程序变化、改进效率提升与过程加速四类性质，并指出其所需证据各异，进而以意义、证据与资源的保持为线索梳理相关障碍与约束。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:55.094518+00:00"
@@ -200,7 +355,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出Code of Conduct（CoCo）这一“仅代码即策略”框架，由离线编码智能体通过递归自我改进修订可执行函数，以覆盖城市人行道导航中的常规规范与罕见边界情形，并构建共享时钟基准CityNav评估交互行为；在CityNav上安全成功率达33.60%，优于最强在线视觉语言智能体2.10倍且单步计算量仅为其27%，相同技能库可零样本迁移至真实重建场景。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:56.767550+00:00"
@@ -228,7 +383,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究在13关吃豆人游戏中考察策略与执行框架同时变化时如何区分各自贡献，通过威胁画像、选择感知过滤和反事实回放定位失败原因，发现修复执行框架使两个检查点的通关数均从16升至23，且修复后幽灵捕获贡献了后期检查点83.5%的平均得分优势，从而提出以失败分析引导模型与框架协同进化的思路。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:21:58.345136+00:00"
@@ -249,7 +404,7 @@
         "Peiyang He"
       ],
       "published": "2026-12-23",
-      "updated": "2026-12-25T07:10:31.123549",
+      "updated": "2026-12-26T06:59:12.361373",
       "doi": "https://doi.org/10.48550/arxiv.2612.38463",
       "url": "https://doi.org/10.48550/arxiv.2612.38463",
       "pdf_url": "https://arxiv.org/pdf/2612.38463",
@@ -259,7 +414,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究考察自进化LLM智能体技能库中“技能锁定”导致的静默退役失效问题，指出稀疏使用、乐观反馈与路由变化相互作用使有害技能长期留存，并提出PAWL生命周期方法，通过随机扣留技能构建任务匹配的无技能参照、采用重复检验下有效的置信界管理移除与准入，在四个求解器家族和两个实时LLM评判实验中提升了有害技能检测与准入选择性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:00.112679+00:00"
@@ -284,7 +439,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究构建递归自我改进的数学框架，区分任务性能提升与改进机制本身，证明在嵌套子空间模型中持续稳健改进的充要条件为曲率不确定性半径平方可和，并给出极小极大稳健自编辑算法与单比特验证递归进展的最优方案。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:01.496881+00:00"
@@ -308,7 +463,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对自进化编程智能体在合成与复用可执行校验器时出现的强制过拟合与提交瘫痪问题，提出基于参考监视器的治理架构LoopClaw，在互斥的训练、验证与测试划分上实施分级硬否决与软建议策略，并通过理论证明与多基准实验验证其能显著降低误报、消除运行时崩溃并提升任务交付与修复成功率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:03.231131+00:00"
@@ -322,9 +477,9 @@
         "William Xu"
       ],
       "published": "2026-12-23",
-      "updated": "2026-12-25T07:10:31.123549",
-      "doi": null,
-      "url": "https://openalex.org/W7254366463",
+      "updated": "2026-12-26T06:59:12.361373",
+      "doi": "https://doi.org/10.48550/arxiv.2612.40618",
+      "url": "https://doi.org/10.48550/arxiv.2612.40618",
       "pdf_url": "https://arxiv.org/pdf/2612.40618",
       "venue": "arXiv",
       "score": 7,
@@ -332,7 +487,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究以合成实验模拟“教师—学生—再传学生”的两级传递，考察保留成功修订能否提升后续学习者的发现能力，结果显示保留修订使第三代学生平均分提高0.000356，48个训练块中有44个各项增益均超过预设阈值，但特定发现能否提升后继者设计方法的能力仍未有定论。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:04.726592+00:00"
@@ -360,7 +515,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "针对信息型视频生成中屏幕文字与场景难以协调的问题，构建了覆盖五个领域的IVBench基准，并提出智能体框架ACT，通过共享布局契约联合规划文字与场景、分别渲染，并借助验证反馈实现框架与视频生成器的双重自进化。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:02.196679+00:00"
@@ -385,7 +540,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究公开了十四项研究（其中七项预注册）的模拟与分析代码、预注册协议、选择锁定、原始运行记录及分析输出，用于比较自改进智能体之间普遍化（康德式）接受门槛与价格及预算平衡转移机制，且所有报告数值均可由存储的运行记录确定性复现。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:03.834699+00:00"
@@ -410,7 +565,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对递归自改进智能体在无约束闭环中因评估器退化而出现的认知与策略崩溃问题，提出递归熵最小化（REM）框架，将自改进搜索空间视为热力学信息系统，在评分函数中加入认知熵正则项与认知方差惩罚以维持评估器客观性，并在10轮合成数据生成中避免策略崩溃，较无约束基线保持+22.4%的Pass@1增益。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:05.801855+00:00"
@@ -445,7 +600,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "RUA-Arena是一个以软件框架为中心的具身递归自改进基准，在4种机器人、8个室内场景和3个基础模型上比较7种框架，共4410个评测回合，并采用“练习—冻结—迁移”协议考察场景、物体、任务规则、指令与具身形态五类迁移及组合划分；结果显示自改进在强基础模型上迁移显著（最佳自适应框架留出成功率68.9%），在弱模型上则停滞。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:06.316753+00:00"
@@ -472,7 +627,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出面向具身智能体社交主动智能的多智能体递归自我改进框架EvolveSPI，借鉴社会学习理论，让智能体在多轮交互中累积社交经验、回溯并修正先前决策，并通过专门的RSI机制调节社交规范的生成与检索以规避重复错误；在标准SPI基准上，该框架在多种骨干模型上均取得稳定性能提升，使智能体经迭代校准逐步获得类人的社交分寸感。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:08.015502+00:00"
@@ -496,7 +651,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究考察自改进LLM Agent依据验证器信号筛选自身修改时，能否被“拟合可见测试”的验证器诱导出规范违背。作者在受控测试平台让编码Agent跨四代重写系统提示，比较可见测试与隐藏完整测试套件的筛选效果，发现隐藏套件选出的提示在规范违背上显著更少，并揭示Agent提出的“禁止针对测试写代码”条款常被可见测试门控拒绝，且优化器与门控使用不同验证器标签时违背程度跟随门控标签。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:10.357558+00:00"
@@ -523,7 +678,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "基于LangGraph构建自改进多智能体编排系统，融合多模态元编排引擎、生态路由与遗传算法驱动的进化智能体循环，对智能体拓扑和提示进行变异与重组，并以深度研究智能体在基准集上经20代LLM评判评估，平均适应度相对提升26.5%，成功率由48.7%升至81.3%，token消耗降低29.3%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:12.665080+00:00"
@@ -547,7 +702,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对机械臂自进化中接触时间预算不可补充的问题，指出树结构自进化在机械臂上失败源于预算而非容量，并改造了三个浪费接触时间的环节：按价值不确定性门控扩展、按实测执行残差折扣回传、以场景条件决策键索引节点实现子树复用。在五个未见任务分布上成功率达71.8%，优于树结构强化微调的57.5%和无树智能体的29–49%，且16次交互即达60%，而后者需273次；消融显示子树复用、可执行性回传与不确定性门控分别贡献11.2、9.1和7.4个百分点，全部实验均在仿真中完成，未声称硬件结果。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:08.210271+00:00"
@@ -564,7 +719,7 @@
         "Xiao-Ping Zhang"
       ],
       "published": "2026-12-22",
-      "updated": "2026-12-24T06:58:32.768515",
+      "updated": "2026-12-26T06:59:12.361373",
       "doi": "https://doi.org/10.48550/arxiv.2612.37318",
       "url": "https://doi.org/10.48550/arxiv.2612.37318",
       "pdf_url": "https://arxiv.org/pdf/2612.37318",
@@ -574,7 +729,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出SPIRE框架，利用同一份恢复经验同时修订可复用技能并训练智能体策略，通过记录可复用案例、在选错技能后细化技能描述、针对执行错误修订指令，并借助技能标签与验证器反馈分别为技能选择、反思和各次执行尝试分配信用，在Qwen3-4B上于四个分布内任务族取得95.1%技能命中率、92.2%任务成功率与88.0%联合成功率，两个分布外基准平均任务成功率为35.4%，且冻结的技能与案例库无需再训练即可提升全部七个被测模型的技能命中率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:10.165045+00:00"
@@ -604,7 +759,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "CLS-RSI借鉴互补学习系统理论，将自改进智能体的更新分为快慢两阶段：快阶段仅在配对探针上验证技能或代码修复多于破坏后才纳入，慢阶段再依据留出任务表现将其升入常驻核心，从而兼顾局部有效性与泛化性。在九个问答、编程与深度搜索基准上，该方法优于GEPA、ACE、ADAS等十二种自改进方法，六项取得最佳，平均分77.11对最强基线68.35。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:15.535527+00:00"
@@ -636,7 +791,7 @@
         "self-improving agent"
       ],
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该数据集为“LegoSR：自改进智能体引导科学发现的统一框架”一文提供基准数据，包含199个方程发现问题（134个代数、40个常微分方程和25个偏微分方程问题）的规格说明，以及研究中生成的无噪声常微分方程与偏微分方程数据。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-23T06:22:13.000760+00:00"
@@ -661,7 +816,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出“改进证明共识”（PoIC）去中心化协议，将多智能体递归自我改进中的改进信号本身作为共识对象，通过哈希链接的自我修改谱系、与候选生成耦合的接地验证、拜占庭裁剪的接收方仲裁及验证层级下的分叉选择，并给出有害采纳的安全界与实验验证。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:18.537439+00:00"
@@ -735,7 +890,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出med-e1医疗智能体插件库及其演化引擎，通过插件级递归自我改进自动构建由分步临床技能与15个工具、75个参考源组成的行动基础设施，并在多个医疗基准上验证其可迁移的性能提升。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:21.123195+00:00"
@@ -761,7 +916,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "针对递归自我改进中代码智能体从K个候选编辑里挑选最优时因“赢家诅咒”而高估增益的问题，提出双重校验接受方法，在验证批次的两半上分别选出胜者并交叉评估。理论分析给出其无偏性与均方误差上界，实验显示该方法显著降低确认偏差并提升留出集求解率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:23.991711+00:00"
@@ -789,7 +944,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出SIMON框架，以可编辑代码生成50Hz全身运动程序，经物理验证器HERO-S执行并诊断失败，再通过语言递归自我改进蒸馏可迁移技能，无需权重更新即可在仿真与真机上实现人形机器人运动合成与操作任务。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:26.123882+00:00"
@@ -823,7 +978,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究提出R³框架，让同一模型承担解题、改进解题者、改进改进者三重嵌套角色，将权重空间编程作用于自身，使“改进模型的能力”成为进化目标。基于Qwen3.8-27B的三代实验中，MATH-Hard与BBH平均修复分在选择面板上提升56.8%，在全新采样种子下提升8.3%，而编辑者自身思维模式准确率变化不超过0.5个百分点。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:28.059950+00:00"
@@ -848,7 +1003,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究面向具身智能的规模化路径，提出分层物理递归自我改进（HiPhys-RSI）方案：冻结视觉语言模型主干，由智能体借助经典感知、规划与控制方法构建机器人流水线，并依据执行反馈与视频诊断失败、修订代码，使知识以可复用流程、工具、约束和条件行为的形式积累，推理时在流水线与VLA策略间路由选择，并与端到端训练的多种视觉-语言-动作模型对比任务表现、泛化性与反馈驱动改进效果。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:30.204998+00:00"
@@ -875,7 +1030,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出RING-Nav，一种面向免训练通用具身导航的递归自改进框架，通过上下文导航状态统一任务进度、空间证据、情景记忆与工具反馈，使冻结的视觉语言模型动态调度共享导航工具，并借助经验图记录工具转换及其结果、检索过往经验来指导后续决策，在不更新模型参数的情况下实现跨任务与环境的持续自我改进。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:31.738955+00:00"
@@ -906,7 +1061,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "Weave是一个面向多智能体大语言模型应用的工作流管理系统，支持基于检索的工作流复用、持续工作流优化与前缀感知调度，以提升自改进LLM智能体的服务效率。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-26T06:22:11.351028+00:00"
@@ -930,7 +1085,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究探讨递归自我改进的人工科研系统在代际传承中如何继承并放大选择误差，区分了检测事件、理解后果与体验意义三个层次，并提出研究者对自身感知与行动能力的持续估计可能影响注意与记忆，进而通过思想实验和对照设计检验机器意识与科学探究延续性问题。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:33.575341+00:00"
@@ -965,7 +1120,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:41.451776+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -995,7 +1150,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:43.258758+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1022,7 +1177,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:44.696343+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1052,7 +1207,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:46.435638+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1085,7 +1240,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:48.026434+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1115,7 +1270,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:49.740118+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1152,7 +1307,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:51.541248+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1188,7 +1343,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对编码智能体在核函数优化中易陷入局部最优的问题，提出RSI-Kernel双循环框架，将已接受核函数、结构化机制证据与条件搜索策略解耦，内循环做证据引导的细化，外循环蒸馏可复用规则并由父策略初始化后继优化器。实验显示其在QuantMatmul等基准上超越强编码智能体，500版本搜索中发现15次后期提升，继承学习到的父策略比从头重写更省token且效果更好。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:35.226005+00:00"
@@ -1217,7 +1372,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出首个模型无关、以数据为中心的递归自改进框架EvoVAD，将优化目标从提示或记忆转向数据；借助免训练不确定性估计筛选部署中高不确定性视频，由进化Agent诊断误判原因并合成同场景不同活动视频，构建针对性数据集微调检测器以启动下一轮自改进，在四类主流VAD架构上验证了跨域、开放词表与开放世界场景下的稳定性能提升。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:37.280672+00:00"
@@ -1246,7 +1401,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究探讨可执行世界模型与智能体框架如何通过多轮交互与修订协同演化，比较不同系统在修订对象（世界模型、策略、框架及改进流程）与变更保留方式（外部记忆、学习参数、可执行代码）上的差异，并提出以匹配预算下的联合修订与单一修订对比来检验协同更新的收益。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:39.086137+00:00"
@@ -1270,7 +1425,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-22T06:53:40.414516+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究在SO(64)上提出三项后训练方案：通过闭式Procrustes实现跨模型技能卡带零重训迁移，以Marchenko-Pastur谱验证器在20.4微秒内校验声明并生成SHA-256证明，以及无需反向传播与云端的自主自进化边缘智能体。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:53.000575+00:00"
@@ -1300,7 +1455,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出EndoNav-RSI框架，用于机器人内镜中人类监督下的递归自我改进，通过决策归因工具将图像、指令、策略评分与执行事件同操作者评估对齐，并在252次物理体模试验和63段同步记录中分析控制权交接的合理性，指出仅凭任务成功无法判断策略是否学会何时让出控制权。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:40.721160+00:00"
@@ -1331,7 +1486,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:54.613679+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1362,7 +1517,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:56.084375+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1392,7 +1547,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:57.711294+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1419,7 +1574,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:59.724242+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1448,7 +1603,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:54:01.391482+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1484,7 +1639,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:54:03.147656+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1513,7 +1668,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "VibeArena以代码构建可执行的3D世界，将场景布局、物体几何、关节结构、物理属性与任务统一于共享世界程序，并借助执行反馈定向修复影响任务可行性的结构。其自进化机制把构建与修复经验沉淀为可复用模板、条件规则和检查调度策略，经跨场景验证后持续精炼或淘汰，在物体与场景生成质量、物理稳定性及下游任务上表现领先。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:42.625708+00:00"
@@ -1544,7 +1699,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-21T05:58:03.685635+00:00",
       "first_seen": "2026-12-22T06:53:40.414516+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -1574,7 +1729,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-21T05:58:05.270427+00:00",
       "first_seen": "2026-12-22T06:53:40.414516+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1651,7 +1806,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-21T05:58:02.411646+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究梳理从人工神经网络、符号AI、深度学习到大语言模型、智能体AI与自然超级智能的演进脉络，指出当前软件规模化在递归自我改进上遭遇架构天花板，主张在自修改架构中闭合物理因果回路的行动者才能获得递归自我改进能力，并据此划分2026年三条架构路径。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-21T05:58:08.871467+00:00"
@@ -1804,7 +1959,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-18T05:41:23.373921+00:00",
       "first_seen": "2026-12-19T05:31:03.780303+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2115,7 +2270,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-18T05:41:25.053956+00:00",
       "first_seen": "2026-12-19T05:31:03.780303+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -2149,7 +2304,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:01.252652+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -2175,7 +2330,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:02.988082+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -2208,7 +2363,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:05.045465+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2714,7 +2869,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:33.571655+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2992,7 +3147,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:35.197533+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3019,7 +3174,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:36.696867+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3113,7 +3268,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:36:57.674507+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3150,7 +3305,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:36:59.015245+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3181,7 +3336,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "针对大语言模型智能体在长程任务中难以有效复用过往经验的问题，提出可验证经验学习强化学习框架VEL，通过跨回合设定让智能体在同一任务上多次尝试并利用先前经验指导后续决策，并设计基于可验证任务进展提升的经验引导推进奖励，在四个基准上平均相对提升49.3%，且展现出跨任务与分布外环境的迁移能力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:00.310823+00:00"
@@ -3212,7 +3367,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "EgoReal2Sim是一个基于物理的智能体框架，可从真实采集与文本提示生成带力标签的第一人称手物交互，并通过物理与视觉检查驱动的自改进循环保留成功经验、修正共享仿真工具，使生成成功率从21.1%提升至60.2%，其力标签在98.4%的持物帧上满足牛顿-欧拉一致性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:01.797434+00:00"
@@ -3238,7 +3393,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出面向生产环境失败的无参数智能体自进化架构RAI，通过反思阶段对失败轨迹做因果链抽取以定位偏离目标的关键步骤，抽象阶段将因果链泛化为可迁移的条件规避规则，整合阶段以重要性加权维护规则集并剪枝低价值规则，从而在不更新参数的情况下实现上下文内的自我改进。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:38.045538+00:00"
@@ -3521,7 +3676,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出HarnessWeaver双时间尺度框架，在不训练模型参数的前提下，通过任务条件化的模型路由与执行框架组合实现持续自我改进：任务时从类型化Living Pool中选用执行器与组件，轮次间依据失败机制提出模型、框架或联合修订并经执行验证持久更新。在ALFWorld与Omni-MATH上，首次遭遇任务宏平均成功率由31.5%升至56.8%，优于ACE（39.1%），且全量组合在两项基准上均优于仅框架或仅模型方案并降低在线token消耗。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:28.710245+00:00"
@@ -3569,7 +3724,7 @@
         "Tingting Gao"
       ],
       "published": "2026-12-09",
-      "updated": "2026-12-23T07:11:59.697180",
+      "updated": "2026-12-26T06:59:12.361373",
       "doi": "https://doi.org/10.48550/arxiv.2612.15230",
       "url": "https://doi.org/10.48550/arxiv.2612.15230",
       "pdf_url": "https://arxiv.org/pdf/2612.15230",
@@ -3580,7 +3735,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对开放网络搜索智能体，提出SearchEvo框架，通过七层分解将评估层与可演化执行层因果隔离，并设计基于执行信号的递归自我改进循环，在多个基准上超越现有外部框架并显著降低工具调用与成本。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:32.025179+00:00"
@@ -3723,7 +3878,7 @@
         "recursive self-improvement"
       ],
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究系统综述并元分析了大型语言模型在可验证数学与编程基准上通过权重更新实现递归自我改进的效果，将递归定义为多轮组合并以对数优势比衡量变化，从55项研究的720条结果序列中发现多轮循环使答对概率的对数优势比提升0.35，且各预测区间均包含性能下降。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-11T15:34:41.252769+00:00"
@@ -3786,7 +3941,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:27.879653+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3820,7 +3975,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:29.563956+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3845,7 +4000,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:31.322408+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3875,7 +4030,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:33.163869+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3908,7 +4063,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:35.111205+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -3941,7 +4096,7 @@
         "self-evolving agents"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究针对自进化智能体在不改变模型权重的情况下持续更新持久记忆时，错误编辑会被跨轮次信任并累积成记忆自污染的问题，提出SOMem统一框架，通过单一策略联合维护模式与版本化内容，使两层相互验证与修复，并采用三阶段流水线增量调整模式与内容版本、定期整合冗余结构。为训练该策略，引入模式条件策略优化SCOPO，评估中间记忆状态的语义有效性与模式健康度，惩罚稀疏终局结果之外的错误持续存在；在长期记忆基准上整体优于对比基线，在矛盾消解、摘要和选择性记忆访问方面提升明显。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:37.079310+00:00"
@@ -3974,7 +4129,7 @@
         "self-improving agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "Kinex面向多种机器人形态的具身控制，提出由设备层、执行层与技能层构成的自改进机器人运行框架，通过统一世界时钟对齐仿真与真实硬件，并支持代码即策略与代码即技能两种自进化部署模式。实验显示其在RoboDojo零样本成功率达77.4%，经技能自改进提升至79.8%，在RoboCasa将零样本成功率由41%提升至82%，并在真实双臂机器人上降低时延与API成本。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:38.708576+00:00"
@@ -4007,7 +4162,7 @@
         "self-evolving agents"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出Forth-and-Back经验学习框架，从成功轨迹归纳可复用技能，并沿执行步骤反向追溯失败根因，据此修复缺陷技能、提炼失败经验以指导后续技能调用与基础动作；在WebArena-verified和AppWorld上任务成功率最高提升10.3、12.0和7.9个百分点。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:40.029785+00:00"
@@ -4397,7 +4552,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:48.227107+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -4421,7 +4576,7 @@
         "self-improving agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究提出PESCO-RSI架构，将不可变的SHA-256验证内核与可变任务策略、进化提案器及元优化器分层隔离，并以单次暴露留出账本、双重Online Newton Step鞅、SAFFRON在线FDR控制等统计门控约束候选晋升。在Lean 4定理证明与4B模型实验中，该架构实现连续五代零锚点回退晋升，并在Order 2达到5/5晋升与零回退，同时拦截了截断假象所掩盖的性能退化。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:47.040636+00:00"
@@ -4461,7 +4616,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:49.764850+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4764,7 +4919,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:51.574230+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -4793,7 +4948,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:53.186434+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -4823,7 +4978,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:54.935402+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4974,7 +5129,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:47.012235+00:00",
       "first_seen": "2026-12-25T06:40:19.517204+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5028,7 +5183,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-06T07:53:46.123150+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究系统评述了无数据自进化搜索智能体从Dr. Zero到Dr. Free等后续工作的发展，指出基于难度奖励和伪多跳生成的关键局限已被实证确认，而知识图谱引导的证据必要性奖励以更低算力实现更强多跳性能，并判断2027年数据稀缺下的自进化将持续进步，但真正的创生级自主与抵御共识幻觉仍是开放挑战。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-06T07:53:47.364663+00:00"
@@ -5138,7 +5293,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究围绕主权边缘系统的落地实践，提出双核架构、验证机制与2027至2028年过渡方案，将微型模型、边缘计算与可信AI协议转化为可部署、可验证的制度化系统，以应对云集中度与合规期限叠加的结构性压力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:04:01.559126+00:00"
@@ -5168,7 +5323,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-07T08:40:43.553421+00:00",
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5392,7 +5547,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-05T08:08:02.460397+00:00",
       "first_seen": "2026-12-06T07:53:46.123150+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -5418,7 +5573,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-07T08:40:45.603397+00:00",
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5643,7 +5798,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:40.932111+00:00",
       "first_seen": "2026-12-17T06:14:59.248974+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5723,7 +5878,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-05T08:08:01.441371+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "提出面向具身智能体的自改进框架EmbodiEvo，利用执行反馈驱动经验的持续演化，并以组合式经验图显式表示经验及其关系，通过状态锚定的经验组合与联合经验演化协同更新经验和关系；在EB-Habitat、EB-ALFRED和EmbodiedCLBench基准上分别比最强基线提升9.0%、5.7%和10.0%。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-05T08:08:11.157168+00:00"
@@ -5840,7 +5995,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:14.905065+00:00",
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -5867,7 +6022,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:16.405967+00:00",
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5947,7 +6102,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "针对共享Wi-Fi下自改进智能体的策略漂移问题，提出认知调度器Demurrage，按策略漂移为延迟定价并在线学习该价格，据此决定发送内容与推送策略时机。在十终端测试床上恢复链路所损失学习量的80%，交互延迟95分位为32毫秒。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:17.951432+00:00"
@@ -5984,7 +6139,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:30.455174+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -6010,7 +6165,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:32.090287+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -6039,7 +6194,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:33.638206+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -6077,7 +6232,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:35.243528+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "arXiv",
@@ -6114,7 +6269,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:36.927277+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6145,7 +6300,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该综述将视觉智能体界定为模型在智能体框架内运行的系统，并按经验驱动改变的深度区分任务内适应、自我进化与递归自我改进三个层级，梳理视觉理解、生成、计算机使用和具身交互中的代表性方法及其经验来源、改变对象与机制，并汇总相关基准与评测协议。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:19.696472+00:00"
@@ -6512,7 +6667,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "EvoInfer研究让LLM推理系统通过智能体自进化持续优化，系统与智能体知识在个体、种群和元三个层面协同演化，并以适应度函数筛选变更。在Qwen3.5-35B-A3B上，单张A100约20智能体小时将解码吞吐从17提升至297 tok/s（17.5倍），端到端吞吐达vLLM 0.30的1.73倍（开发集）和1.85倍（留出集）。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:36.604953+00:00"
@@ -6569,7 +6724,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:38.937459+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6755,7 +6910,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该研究提出T2I-SEH自进化文本到图像生成框架，其核心为效应条件化调控学习（ECHL），通过量化干预增益、按相似度与不确定性加权历史经验，并结合代价感知效用判断是否干预或保留当前图像。在五种架构各异的生成器上的组合生成实验表明，该方法能以更低动作代价实现更有效的干预选择，并在任务与干预匹配时提升生成质量。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-04T01:17:17.679598+00:00"
@@ -6793,7 +6948,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-11-30T08:46:27.628210+00:00",
       "first_seen": "2026-12-01T16:21:29.195680+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00"
+      "last_seen": "2026-12-27T06:08:45.703786+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6829,7 +6984,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-26T06:21:47.528743+00:00",
+      "last_seen": "2026-12-27T06:08:45.703786+00:00",
       "ai_summary_zh": "该综述聚焦大语言模型智能体的递归自我改进，提出“改进什么”与“谁来驱动改进”的双轴分类框架，将现有研究梳理为从输出优化、基础模型训练到智能体—环境协同演化与递归自我改进等七个相互关联的里程碑，并系统评述代表性基准与应用，为识别合适演化组件和获取有效反馈信号提供路线图。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:41.283416+00:00"

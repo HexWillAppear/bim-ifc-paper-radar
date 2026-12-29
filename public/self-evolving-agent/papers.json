@@ -1,9 +1,128 @@
 {
-  "generated_at": "2026-12-28T07:04:50.752635+00:00",
+  "generated_at": "2026-12-29T07:52:39.866913+00:00",
   "query_window_days": 30,
-  "count": 906,
-  "warnings": [],
+  "count": 910,
+  "warnings": [
+    "OpenAlex: OpenAlex request failed for \"self-evolving agent\": HTTP 429: Too Many Requests"
+  ],
   "papers": [
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2612.43788v1",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
+      "authors": [
+        "Ziming Li",
+        "Jiatan Huang",
+        "Xiaoguang Guo",
+        "Xiao-ming Wu",
+        "Zehong Wang",
+        "Yanfang Ye",
+        "Chuxu Zhang"
+      ],
+      "published": "2026-12-27T16:53:04Z",
+      "updated": "2026-12-27T16:53:04Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.43788v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43788v1",
+      "venue": "cs.LG",
+      "score": 21,
+      "matched_terms": [
+        "self-improving agents",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "针对自进化智能体评估中噪声导致难以区分真实改进与随机波动的问题，提出即插即用的验证框架Ruler-SI，依据观测到的分数差异与评估噪声自适应分配评估预算，早期淘汰无望候选并用学习门控在决策不再改变时停止比较；在四个优化器、四个基准和两个骨干模型上，评估token减少35%且测试集增益与原生验证相当，同等预算下优于固定预算评估21个百分点、优于既有统计检验至少31个百分点。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-29T07:52:31.050581+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2612.42872v1",
+      "title": "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
+      "abstract": "Large Language Models (LLMs) have demonstrated significant potential in autonomous software engineering, yet test suite generation with repository context remains challenging due to structural blindness, coarse-grained feedback, and repeated failures. To address these limitations, we propose EVOTEST, a self-evolving agent that formulates test generation as a continuous closed-loop exploratory process over repository contexts. EVOTEST first constructs lightweight structural abstractions of repository entities and dependencies to provide explicit execution constraints and mitigate hallucinated test generation. It then employs a coverage-guided feedback module that transforms raw runtime coverage into structured exploration reports governed by control-flow constraints, enabling targeted exploration of previously uncovered execution paths. Finally, EVOTEST incorporates an experience memory system that continuously summarizes and reuses repository conventions and debugging knowledge across tasks to prevent repeated failures and improve generation efficiency. We evaluate EVOTEST on two real-world test generation benchmarks against three representative baselines. The results show that EVOTEST outperforms the best comparable baseline on each metric by up to 16.25 percentage points in Any Pass@1 and 12.37 percentage points in Line Coverage. Ablation studies and case analysis further confirm the effectiveness of the three modules designed in EVOTEST.",
+      "authors": [
+        "Shuai Liu",
+        "Chang Sun",
+        "Xiaoyu Zhang",
+        "Ruite Fei",
+        "Chenwei Tian",
+        "Tianlin Li",
+        "Weisong Sun",
+        "Chao Shen"
+      ],
+      "published": "2026-12-26T15:10:24Z",
+      "updated": "2026-12-26T15:10:24Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.42872v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42872v1",
+      "venue": "cs.SE",
+      "score": 24,
+      "matched_terms": [
+        "self-evolving agent",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "针对仓库上下文下测试套件生成存在的结构盲区、反馈粗粒度与重复失败问题，提出自进化智能体EVOTEST，将测试生成建模为基于仓库上下文的持续闭环探索过程，通过轻量结构抽象、覆盖率引导的结构化反馈与经验记忆系统实现迭代优化，在两个真实基准上Any Pass@1与行覆盖率最高分别超出最强基线16.25和12.37个百分点。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-29T07:52:33.898611+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2612.42089v1",
+      "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
+      "abstract": "Self-evolving search agents generate their own training questions and often use a solver's failures to decide what to ask, but seldom to teach it where to search next. We introduce Dr. Scout, a self-evolving framework in which one reference answer supervises many follow-up searches. It constructs questions directly from raw Wikipedia text without a knowledge graph or trained proposer, and trains the solver with reinforcement learning to find its own evidence. When an attempt fails, the solver uses scouting: it returns to its search history, proposes several alternative queries in one pass, and explores each in an isolated branch. Successful branches yield teacher-free demonstrations whose supervision begins at the revised turn. Correct and incorrect branches also train a verifier for use at test time. Across four shared backbones, greedy Dr. Scout outperforms the recent self-evolving agent Dr. Free by 2.0 exact-match points on average, with gains concentrated on multi-hop questions. Learning from corrections can improve accuracy beyond the same amount of reinforcement learning alone, showing that a solver's own failures can teach it where to search. At test time, the verifier chooses which questions to revisit and which answers to return, adding a further 2.4 points on average across all six backbones.",
+      "authors": [
+        "Zhongan Wang",
+        "Zhenglin Zhou",
+        "Zhiliang Wu",
+        "Kun Li",
+        "Hehe Fan"
+      ],
+      "published": "2026-12-25T12:12:15Z",
+      "updated": "2026-12-25T12:12:15Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.42089v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42089v1",
+      "venue": "cs.AI",
+      "score": 22,
+      "matched_terms": [
+        "self-evolving agent",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "提出Dr. Scout自进化搜索框架，直接从维基百科原始文本构造问题，用强化学习训练求解器自主寻找证据；当尝试失败时，求解器回溯搜索历史并并行提出多个替代查询，在隔离分支中探索，成功分支生成无需教师的示范，正确与错误分支还用于训练测试时验证器，在四个共享骨干上平均超越Dr. Free 2.0个精确匹配点，增益集中于多跳问题。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-29T07:52:36.389815+00:00"
+    },
+    {
+      "source": "arXiv",
+      "source_id": "http://arxiv.org/abs/2612.41673v1",
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "abstract": "Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery and an Autonomous Self-Improving Agent. By decoupling quantitative verification from briefing, grounding forecasts in local impact records and advancing portable agent skills through Pareto-governed self-improvement, S2SHazardAgent compounds capability without code edits or model retraining. Across four Brazilian sectors---civil defence, river hydrology, solar--storage continuity and coffee agribusiness---self-improved S2SHazardAgent raised expert-curated decision-criterion coverage by 61.2% over a skill-free baseline (37.8% to 60.9%; 35.7--97.8% per sector), expanded fully satisfied criteria 4.1-fold (17 to 70), passed all 84 independent safety reviews via seven agent skill edits and generated parallel briefings in roughly ten minutes. Keeping final responsibility with humans, S2SHazardAgent enables faster, more rational and more comprehensive preparedness across hazard-exposed industries.",
+      "authors": [
+        "Chenyue Li",
+        "Wen Deng",
+        "Binhang Yuan",
+        "Yike Guo",
+        "Mengqian Lu",
+        "Ping Liang",
+        "Carlos Henrique Ribeiro Lima",
+        "Celso Augusto Guimarães Santos",
+        "Zipeng Qiu"
+      ],
+      "published": "2026-12-25T02:36:52Z",
+      "updated": "2026-12-25T02:36:52Z",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.41673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41673v1",
+      "venue": "cs.AI",
+      "score": 21,
+      "matched_terms": [
+        "self-improving agent",
+        "self-evolution + agent"
+      ],
+      "ai_summary_zh": "提出S2SHazardAgent，将阶段门控服务编排、分层技能中心、HazardDB、数据驱动证据发现与自主自改进Agent相结合，把定量验证与简报生成解耦，并借助帕累托治理的自我改进迭代可迁移技能，无需改代码或重训模型。在巴西民防、河流水文、太阳能—储能连续性与咖啡农业四个领域，自改进后专家决策准则覆盖率由37.8%升至60.9%，完全满足的准则由17项增至70项，经七次技能编辑通过全部84项独立安全审查，约十分钟生成并行简报。",
+      "ai_summary_model": "deepseek-v4-flash",
+      "ai_summary_updated_at": "2026-12-29T07:52:39.333856+00:00"
+    },
     {
       "source": "arXiv",
       "source_id": "http://arxiv.org/abs/2612.41273v1",
@@ -31,7 +150,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-25T06:40:21.004369+00:00",
       "first_seen": "2026-12-26T06:21:47.528743+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -515,7 +634,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "针对信息型视频生成中屏幕文字与场景难以协调的问题，构建了覆盖五个领域的IVBench基准，并提出智能体框架ACT，通过共享布局契约联合规划文字与场景、分别渲染，并借助验证反馈实现框架与视频生成器的双重自进化。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:02.196679+00:00"
@@ -759,7 +878,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "CLS-RSI借鉴互补学习系统理论，将自改进智能体的更新分为快慢两阶段：快阶段仅在配对探针上验证技能或代码修复多于破坏后才纳入，慢阶段再依据留出任务表现将其升入常驻核心，从而兼顾局部有效性与泛化性。在九个问答、编程与深度搜索基准上，该方法优于GEPA、ACE、ADAS等十二种自改进方法，六项取得最佳，平均分77.11对最强基线68.35。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:15.535527+00:00"
@@ -1120,7 +1239,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:41.451776+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1150,7 +1269,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:43.258758+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1177,7 +1296,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:44.696343+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1207,7 +1326,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:46.435638+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1240,7 +1359,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:48.026434+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1270,7 +1389,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:49.740118+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1307,7 +1426,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:51.541248+00:00",
       "first_seen": "2026-12-24T06:29:01.329909+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1486,7 +1605,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:54.613679+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1517,7 +1636,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:56.084375+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1547,7 +1666,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:57.711294+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1574,7 +1693,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:53:59.724242+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1603,7 +1722,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:54:01.391482+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1639,7 +1758,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-22T06:54:03.147656+00:00",
       "first_seen": "2026-12-23T06:22:11.509808+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1699,7 +1818,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-21T05:58:03.685635+00:00",
       "first_seen": "2026-12-22T06:53:40.414516+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -1729,7 +1848,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-21T05:58:05.270427+00:00",
       "first_seen": "2026-12-22T06:53:40.414516+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -1959,7 +2078,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-18T05:41:23.373921+00:00",
       "first_seen": "2026-12-19T05:31:03.780303+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2270,7 +2389,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-18T05:41:25.053956+00:00",
       "first_seen": "2026-12-19T05:31:03.780303+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -2304,7 +2423,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:01.252652+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -2330,7 +2449,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:02.988082+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -2363,7 +2482,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-17T06:15:05.045465+00:00",
       "first_seen": "2026-12-18T05:41:21.904674+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -2869,7 +2988,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:33.571655+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3147,7 +3266,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:35.197533+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -3174,7 +3293,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:36.696867+00:00",
       "first_seen": "2026-12-16T11:51:48.591039+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -3268,7 +3387,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:36:57.674507+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -3305,7 +3424,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:36:59.015245+00:00",
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -3336,7 +3455,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "针对大语言模型智能体在长程任务中难以有效复用过往经验的问题，提出可验证经验学习强化学习框架VEL，通过跨回合设定让智能体在同一任务上多次尝试并利用先前经验指导后续决策，并设计基于可验证任务进展提升的经验引导推进奖励，在四个基准上平均相对提升49.3%，且展现出跨任务与分布外环境的迁移能力。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:00.310823+00:00"
@@ -3367,7 +3486,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-14T14:36:57.008998+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "EgoReal2Sim是一个基于物理的智能体框架，可从真实采集与文本提示生成带力标签的第一人称手物交互，并通过物理与视觉检查驱动的自改进循环保留成功经验、修正共享仿真工具，使生成成功率从21.1%提升至60.2%，其力标签在98.4%的持物帧上满足牛顿-欧拉一致性。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-14T14:37:01.797434+00:00"
@@ -3393,7 +3512,7 @@
         "self-evolution + agent"
       ],
       "first_seen": "2026-12-15T19:42:32.656891+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "提出面向生产环境失败的无参数智能体自进化架构RAI，通过反思阶段对失败轨迹做因果链抽取以定位偏离目标的关键步骤，抽象阶段将因果链泛化为可迁移的条件规避规则，整合阶段以重要性加权维护规则集并剪枝低价值规则，从而在不更新参数的情况下实现上下文内的自我改进。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:38.045538+00:00"
@@ -3941,7 +4060,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:27.879653+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -3975,7 +4094,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:29.563956+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4000,7 +4119,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:31.322408+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4030,7 +4149,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:33.163869+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4063,7 +4182,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:35.111205+00:00",
       "first_seen": "2026-12-11T15:34:27.426006+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4096,7 +4215,7 @@
         "self-evolving agents"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "该研究针对自进化智能体在不改变模型权重的情况下持续更新持久记忆时，错误编辑会被跨轮次信任并累积成记忆自污染的问题，提出SOMem统一框架，通过单一策略联合维护模式与版本化内容，使两层相互验证与修复，并采用三阶段流水线增量调整模式与内容版本、定期整合冗余结构。为训练该策略，引入模式条件策略优化SCOPO，评估中间记忆状态的语义有效性与模式健康度，惩罚稀疏终局结果之外的错误持续存在；在长期记忆基准上整体优于对比基线，在矛盾消解、摘要和选择性记忆访问方面提升明显。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:37.079310+00:00"
@@ -4129,7 +4248,7 @@
         "self-improving agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "Kinex面向多种机器人形态的具身控制，提出由设备层、执行层与技能层构成的自改进机器人运行框架，通过统一世界时钟对齐仿真与真实硬件，并支持代码即策略与代码即技能两种自进化部署模式。实验显示其在RoboDojo零样本成功率达77.4%，经技能自改进提升至79.8%，在RoboCasa将零样本成功率由41%提升至82%，并在真实双臂机器人上降低时延与API成本。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:38.708576+00:00"
@@ -4162,7 +4281,7 @@
         "self-evolving agents"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "提出Forth-and-Back经验学习框架，从成功轨迹归纳可复用技能，并沿执行步骤反向追溯失败根因，据此修复缺陷技能、提炼失败经验以指导后续技能调用与基础动作；在WebArena-verified和AppWorld上任务成功率最高提升10.3、12.0和7.9个百分点。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:40.029785+00:00"
@@ -4552,7 +4671,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:48.227107+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4576,7 +4695,7 @@
         "self-improving agent"
       ],
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "该研究提出PESCO-RSI架构，将不可变的SHA-256验证内核与可变任务策略、进化提案器及元优化器分层隔离，并以单次暴露留出账本、双重Online Newton Step鞅、SAFFRON在线FDR控制等统计门控约束候选晋升。在Lean 4定理证明与4B模型实验中，该架构实现连续五代零锚点回退晋升，并在Order 2达到5/5晋升与零回退，同时拦截了截断假象所掩盖的性能退化。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-09T11:46:47.040636+00:00"
@@ -4616,7 +4735,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:49.764850+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -4919,7 +5038,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:51.574230+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4948,7 +5067,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:53.186434+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -4978,7 +5097,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-08T11:03:54.935402+00:00",
       "first_seen": "2026-12-09T11:46:26.732168+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5129,7 +5248,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-24T06:29:47.012235+00:00",
       "first_seen": "2026-12-25T06:40:19.517204+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5323,7 +5442,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-07T08:40:43.553421+00:00",
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5547,7 +5666,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-05T08:08:02.460397+00:00",
       "first_seen": "2026-12-06T07:53:46.123150+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -5573,7 +5692,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-07T08:40:45.603397+00:00",
       "first_seen": "2026-12-08T11:03:47.078325+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5798,7 +5917,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-15T19:42:40.932111+00:00",
       "first_seen": "2026-12-17T06:14:59.248974+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -5995,7 +6114,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:14.905065+00:00",
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -6022,7 +6141,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:16.405967+00:00",
       "first_seen": "2026-12-04T01:17:03.765497+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
@@ -6102,7 +6221,7 @@
         "self-improving agents"
       ],
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00",
+      "last_seen": "2026-12-29T07:45:06.018056+00:00",
       "ai_summary_zh": "针对共享Wi-Fi下自改进智能体的策略漂移问题，提出认知调度器Demurrage，按策略漂移为延迟定价并在线学习该价格，据此决定发送内容与推送策略时机。在十终端测试床上恢复链路所损失学习量的80%，交互延迟95分位为32毫秒。",
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-02T21:47:17.951432+00:00"
@@ -6139,7 +6258,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:30.455174+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -6165,7 +6284,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:32.090287+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -6194,7 +6313,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:33.638206+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -6232,7 +6351,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:35.243528+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "arXiv",
@@ -6269,7 +6388,7 @@
       "ai_summary_model": "deepseek-v4-flash",
       "ai_summary_updated_at": "2026-12-01T16:21:36.927277+00:00",
       "first_seen": "2026-12-02T21:47:13.909184+00:00",
-      "last_seen": "2026-12-28T07:04:50.716397+00:00"
+      "last_seen": "2026-12-29T07:45:06.018056+00:00"
     },
     {
       "source": "OpenAlex",
